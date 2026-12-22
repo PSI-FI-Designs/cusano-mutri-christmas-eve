@@ -261,3 +261,14 @@ figcaption {
 .likely p { margin-top: 8px; }
 .likely .ev { font-size: 15px; color: var(--ivory-dim); }
 .likely .ev strong { color: var(--ivory); font-weight: 500; }
+
+.likely .sub {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.15;
+  margin: 16px 0 0;
+  color: var(--straw);
+}
+
+.likely .src-line { font-size: 13.5px; color: var(--ivory-dim); }
