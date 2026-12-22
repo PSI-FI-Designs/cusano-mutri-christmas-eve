@@ -35,8 +35,12 @@ function renderStop(i) {
     body.appendChild(p);
   }
   body.scrollTop = 0;
+  const markScroll = () => {
+    body.classList.toggle("can-scroll", body.scrollHeight > body.clientHeight + 2);
+  };
   requestAnimationFrame(() => {
-    body.classList.toggle("can-scroll", body.scrollHeight > body.clientHeight + 6);
+    markScroll();
+    requestAnimationFrame(markScroll);
   });
   facts.replaceChildren();
   for (const fact of stop.facts) {

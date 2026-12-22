@@ -132,8 +132,8 @@ export async function createMap({ container, onSelect, onInteract, onReady, onEr
           source: "satellite",
           paint: {
             "raster-fade-duration": 0,
-            "raster-contrast": 0.08,
-            "raster-saturation": 0.06,
+            "raster-contrast": 0,
+            "raster-saturation": 0,
             "raster-resampling": "linear",
           },
         },
@@ -141,6 +141,7 @@ export async function createMap({ container, onSelect, onInteract, onReady, onEr
           id: "hillshade",
           type: "hillshade",
           source: "dem",
+          layout: { visibility: "none" },
           paint: {
             "hillshade-method": "multidirectional",
             "hillshade-exaggeration": 0.32,
@@ -474,12 +475,12 @@ export async function createMap({ container, onSelect, onInteract, onReady, onEr
     }
     map.setSky({
       "sky-color": "#8ea6bb",
-      "sky-horizon-blend": 0.5,
+      "sky-horizon-blend": 0.35,
       "horizon-color": "#d5dde6",
-      "horizon-fog-blend": 0.08,
+      "horizon-fog-blend": 0,
       "fog-color": "#c5d0db",
-      "fog-ground-blend": 0.02,
-      "atmosphere-blend": 0.28,
+      "fog-ground-blend": 0,
+      "atmosphere-blend": 0,
     });
   }
 
@@ -502,7 +503,9 @@ export async function createMap({ container, onSelect, onInteract, onReady, onEr
     for (const id of RELIEF_LAYERS) {
       map.setLayoutProperty(id, "visibility", next === "relief" ? "visible" : "none");
     }
-    map.setPaintProperty("hillshade", "hillshade-exaggeration", next === "relief" ? 0.72 : 0.32);
+    map.setLayoutProperty("hillshade", "visibility", next === "relief" ? "visible" : "none");
+    map.setPaintProperty("hillshade", "hillshade-exaggeration", 0.72);
+    map.setPaintProperty("hillshade", "hillshade-highlight-color", next === "relief" ? "#fff6e8" : "rgba(255, 246, 232, 0)");
     map.setPaintProperty("background", "background-color", next === "relief" ? "#efe2c8" : "#14110e");
     applySky(next);
   }
