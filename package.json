@@ -1,0 +1,20 @@
+{
+  "name": "cusano-mutri",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "terrain": "python3 scripts/build_terrain.py"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.2.8",
+    "@fontsource/outfit": "^5.2.8",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.6"
+  }
+}
