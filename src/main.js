@@ -5,9 +5,7 @@ import "@fontsource/outfit/latin-400.css";
 import "@fontsource/outfit/latin-500.css";
 import "./style.css";
 
-import { TextureLoader, SRGBColorSpace } from "three";
 import { STOPS } from "./story.js";
-import { TERRAIN } from "./terrain-meta.js";
 import { createMap } from "./map.js";
 
 const card = document.getElementById("card");
@@ -21,7 +19,6 @@ const hint = document.getElementById("hint");
 const reopen = document.getElementById("reopen");
 const collapse = document.getElementById("collapse");
 const statusEl = document.getElementById("status");
-const canvas = document.getElementById("view");
 
 let index = 0;
 let map = null;
@@ -79,6 +76,15 @@ function setCollapsed(collapsed) {
   card.classList.toggle("is-hidden", collapsed);
   reopen.hidden = !collapsed;
   collapse.setAttribute("aria-expanded", collapsed ? "false" : "true");
+  map?.refit();
+}
+
+function showFallback(message) {
+  clearTimeout(slowNote);
+  statusEl.hidden = true;
+  const fallback = document.getElementById("fallback");
+  fallback.hidden = false;
+  fallback.textContent = message || "The map could not start.";
 }
 
 buildPills();
@@ -108,39 +114,19 @@ const slowNote = setTimeout(() => {
 
 async function start() {
   try {
-  const [buffer, albedo] = await Promise.all([
-    fetch("/dem.bin").then((response) => {
-      if (!response.ok) throw new Error("The elevation file did not load.");
-      return response.arrayBuffer();
-    }),
-    new TextureLoader().loadAsync("/albedo.webp"),
-  ]);
-  const dem = new Uint16Array(buffer);
-  if (dem.length !== TERRAIN.rows * TERRAIN.cols) {
-    throw new Error("Elevation grid does not match this map.");
-  }
-  albedo.colorSpace = SRGBColorSpace;
-  albedo.anisotropy = 8;
-  map = createMap({
-    canvas,
-    dem,
-    albedo,
-    onSelect: (i) => go(i),
-    onInteract: () => hint.classList.add("is-gone"),
-    chrome: () => ({
-      card: card.classList.contains("is-hidden") ? null : card.getBoundingClientRect(),
-      header: document.querySelector(".top").getBoundingClientRect(),
-    }),
-  });
-  map.goTo(0, { immediate: false, intro: true });
-    clearTimeout(slowNote);
-    statusEl.hidden = true;
+    map = await createMap({
+      container: document.getElementById("view"),
+      onSelect: (i) => go(i),
+      onInteract: () => hint.classList.add("is-gone"),
+      onReady: () => {
+        clearTimeout(slowNote);
+        statusEl.hidden = true;
+      },
+      onError: (error) => showFallback(error?.message),
+    });
+    map.goTo(0, { intro: true });
   } catch (error) {
-    clearTimeout(slowNote);
-    statusEl.hidden = true;
-    const fallback = document.getElementById("fallback");
-    fallback.hidden = false;
-    fallback.textContent = error?.message || "The map could not start.";
+    showFallback(error?.message || "This map needs WebGL, which this browser didn’t start.");
     console.error(error);
   }
 }

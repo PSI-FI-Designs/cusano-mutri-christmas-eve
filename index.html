@@ -30,10 +30,13 @@
   </head>
   <body>
     <div id="app">
-      <canvas id="view" aria-label="Interactive map of Campania, from Cusano Mutri in the Matese to Donnachiara in Montefalcione"></canvas>
+      <div id="view" role="application" aria-label="Interactive map of Campania, from Cusano Mutri in the Matese to Donnachiara in Montefalcione"></div>
       <div class="vignette" aria-hidden="true"></div>
-      <div id="labels"></div>
       <div class="compass" aria-hidden="true"><span>N</span><i></i></div>
+      <div class="basemap" role="group" aria-label="Map style">
+        <button type="button" id="mode-satellite" aria-pressed="true">Satellite</button>
+        <button type="button" id="mode-relief" aria-pressed="false">Relief</button>
+      </div>
       <header class="top">
         <p>A DiBiase Christmas Eve Toast</p>
         <h1>From Cusano Mutri to Your Table</h1>
@@ -57,7 +60,7 @@
           <button type="button" id="next">Next</button>
         </div>
         <div class="pills" id="pills" role="tablist" aria-label="Places"></div>
-        <p class="hint" id="hint">Drag to turn · pinch to zoom · double-tap resets</p>
+        <p class="hint" id="hint">Drag to explore · pinch to zoom · double-tap resets</p>
       </section>
       <button type="button" id="reopen" class="reopen" hidden>Show the toast</button>
       <p id="fallback" class="fallback" hidden>

@@ -66,23 +66,11 @@ button:focus-visible {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 50% 40%, transparent 55%, rgba(28, 18, 12, 0.22) 100%);
+    radial-gradient(ellipse at 50% 40%, transparent 64%, rgba(16, 12, 10, 0.16) 100%);
   z-index: 1;
 }
 
-#labels {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 2;
-}
-
 .label {
-  position: absolute;
-  left: 0;
-  top: 0;
-  transform: translate(-50%, calc(-100% - 8px));
   pointer-events: auto;
   background: rgba(16, 12, 10, 0.84);
   border: 1px solid var(--line);
@@ -91,8 +79,28 @@ button:focus-visible {
   border-radius: 12px;
   padding: 5px 9px 6px;
   text-align: center;
-  max-width: 48vw;
+  max-width: none;
   white-space: nowrap;
+}
+
+.label.is-hidden-pin,
+.label-dist.is-hidden-pin {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.pin-stem {
+  display: block;
+  width: 7px;
+  height: 7px;
+  margin: 5px auto 0;
+  border-radius: 99px;
+  background: var(--c, var(--gold));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--c, var(--gold)) 38%, transparent);
+}
+
+.label.is-selected .pin-stem {
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--c, var(--gold)) 46%, transparent);
 }
 
 .label strong {
@@ -102,6 +110,7 @@ button:focus-visible {
   font-size: 15px;
   line-height: 1.05;
   letter-spacing: 0.01em;
+  white-space: nowrap;
 }
 
 .label em {
@@ -121,28 +130,95 @@ button:focus-visible {
   border: 0;
   padding: 0;
   border-radius: 0;
-  color: rgba(244, 236, 223, 0.72);
+  color: rgba(244, 236, 223, 0.88);
   font-family: Outfit, sans-serif;
   font-size: 11px;
   letter-spacing: 0.04em;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
   pointer-events: none;
-  transform: translate(-50%, 8px);
 }
 
 .label-dist {
-  position: absolute;
   pointer-events: none;
-  background: transparent;
+  background: rgba(16, 12, 10, 0.62);
   border: 0;
-  padding: 0;
+  border-radius: 999px;
+  padding: 2px 7px;
   color: var(--straw);
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 13px;
   letter-spacing: 0.04em;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
-  transform: translate(-50%, -50%);
 }
+
+.basemap {
+  position: absolute;
+  z-index: 4;
+  top: calc(var(--safe-top) + 62px);
+  right: 10px;
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(16, 12, 10, 0.78);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.basemap button {
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ivory-dim);
+}
+
+.basemap button[aria-pressed="true"] {
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 500;
+}
+
+@media (max-width: 919px) {
+  .basemap {
+    top: auto;
+    left: 10px;
+    right: auto;
+    bottom: calc(min(58dvh, 520px) + var(--safe-bot) + 10px);
+  }
+
+  .maplibregl-ctrl-bottom-right {
+    right: 8px;
+    left: auto;
+    bottom: calc(min(58dvh, 520px) + var(--safe-bot) + 8px);
+  }
+
+  #app:has(.card.is-hidden) .maplibregl-ctrl-bottom-right {
+    bottom: calc(var(--safe-bot) + 64px);
+  }
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 10px;
+  color: var(--ivory-dim);
+}
+
+.maplibregl-ctrl-attrib a { color: var(--gold); }
+
+.maplibregl-ctrl-attrib.maplibregl-compact {
+  background: rgba(16, 12, 10, 0.72);
+}
+
+.maplibregl-ctrl-attrib.maplibregl-compact-show {
+  background: rgba(16, 12, 10, 0.9);
+  color: var(--ivory);
+  max-width: min(70vw, 280px);
+}
+
+.maplibregl-canvas { outline: none; }
 
 .compass {
   position: absolute;
@@ -446,6 +522,12 @@ button:focus-visible {
   }
 
   .compass { left: auto; right: 8px; top: auto; bottom: 12px; }
+
+  .basemap {
+    left: 8px;
+    right: auto;
+    top: calc(var(--safe-top) + 8px);
+  }
 
   .reopen { left: calc(50% + 8px); }
 }
