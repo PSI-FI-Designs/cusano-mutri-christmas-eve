@@ -47,6 +47,30 @@ export const strohGilbertConfig = {
           text: "Born in Cusano Mutri, a mountain town in the Matese range of Campania, Tomaso DiBiase arrived in New York on 11 June 1913 aboard the steamship Berlin. He settled in Bristol, Connecticut, bringing the family's roots from the Matese Mountains to central Connecticut.",
           personId: "tomaso-dibiase",
           personLabel: "Tomaso DiBiase"
+        },
+        {
+          era: "September 1862",
+          confidence: "verified",
+          title: "Amos Stroh & Pennsylvania's Antietam Emergency Militia",
+          text: "In September 1862, as Confederate forces under Robert E. Lee invaded Maryland, Pennsylvania's governor called out the state militia, and thousands of militiamen were sent toward Hagerstown and Chambersburg. Amos Stroh answered that emergency call as a private in Company H, 19th Pennsylvania Militia; after the Union victory at Antietam and Lee's retreat across the Potomac, the emergency regiments were sent home.",
+          personId: "amos-stroh",
+          personLabel: "Amos Stroh"
+        },
+        {
+          era: "1775 – 1910s",
+          confidence: "published",
+          title: "The Pittston Anthracite Coal Era",
+          text: "Pittston sits in the heart of Pennsylvania's anthracite coal region, where the first mine was opened nearby in 1775, and grew into a rail and canal center for moving coal. The Stroh, McDonnell, and McNamara families lived in this coal country: in 1910 Louis Stroh worked as a coal-mine car runner in nearby Olyphant, and Frank McDonnell is recorded as an engineer in Pittston.",
+          personId: "frank-mcdonnell",
+          personLabel: "Frank McDonnell"
+        },
+        {
+          era: "Medieval – today",
+          confidence: "published",
+          title: "Cusano Mutri, One of Italy's Most Beautiful Villages",
+          text: "Cusano Mutri, the DiBiase hometown in the Matese Mountains, is recognized among I Borghi più belli d'Italia, Italy's association of the most beautiful villages. The area was settled in pre-Roman times by the Samnite Pentri, and the village still keeps its medieval layout of narrow, winding streets, stone houses, and Baroque palazzi.",
+          personId: "tomaso-dibiase",
+          personLabel: "Tomaso DiBiase"
         }
       ],
       people: {
@@ -549,6 +573,22 @@ export const strohGilbertConfig = {
           text: "Blacksmith Joseph Edmond Ouellette married Marie Émilie Beaulieu, one of 18 children, in Lac Baker, New Brunswick, on 7 June 1922. The Ouellet and Beaulieu lines spanned the French Canadian borderland of Lac Baker, New Brunswick, and Sainte-Luce, Maine, across the St. John River.",
           personId: "edmond-ouellette",
           personLabel: "Edmond Ouellette"
+        },
+        {
+          era: "1741",
+          confidence: "published",
+          title: "Dupuis dit Gilbert: From Bourges, France to the Beauce",
+          text: "The Beauce “Dupuis dit Gilbert” line traces back to an immigrant from the Bourges region of France who married Marie Brunet at Sainte-Foy, near Québec City, on 13 November 1741; when the family settled in Saint-Joseph-de-Beauce, it adopted the name Gilbert. NosOrigines traces Philemon Dupuis Gilbert (1863–1937) back through Vital, Olivier, Pierre, and Charles-Joseph to this founding couple.",
+          personId: "philemon-gilbert",
+          personLabel: "Philemon Dupuis Gilbert"
+        },
+        {
+          era: "1842",
+          confidence: "published",
+          title: "The Webster–Ashburton Treaty & the Madawaska Border",
+          text: "The 1842 Webster–Ashburton Treaty settled the long-disputed northeastern boundary and established the present border between Maine and New Brunswick, following the St. John River through the Madawaska region. The Ouellet, Boutot, Beaulieu, and Collin families lived on both sides of that river, at Lac Baker in New Brunswick and Sainte-Luce, Maine.",
+          personId: "ferdinand-ouellet",
+          personLabel: "Ferdinand Ouellet"
         }
       ],
       people: {

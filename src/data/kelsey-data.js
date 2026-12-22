@@ -30,6 +30,22 @@ export const kelseyConfig = {
           text: "Jean-Baptiste Boucher and Arzelie Benoit married at Precious Blood Parish in Woonsocket, Rhode Island, in 1876, and their son Adolph was born in Worcester, Massachusetts, in 1889. Tancrede (“Frank D.”) Dontigney and Leda Grimard, born in Quebec in 1858, settled in Meriden, where both are buried at Saint Laurent Cemetery.",
           personId: "adolph-boucher",
           personLabel: "Adolph Boucher"
+        },
+        {
+          era: "1891 – 1893",
+          confidence: "published",
+          title: "Saint Stanislaus, Meriden's Polish Parish",
+          text: "Saint Stanislaus parish in Meriden was established in 1891, and in 1893 it built the first Polish Roman Catholic church in Connecticut, dedicated on 8 January 1893. It is the oldest Polish parish in the Archdiocese of Hartford, and the Renkiewicz, Duszlak, and Michalski families were part of this parish community, where several are buried in Saint Stanislaus Cemetery.",
+          personId: "anna-duslak",
+          personLabel: "Anna “Sally” Duszlak"
+        },
+        {
+          era: "1870s",
+          confidence: "published",
+          title: "Woonsocket's French Canadian Mother Parish",
+          text: "Precious Blood Parish, where Jean-Baptiste Boucher and Arzelie Benoit married in 1876, is the mother parish of Woonsocket's French Canadian population, which took a leading role in the city as it grew into a Blackstone River textile center. Its church complex, built from the 1870s, stands as a landmark of that French Canadian community.",
+          personId: "jb-boucher",
+          personLabel: "Jean-Baptiste Boucher"
         }
       ],
       people: {
@@ -464,6 +480,22 @@ export const kelseyConfig = {
           confidence: "verified",
           title: "Pennsylvania Anthracite Country & Nova Scotia Roots",
           text: "William L. Eroh Sr. and Elizabeth Thirloway, daughter of William Thirloway and Margaret Bowers, raised their family in Mount Carmel, Pennsylvania's anthracite coal region; William is buried at Odd Fellows Cemetery in Centralia. On the Bowe side, Almeda F. Patterson was born in Nova Scotia and married Joseph Francis Bowe in Southington, Connecticut, in 1914.",
+          personId: "william-eroh",
+          personLabel: "William L. Eroh Sr."
+        },
+        {
+          era: "1838 – 1839",
+          confidence: "published",
+          title: "The Bloodless Aroostook War",
+          text: "In 1838–39 the disputed boundary between Maine and New Brunswick flared into the Aroostook War, a bloodless standoff in which officials from both sides arrested “trespassers” and Maine called for 10,000 militia volunteers. The dispute was settled by the 1842 Webster–Ashburton Treaty, which fixed the border through the Aroostook and Madawaska country where the DeMerchant, Richardson, Gallagher, and Fitzsimmons families lived.",
+          personId: "george-demerchant",
+          personLabel: "George F. DeMerchant"
+        },
+        {
+          era: "1790 – 1930",
+          confidence: "published",
+          title: "Mount Carmel in Pennsylvania's Coal Region",
+          text: "Mount Carmel, in Northumberland County's Western Middle Anthracite Field, saw anthracite coal discovered nearby in 1790, and mining grew rapidly after the railroad arrived in 1854. The borough reached its peak population in the early 20th century, anchored by large operations such as the Alaska and Scott collieries; William L. Eroh Sr. and Elizabeth Thirloway lived there with their children in 1920.",
           personId: "william-eroh",
           personLabel: "William L. Eroh Sr."
         }

@@ -301,7 +301,7 @@ export function initFamilyTree(config) {
   const CONFIDENCE = {
     verified: { label: "Verified record", cls: "hist-badge-verified" },
     county: { label: "County history", cls: "hist-badge-county" },
-    published: { label: "Published record", cls: "hist-badge-county" },
+    published: { label: "Published history", cls: "hist-badge-county" },
     tradition: { label: "Family tradition", cls: "hist-badge-tradition" }
   };
 
@@ -385,7 +385,7 @@ export function initFamilyTree(config) {
       escapeHtml(branch.tabLabel) +
       "</p>" +
       '<h2 class="history-title" id="history-heading">Significant Connections to History</h2>' +
-      '<p class="history-sub">Moments where this branch of the family touches larger history. Each card notes whether it rests on a verified record, a published county history, or family tradition.</p>' +
+      '<p class="history-sub">Moments where this branch of the family touches larger history. Each card notes whether it rests on a verified family record, a published county or historical source, or family tradition.</p>' +
       "</div>" +
       '<div class="history-grid">' +
       cards +
