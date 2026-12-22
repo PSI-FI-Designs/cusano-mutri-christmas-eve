@@ -6,6 +6,49 @@ export const strohGilbertConfig = {
       treeTitle: "Stroh & DiBiase Ancestry · 6 Generations",
       rootId: "stroh-siblings",
       defaultSelectedId: "b1",
+      historyHighlights: [
+        {
+          era: "1777",
+          confidence: "tradition",
+          title: "Breakfast for General Washington at Brandywine",
+          text: "According to the 1906 Wyoming Valley family sketch, Christina Strauss was visiting a friend near Lancaster on the morning of the Battle of Brandywine and helped cook and serve breakfast for General George Washington.",
+          personId: "christina-strauss",
+          personLabel: "Christina Strauss"
+        },
+        {
+          era: "1776 – 1782",
+          confidence: "tradition",
+          title: "Revolutionary War & the Battle of Trenton Tradition",
+          text: "The 1906 county history preserves family tradition that Henry (Heinrich) Stroh fought in the Revolutionary War and was wounded at Trenton. Northampton County militia rolls list a “Henery Strows” in 1780–1782, though primary records have not yet proven that he is the same man.",
+          personId: "henry-stroh",
+          personLabel: "Henry (Heinrich) Stroh"
+        },
+        {
+          era: "1839",
+          confidence: "county",
+          title: "The Old Forty Fort Tavern & the War of 1812",
+          text: "Henry Stroh (1792–1851)—a War of 1812 sergeant, fellow miller, and likely older brother of Peter Stroh—bought the riverbank Forty Fort Tavern beside “The Raft and Ark Eddy” on the Susquehanna in 1839. His widow Margaret ran it for years, and their son Henry fought in the Civil War and served nearly 20 years as sexton of the Forty Fort Cemetery.",
+          personId: "peter-stroh",
+          personLabel: "Peter Stroh"
+        },
+        {
+          era: "1862 – 1946",
+          confidence: "verified",
+          title: "Three Consecutive Generations of U.S. Military Service",
+          text: "Amos Stroh served as a private in Company H, 19th Pennsylvania Militia, in 1862. His grandson Louis Stroh served in the U.S. Navy in World War I, and Louis's son William Francis Stroh I served with the 200th General Hospital in France in World War II.",
+          personId: "b1",
+          personLabel: "William Francis Stroh I",
+          link: { href: "../b1/", label: "WWII morning-report history →" }
+        },
+        {
+          era: "1913",
+          confidence: "verified",
+          title: "From Cusano Mutri, Italy to Bristol, Connecticut",
+          text: "Born in Cusano Mutri, a mountain town in the Matese range of Campania, Tomaso DiBiase arrived in New York on 11 June 1913 aboard the steamship Berlin. He settled in Bristol, Connecticut, bringing the family's roots from the Matese Mountains to central Connecticut.",
+          personId: "tomaso-dibiase",
+          personLabel: "Tomaso DiBiase"
+        }
+      ],
       people: {
         "stroh-siblings": {
           id: "stroh-siblings",
@@ -482,6 +525,32 @@ export const strohGilbertConfig = {
       treeTitle: "Gilbert & Ouellette Ancestry · 5 Generations",
       rootId: "gilbert-siblings",
       defaultSelectedId: "donald-gilbert",
+      historyHighlights: [
+        {
+          era: "1954 – 1956",
+          confidence: "verified",
+          title: "Korean War Army Service",
+          text: "Born in Waterbury to French Canadian immigrants Valère and Augustine Gilbert, Donald Claude Gilbert served in the U.S. Army during the Korean War era from 1954 to 1956. He married Bernadette Ouellette in Waterbury, Connecticut, on 5 September 1959.",
+          personId: "donald-gilbert",
+          personLabel: "Donald Claude Gilbert"
+        },
+        {
+          era: "1925",
+          confidence: "verified",
+          title: "The Quebec-to-New England Migration",
+          text: "Valère and Augustine Gilbert, married in Saint-Joseph-de-Beauce in 1922, crossed into the United States at Newport, Vermont, in December 1925 and settled in Waterbury, Connecticut. Their move was part of the historic French Canadian migration into Connecticut's industrial cities.",
+          personId: "valere-gilbert",
+          personLabel: "Valère Gilbert"
+        },
+        {
+          era: "1870s – 1920s",
+          confidence: "verified",
+          title: "Madawaska & Lac Baker Borderland Roots",
+          text: "Blacksmith Joseph Edmond Ouellette married Marie Émilie Beaulieu, one of 18 children, in Lac Baker, New Brunswick, on 7 June 1922. The Ouellet and Beaulieu lines spanned the French Canadian borderland of Lac Baker, New Brunswick, and Sainte-Luce, Maine, across the St. John River.",
+          personId: "edmond-ouellette",
+          personLabel: "Edmond Ouellette"
+        }
+      ],
       people: {
         "gilbert-siblings": {
           id: "gilbert-siblings",

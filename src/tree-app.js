@@ -6,6 +6,7 @@ export function initFamilyTree(config) {
   const treeTitleEl = document.getElementById("tree-branch-title");
   const treeCanvasEl = document.getElementById("tree-canvas");
   const detailEl = document.getElementById("detail-window");
+  const historyEl = document.getElementById("history-section");
 
   const urlBranch = new URLSearchParams(window.location.search).get("branch");
   let activeBranchKey = urlBranch && config.branches[urlBranch] ? urlBranch : config.defaultBranch;
@@ -297,10 +298,110 @@ export function initFamilyTree(config) {
     });
   }
 
+  const CONFIDENCE = {
+    verified: { label: "Verified record", cls: "hist-badge-verified" },
+    county: { label: "County history", cls: "hist-badge-county" },
+    published: { label: "Published record", cls: "hist-badge-county" },
+    tradition: { label: "Family tradition", cls: "hist-badge-tradition" }
+  };
+
+  function inspectPerson(id) {
+    const branch = getBranch();
+    if (!branch.people[id]) return;
+    selectedId = id;
+    updateSelectionUI();
+    renderDetail();
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    detailEl.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    const card = treeCanvasEl.querySelector('[data-person-id="' + id + '"]');
+    if (card && card.parentElement) {
+      // Bring the selected card into the horizontally scrolling tree without moving the page.
+      const scroller = card.closest(".tree-scroll");
+      if (scroller) {
+        const c = card.getBoundingClientRect();
+        const s = scroller.getBoundingClientRect();
+        scroller.scrollLeft += c.left - s.left - (s.width - c.width) / 2;
+      }
+    }
+  }
+
+  function renderHistory() {
+    if (!historyEl) return;
+    const branch = getBranch();
+    const items = (branch.historyHighlights || []).filter((h) => branch.people[h.personId]);
+    if (!items.length) {
+      historyEl.innerHTML = "";
+      historyEl.hidden = true;
+      return;
+    }
+    historyEl.hidden = false;
+    const cards = items
+      .map((h) => {
+        const conf = CONFIDENCE[h.confidence] || CONFIDENCE.published;
+        const person = branch.people[h.personId];
+        return (
+          '<article class="hist-card hist-' +
+          escapeHtml(h.confidence || "published") +
+          '">' +
+          '<div class="hist-top">' +
+          '<span class="hist-era">' +
+          escapeHtml(h.era) +
+          "</span>" +
+          '<span class="hist-badge ' +
+          conf.cls +
+          '">' +
+          escapeHtml(conf.label) +
+          "</span>" +
+          "</div>" +
+          '<h3 class="hist-title">' +
+          escapeHtml(h.title) +
+          "</h3>" +
+          '<p class="hist-text">' +
+          escapeHtml(h.text) +
+          "</p>" +
+          '<div class="hist-actions">' +
+          '<button type="button" class="hist-inspect" data-inspect-id="' +
+          escapeHtml(h.personId) +
+          '" aria-label="Inspect ' +
+          escapeHtml(person.name) +
+          ' on the tree">' +
+          "<span>" +
+          escapeHtml(h.personLabel || person.shortName || person.name) +
+          '</span><span class="hist-arrow" aria-hidden="true">↑</span>' +
+          "</button>" +
+          (h.link
+            ? '<a class="hist-link" href="' + escapeHtml(h.link.href) + '">' + escapeHtml(h.link.label) + "</a>"
+            : "") +
+          "</div>" +
+          "</article>"
+        );
+      })
+      .join("");
+
+    historyEl.innerHTML =
+      '<div class="history-frame">' +
+      '<div class="history-head">' +
+      '<p class="history-eyebrow">' +
+      escapeHtml(branch.tabLabel) +
+      "</p>" +
+      '<h2 class="history-title" id="history-heading">Significant Connections to History</h2>' +
+      '<p class="history-sub">Moments where this branch of the family touches larger history. Each card notes whether it rests on a verified record, a published county history, or family tradition.</p>' +
+      "</div>" +
+      '<div class="history-grid">' +
+      cards +
+      "</div>" +
+      "</div>";
+
+    historyEl.querySelectorAll("[data-inspect-id]").forEach((btn) => {
+      btn.addEventListener("click", () => inspectPerson(btn.dataset.inspectId));
+    });
+  }
+
   function renderAll() {
     renderTabs();
     renderTree();
     renderDetail();
+    renderHistory();
   }
 
   selectedId = getBranch().defaultSelectedId;

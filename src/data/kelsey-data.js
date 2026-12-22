@@ -6,6 +6,32 @@ export const kelseyConfig = {
       treeTitle: "Renkiewicz & Boucher Ancestry · 5 Generations",
       rootId: "aimee",
       defaultSelectedId: "norman-renkiewicz",
+      historyHighlights: [
+        {
+          era: "1952",
+          confidence: "verified",
+          title: "U.S. Marine Corps in the Korean War",
+          text: "Norman George Renkiewicz served with Fox Company, 2nd Battalion, 1st Marines in Korea and was wounded in action on 5 January 1952.",
+          personId: "norman-renkiewicz",
+          personLabel: "Norman G. Renkiewicz"
+        },
+        {
+          era: "1890s – 1900s",
+          confidence: "verified",
+          title: "Polish Immigration to Meriden, Connecticut",
+          text: "Thomas and Katherine Renkiewicz were part of the late-19th-century Polish immigrant wave that settled in Meriden. Wojciech Duszlak and Katie Kania, and John (Jan) Michalski and Eva Smieszek—who married in Meriden on 5 November 1902—also made their homes there, among Meriden's close-knit Polish American parish community at Saint Stanislaus.",
+          personId: "thomas-renkiewicz",
+          personLabel: "Thomas Renkiewicz"
+        },
+        {
+          era: "1870s – 1900s",
+          confidence: "verified",
+          title: "French Canadian Roots from Quebec to New England",
+          text: "Jean-Baptiste Boucher and Arzelie Benoit married at Precious Blood Parish in Woonsocket, Rhode Island, in 1876, and their son Adolph was born in Worcester, Massachusetts, in 1889. Tancrede (“Frank D.”) Dontigney and Leda Grimard, born in Quebec in 1858, settled in Meriden, where both are buried at Saint Laurent Cemetery.",
+          personId: "adolph-boucher",
+          personLabel: "Adolph Boucher"
+        }
+      ],
       people: {
         aimee: {
           id: "aimee",
@@ -416,6 +442,32 @@ export const kelseyConfig = {
       treeTitle: "Gallagher & Bowe Ancestry · 6 Generations",
       rootId: "mark-gallagher",
       defaultSelectedId: "philip-gallagher",
+      historyHighlights: [
+        {
+          era: "1953 – 1957",
+          confidence: "verified",
+          title: "Early Cold War Air Force & Naval Reserve Service",
+          text: "Born in Limestone, Maine, Philip Leroy Gallagher served in the U.S. Naval Reserve in 1953 and then in the U.S. Air Force from 1953 to 1957. He married Joan Norma Bowe and made his home in Meriden, Connecticut.",
+          personId: "philip-gallagher",
+          personLabel: "Philip L. Gallagher"
+        },
+        {
+          era: "1800s – 1900s",
+          confidence: "verified",
+          title: "The Aroostook County & New Brunswick Borderland",
+          text: "The Gallagher, DeMerchant, Richardson, Fitzsimmons, and Adams lines lived around Limestone and Caribou, Maine, with DeMerchant and Richardson roots across the border in Carleton County, New Brunswick. Later generations, including Lenwood Chester Gallagher and Veleda Mary Fitzsimmons, moved south to central Connecticut.",
+          personId: "chester-gallagher",
+          personLabel: "Chester Roy Gallagher"
+        },
+        {
+          era: "1800s – 1900s",
+          confidence: "verified",
+          title: "Pennsylvania Anthracite Country & Nova Scotia Roots",
+          text: "William L. Eroh Sr. and Elizabeth Thirloway, daughter of William Thirloway and Margaret Bowers, raised their family in Mount Carmel, Pennsylvania's anthracite coal region; William is buried at Odd Fellows Cemetery in Centralia. On the Bowe side, Almeda F. Patterson was born in Nova Scotia and married Joseph Francis Bowe in Southington, Connecticut, in 1914.",
+          personId: "william-eroh",
+          personLabel: "William L. Eroh Sr."
+        }
+      ],
       people: {
         "mark-gallagher": {
           id: "mark-gallagher",
