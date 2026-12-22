@@ -10,6 +10,8 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, "index.html"),
         b1: resolve(import.meta.dirname, "b1/index.html"),
+        tree: resolve(import.meta.dirname, "tree/index.html"),
+        kelsey: resolve(import.meta.dirname, "kelsey/index.html"),
       },
     },
   },
