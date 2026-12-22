@@ -548,3 +548,21 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .card { transition: none; }
 }
+
+.top .b1-link {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(224, 177, 92, 0.4);
+  color: var(--straw);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  line-height: 1.3;
+}
+
+.top .b1-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
