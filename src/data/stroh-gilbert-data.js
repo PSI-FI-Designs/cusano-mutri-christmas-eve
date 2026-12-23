@@ -16,10 +16,10 @@ export const strohGilbertConfig = {
           "personLabel": "Christina Strauss"
         },
         {
-          "era": "1776 – 1782",
+          "era": "1776 – 1783",
           "confidence": "tradition",
-          "title": "Revolutionary War & the Battle of Trenton Tradition",
-          "text": "The 1906 county history preserves family tradition that Henry (Heinrich) Stroh fought in the Revolutionary War and was wounded at Trenton. Northampton County militia rolls list a “Henery Strows” in 1780–1782, though primary records have not yet proven that he is the same man.",
+          "title": "Revolutionary War & the Battle of Trenton (Unconfirmed Tradition)",
+          "text": "The 1906 county history preserves family tradition that Henry (Heinrich) Stroh fought in the Revolutionary War and was wounded at Trenton, but primary checks of New Jersey's Official Register, the Pennsylvania Archives, and the National Archives pension index found no record of Trenton service. Pennsylvania rolls do list an Ensign “Henery Strows” / “Henry Strous” in Northampton County (Lehigh Township) in 1780–1783—a plausible match that remains unproven.",
           "personId": "henry-stroh",
           "personLabel": "Henry (Heinrich) Stroh"
         },
@@ -841,12 +841,12 @@ export const strohGilbertConfig = {
           "confidence": "verified",
           "spouseId": "christina-strauss",
           "bio": [
-            "Earliest documented ancestor on the Stroh line. Henry (Heinrich) Stroh appears in the 1790 U.S. Census in Hereford Township, Berks County, and in the 1800 U.S. Census in Upper Milford Township, Northampton County, Pennsylvania, with an 1825 Northampton County probate record.",
+            "Henry (Heinrich) Stroh appears in the 1790 U.S. Census in Hereford Township, Berks County, and in the 1800 U.S. Census in Upper Milford Township, Northampton County, Pennsylvania, with an 1825 Northampton County probate record.",
             "His sons were all millers who moved north to Luzerne County in 1825 to operate George Hollenback's mill."
           ],
           "highlight": {
-            "label": "Family tradition (1906 county history)",
-            "text": "The 1906 Genealogical and Family History of the Wyoming and Lackawanna Valleys records family tradition that Henry's father, David Stroh, immigrated from Germany in 1742 and settled in New Jersey, and that Henry fought in the Revolutionary War and was wounded at the Battle of Trenton. (Militia rolls list a 'Henery Strows' in Northampton County in 1780–1782, though primary records have not yet proven the link.)"
+            "label": "Family tradition · Unconfirmed",
+            "text": "The 1906 Genealogical and Family History of the Wyoming and Lackawanna Valleys records family tradition that Henry's father, David Stroh, immigrated from Germany in 1742 and settled in New Jersey, and that Henry fought in the Revolutionary War and was wounded at the Battle of Trenton. Primary checks of New Jersey's Official Register, the Pennsylvania Archives, and the National Archives pension index found no record of Trenton service; Pennsylvania militia rolls do list an Ensign 'Henery Strows' / 'Henry Strous' in Northampton County (Lehigh Township, 1780–1783), a plausible match that remains unproven."
           },
           "sources": [
             "1790 U.S. Census (Hereford Twp., Berks Co., PA)",
