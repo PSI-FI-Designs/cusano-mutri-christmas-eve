@@ -841,8 +841,8 @@ export const strohGilbertConfig = {
           "confidence": "verified",
           "spouseId": "christina-strauss",
           "bio": [
-            "Henry (Heinrich) Stroh appears in the 1790 U.S. Census in Hereford Township, Berks County, and in the 1800 U.S. Census in Upper Milford Township, Northampton County, Pennsylvania, with an 1825 Northampton County probate record.",
-            "His sons were all millers who moved north to Luzerne County in 1825 to operate George Hollenback's mill."
+            "Henry (Heinrich) Stroh married Christina E. Strauss—daughter of Berks County militia captain David Strauss—around 1782 in Northampton County, Pennsylvania. He appears in the 1790 U.S. Census in Hereford Township, Berks County, and in the 1800 U.S. Census in Upper Milford Township, Northampton County, with an 1825 Northampton County probate record.",
+            "He and Christina are buried at Forty Fort Cemetery in Luzerne County, where their sons—all millers—moved in 1825 to operate George Hollenback's mill."
           ],
           "highlight": {
             "label": "Family tradition · Unconfirmed",
@@ -892,7 +892,7 @@ export const strohGilbertConfig = {
           "confidence": "published",
           "spouseId": "henry-stroh",
           "bio": [
-            "Born in Germany and brought to Pennsylvania as a young child around 1765, Christina Strauss grew up near Bethlehem in Northampton County before marrying Henry Stroh."
+            "Born in Germany and brought to Pennsylvania as a young child around 1765, Christina Strauss—daughter of Berks County militia captain David Strauss—grew up near Bethlehem in Northampton County before marrying Henry (Heinrich) Stroh around 1782. She and Henry are buried at Forty Fort Cemetery in Luzerne County."
           ],
           "highlight": {
             "label": "Family tradition (1906 county history)",
