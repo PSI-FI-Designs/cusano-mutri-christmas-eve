@@ -23,17 +23,46 @@ const statusEl = document.getElementById("status");
 let index = 0;
 let map = null;
 
+function buildFigure(fig) {
+  const href = import.meta.env.BASE_URL + fig.src;
+  const figure = document.createElement("figure");
+  figure.className = "place-map";
+  const link = document.createElement("a");
+  link.href = href;
+  link.target = "_blank";
+  link.rel = "noopener";
+  const img = document.createElement("img");
+  img.src = href;
+  img.width = fig.width;
+  img.height = fig.height;
+  img.decoding = "async";
+  img.alt = fig.alt;
+  link.appendChild(img);
+  const caption = document.createElement("figcaption");
+  caption.textContent = fig.caption;
+  if (fig.hint) {
+    const hintEl = document.createElement("span");
+    hintEl.className = "place-map-hint";
+    hintEl.textContent = fig.hint;
+    caption.appendChild(hintEl);
+  }
+  figure.append(link, caption);
+  return figure;
+}
+
 function renderStop(i) {
   const stop = STOPS[i];
   eyebrow.textContent = stop.eyebrow;
   title.textContent = stop.title;
   kicker.textContent = stop.kicker;
   body.replaceChildren();
-  for (const paragraph of stop.paragraphs) {
+  stop.paragraphs.forEach((paragraph, i) => {
     const p = document.createElement("p");
     p.textContent = paragraph;
     body.appendChild(p);
-  }
+    // The location map follows the paragraph that introduces where the village is.
+    if (stop.figure && i === 1) body.appendChild(buildFigure(stop.figure));
+  });
   body.scrollTop = 0;
   const markScroll = () => {
     body.classList.toggle("can-scroll", body.scrollHeight > body.clientHeight + 2);

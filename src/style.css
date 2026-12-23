@@ -588,3 +588,41 @@ button:focus-visible {
   border-color: rgba(224, 177, 92, 0.7);
   color: var(--ivory);
 }
+
+/* Location map inside the story card (Cusano Mutri stop) */
+.card-body .place-map {
+  margin: 12px 0 4px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(224, 177, 92, 0.4);
+}
+
+.card-body .place-map a { display: block; }
+
+.card-body .place-map a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+
+.card-body .place-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1c1814;
+}
+
+.card-body .place-map figcaption {
+  padding: 10px 12px 12px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ivory);
+}
+
+.card-body .place-map .place-map-hint {
+  display: block;
+  margin-top: 5px;
+  font-size: 11.5px;
+  letter-spacing: 0.03em;
+  color: var(--ivory-dim);
+}

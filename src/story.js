@@ -12,6 +12,14 @@ export const STOPS = [
       "It begins with Susan DiBiase Stroh. Her family comes from Cusano Mutri — stone lanes in the Matese, about 450 meters up, in the province of Benevento.",
       "The village is counted among I Borghi più belli d’Italia, the most beautiful villages in Italy. The two bottles on your table grew in the hills of her homeland. Follow them south.",
     ],
+    figure: {
+      src: "images/cusano-mutri-map.jpg",
+      width: 1180,
+      height: 1407,
+      alt: "Topographic map titled Where Cusano Mutri Is: Cusano Mutri, labeled DiBiase family roots, in the Matese mountains, about 11 miles (a 25-minute drive) west of Pontelandolfo, with Cerreto Sannita between them, Benevento to the southeast, Naples on the coast to the southwest, and an inset showing the area within Italy.",
+      caption: "Where Cusano Mutri is: the DiBiase family roots sit in the Matese mountains of inland Campania, in the Province of Benevento (the hill country known as the Sannio), about an hour northeast of Naples and about 11 miles (a 25-minute drive) west of Pontelandolfo.",
+      hint: "Tap the map to see it full size.",
+    },
     facts: ["41.339° N", "14.509° E", "about 450 m"],
     place: {
       lat: 41.3389,
