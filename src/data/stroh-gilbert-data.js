@@ -142,7 +142,38 @@ export const strohGilbertConfig = {
             "U.S. Army Morning Reports (200th General Hospital, 1944–1945)",
             "NARA WWII Army Enlistment Records",
             "Connecticut Death Index",
-            "Find a Grave #54943368 (St. Joseph Cemetery, Bristol)"
+            "Find a Grave #54943368 (St. Joseph Cemetery, Bristol)",
+            "U.S., Headstone Applications for Military Veterans, 1861-1985",
+            "U.S., Department of Veterans Affairs BIRLS Death File, 1850-2020",
+            "U.S., Social Security Death Index, 1935-2014",
+            "U.S., Obituary Collection, 1930-Current",
+            "Virginia, U.S., Marriage Records, 1936-2014",
+            "U.S., Social Security Applications and Claims Index, 1936-2007",
+            "1940 United States Federal Census"
+          ],
+          "marriage": "19 August 1959 · Arlington, Virginia",
+          "timeline": [
+            {
+              "year": "Before 1951",
+              "label": "Residence",
+              "place": "New York"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Kings, New York",
+              "detail": "Clerks, general office · Single, without dependents"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Wolcott, Connecticut",
+              "detail": "Married"
+            }
+          ],
+          "occupation": "Clerks, general office",
+          "recordNotes": [
+            "Birth date per family (William) and gravestone; the June 10 date came from the 1959 Virginia marriage record index."
           ]
         },
         "susan-dibiase": {
@@ -154,7 +185,7 @@ export const strohGilbertConfig = {
           "years": "1927 – 2009",
           "datesLine": "1927 – 24 September 2009",
           "shortPlace": "Bristol & Waterbury, CT",
-          "birth": "1927 · Connecticut",
+          "birth": "15 August 1927 · Connecticut",
           "death": "24 September 2009 · Waterbury, Connecticut",
           "burial": "Saint Joseph Cemetery, Bristol, Connecticut",
           "confidence": "verified",
@@ -176,7 +207,49 @@ export const strohGilbertConfig = {
           "sources": [
             "Connecticut Death Index (24 Sep 2009, Waterbury)",
             "Find a Grave (Saint Joseph Cemetery, Bristol)",
-            "Family records & oral history"
+            "Family records & oral history",
+            "1940 United States Federal Census",
+            "U.S., Social Security Death Index, 1935-2014",
+            "1930 United States Federal Census",
+            "U.S., Obituary Collection, 1930-Current",
+            "Virginia, U.S., Marriage Records, 1936-2014",
+            "Connecticut, U.S., Federal Naturalization Records, 1790-1996"
+          ],
+          "marriage": "19 August 1959 · Arlington, Virginia",
+          "timeline": [
+            {
+              "year": "1930",
+              "label": "1930 U.S. Census",
+              "place": "Bristol, Bristol, Hartford, Connecticut",
+              "detail": "Daughter · Single"
+            },
+            {
+              "year": "1935",
+              "label": "Residence",
+              "place": "Bristol, Hartford, Connecticut"
+            },
+            {
+              "year": "1940",
+              "label": "1940 U.S. Census",
+              "place": "Bristol, Bristol, Hartford, Connecticut",
+              "detail": "Daughter · Single"
+            },
+            {
+              "year": "Before 1951",
+              "label": "Residence",
+              "place": "Connecticut"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Wolcott, Bristol"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Wolcott, New Haven, Connecticut",
+              "detail": "Widowed"
+            }
           ]
         },
         "louis-stroh": {
@@ -207,7 +280,28 @@ export const strohGilbertConfig = {
             "NYC Marriage Certificate #10497 (3 Sep 1922, Brooklyn)",
             "1900 Queens NY & 1910 Olyphant PA U.S. Censuses",
             "U.S. Veterans' Gravesites (Long Island National Cemetery)",
-            "1942 U.S. WWII Draft Registration"
+            "1942 U.S. WWII Draft Registration",
+            "U.S., Social Security Applications and Claims Index, 1936-2007"
+          ],
+          "timeline": [
+            {
+              "year": "1900",
+              "label": "1900 U.S. Census",
+              "place": "Queens Ward 1, Queens, New York",
+              "detail": "At School · Son · Single"
+            },
+            {
+              "year": "1910",
+              "label": "1910 U.S. Census",
+              "place": "Olyphant Ward 1, Lackawanna, Pennsylvania",
+              "detail": "Car Runner · Son · Single"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Kingston, New York",
+              "detail": "Head of household"
+            }
           ]
         },
         "may-mcdonnell": {
@@ -232,7 +326,16 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "NYC Marriage Certificate #10497 (3 Sep 1922, Brooklyn)",
-            "1910 U.S. Census (Pittston, Luzerne County, PA)"
+            "1910 U.S. Census (Pittston, Luzerne County, PA)",
+            "U.S., World War II Draft Registration Cards, 1942"
+          ],
+          "timeline": [
+            {
+              "year": "1910",
+              "label": "1910 U.S. Census",
+              "place": "Pittston Ward 6, Luzerne, Pennsylvania",
+              "detail": "Daughter · Single"
+            }
           ]
         },
         "tomaso-dibiase": {
@@ -260,8 +363,55 @@ export const strohGilbertConfig = {
             "New York Passenger Arrival List (SS Berlin, 11 Jun 1913)",
             "U.S. WWI Draft Registration",
             "1930 & 1940 U.S. Censuses (Bristol, CT)",
-            "Connecticut Death Index (19 Aug 1942, Bristol)"
-          ]
+            "Connecticut Death Index (19 Aug 1942, Bristol)",
+            "1920 United States Federal Census",
+            "Global, Find a Grave® Index for Burials at Sea and other Select Burial Locations, 1300s-Current",
+            "Connecticut, U.S., Federal Naturalization Records, 1790-1996"
+          ],
+          "timeline": [
+            {
+              "year": "1913",
+              "label": "Arrival"
+            },
+            {
+              "year": "1914",
+              "label": "Arrival"
+            },
+            {
+              "year": "1917-1918",
+              "label": "Residence",
+              "place": "Hartford County, Connecticut"
+            },
+            {
+              "year": "1920",
+              "label": "1920 U.S. Census",
+              "place": "Bristol, Hartford, Connecticut",
+              "detail": "Machine Operator · Head of household · Married"
+            },
+            {
+              "year": "1930",
+              "label": "1930 U.S. Census",
+              "place": "Bristol, Bristol, Hartford, Connecticut",
+              "detail": "Watchman · Head of household · Married"
+            },
+            {
+              "year": "1935",
+              "label": "Residence",
+              "place": "Bristol, Milano"
+            },
+            {
+              "year": "1940",
+              "label": "1940 U.S. Census",
+              "place": "Bristol, Bristol, Hartford, Connecticut",
+              "detail": "Sweeper · Head of household · Married"
+            },
+            {
+              "year": "—",
+              "label": "Departure",
+              "place": "Naples Italy"
+            }
+          ],
+          "occupation": "Machine Operator (1920); Watchman (1930); Sweeper (1940)"
         },
         "mary-manca": {
           "id": "mary-manca",
@@ -282,8 +432,51 @@ export const strohGilbertConfig = {
           "sources": [
             "1920, 1930 & 1940 U.S. Censuses (Bristol, CT)",
             "Connecticut Death Index (31 Aug 1967, Bristol)",
-            "Obituary & family records"
-          ]
+            "Obituary & family records",
+            "U.S., Obituary Collection, 1930-Current",
+            "Global, Find a Grave® Index for Burials at Sea and other Select Burial Locations, 1300s-Current",
+            "Connecticut, U.S., Federal Naturalization Records, 1790-1996"
+          ],
+          "timeline": [
+            {
+              "year": "1912",
+              "label": "Arrival"
+            },
+            {
+              "year": "1914",
+              "label": "Arrival"
+            },
+            {
+              "year": "1920",
+              "label": "1920 U.S. Census",
+              "place": "Bristol, Hartford, Connecticut",
+              "detail": "Wife · Married"
+            },
+            {
+              "year": "1930",
+              "label": "1930 U.S. Census",
+              "place": "Bristol, Bristol, Hartford, Connecticut",
+              "detail": "Wife · Married"
+            },
+            {
+              "year": "1935",
+              "label": "Residence",
+              "place": "Bristol, Milano"
+            },
+            {
+              "year": "1940",
+              "label": "1940 U.S. Census",
+              "place": "Bristol, Bristol, Hartford, Connecticut",
+              "detail": "House Work · Wife · Married"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Bristol, Hartford, Connecticut",
+              "detail": "Married"
+            }
+          ],
+          "occupation": "House Work (1940)"
         },
         "william-g-stroh": {
           "id": "william-g-stroh",
@@ -294,7 +487,7 @@ export const strohGilbertConfig = {
           "years": "c. 1858 – 1907",
           "datesLine": "c. 1858/1860 – 17 July 1907",
           "shortPlace": "Pittston, PA → Brooklyn, NY",
-          "birth": "c. 1858–1860 · Pittston, Luzerne County, Pennsylvania",
+          "birth": "January 1860 · Pittston, Luzerne County, Pennsylvania",
           "death": "17 July 1907 · Brooklyn (Kings County), New York",
           "burial": "West Pittston, Pennsylvania",
           "occupation": "Carpenter & wagonmaker",
@@ -308,7 +501,31 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "1860, 1870 & 1880 U.S. Censuses (Pittston / West Pittston, PA)",
-            "NYC Death Certificate #14367 (17 Jul 1907, Kings County)"
+            "NYC Death Certificate #14367 (17 Jul 1907, Kings County)",
+            "1900 United States Federal Census",
+            "New York, New York, U.S., Extracted Death Index, 1862-1948",
+            "U.S., Social Security Applications and Claims Index, 1936-2007",
+            "New York, New York, U.S., Index to Death Certificates, 1862-1948"
+          ],
+          "marriage": "1881",
+          "timeline": [
+            {
+              "year": "1870",
+              "label": "1870 U.S. Census",
+              "place": "Pittston, Luzerne, Pennsylvania"
+            },
+            {
+              "year": "1880",
+              "label": "1880 U.S. Census",
+              "place": "Pittston, Luzerne, Pennsylvania",
+              "detail": "Wagonmaker · Son · Single"
+            },
+            {
+              "year": "1900",
+              "label": "1900 U.S. Census",
+              "place": "Queens Ward 1, Queens, New York",
+              "detail": "Carpenter · Head of household · Married"
+            }
           ]
         },
         "ellen-mcnamara": {
@@ -331,9 +548,35 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "Pennsylvania Death Certificate (5 Nov 1922, Olyphant)",
-            "1900 Queens NY & 1910 Olyphant PA U.S. Censuses"
+            "1900 Queens NY & 1910 Olyphant PA U.S. Censuses",
+            "U.S., Find a Grave® Index, 1600s-Current",
+            "U.S., Social Security Applications and Claims Index, 1936-2007"
           ],
-          "motherId": "ellen-mahon"
+          "motherId": "ellen-mahon",
+          "burial": "Pittston, Luzerne County, Pennsylvania",
+          "marriage": "1881",
+          "timeline": [
+            {
+              "year": "1878",
+              "label": "Arrival"
+            },
+            {
+              "year": "1879",
+              "label": "Arrival"
+            },
+            {
+              "year": "1900",
+              "label": "1900 U.S. Census",
+              "place": "Queens Ward 1, Queens, New York",
+              "detail": "Wife · Married"
+            },
+            {
+              "year": "1910",
+              "label": "1910 U.S. Census",
+              "place": "Olyphant Ward 1, Lackawanna, Pennsylvania",
+              "detail": "Head of household · Widowed"
+            }
+          ]
         },
         "michael-mcnamara": {
           "id": "michael-mcnamara",
@@ -351,11 +594,14 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "Pennsylvania Death Record (1 Feb 1912, Pittston Twp.)",
-            "Daughter Ellen's Pennsylvania Death Certificate"
+            "Daughter Ellen's Pennsylvania Death Certificate",
+            "U.S., Find a Grave® Index, 1600s-Current"
           ],
           "fatherId": "andrew-mcnamara",
           "motherId": "bridget-reap-mcnamara",
-          "spouseId": "ellen-mahon"
+          "spouseId": "ellen-mahon",
+          "birth": "Ireland",
+          "burial": "Pittston, Luzerne County, Pennsylvania"
         },
         "frank-mcdonnell": {
           "id": "frank-mcdonnell",
@@ -366,7 +612,7 @@ export const strohGilbertConfig = {
           "years": "c. 1875 – 1913",
           "datesLine": "1875/1877 – 2 July 1913",
           "shortPlace": "Pittston, PA",
-          "birth": "c. 1875–1877 · Pennsylvania",
+          "birth": "December 1877 · Pennsylvania",
           "death": "2 July 1913 · Pittston, Luzerne County, Pennsylvania",
           "burial": "St. John the Evangelist Cemetery, Pittston, PA",
           "occupation": "Engineer",
@@ -378,10 +624,19 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "1910 U.S. Census (Pittston, PA)",
-            "Pennsylvania Death & Burial Records (St. John the Evangelist, 1913)"
+            "Pennsylvania Death & Burial Records (St. John the Evangelist, 1913)",
+            "U.S., Find a Grave® Index, 1600s-Current"
           ],
           "fatherId": "patrick-mcdonnell",
-          "motherId": "winifred-nina-kearns"
+          "motherId": "winifred-nina-kearns",
+          "timeline": [
+            {
+              "year": "1910",
+              "label": "1910 U.S. Census",
+              "place": "Pittston Ward 6, Luzerne, Pennsylvania",
+              "detail": "Engineer · Head of household · Married"
+            }
+          ]
         },
         "loretta-callahan": {
           "id": "loretta-callahan",
@@ -392,7 +647,7 @@ export const strohGilbertConfig = {
           "years": "1878 – 1933",
           "datesLine": "1878 – 16 January 1933",
           "shortPlace": "Pittston, PA → Brooklyn, NY",
-          "birth": "1878 · Pennsylvania",
+          "birth": "21 April 1878 · Pennsylvania",
           "death": "16 January 1933 · Brooklyn, New York",
           "burial": "Pittston, Pennsylvania",
           "confidence": "verified",
@@ -403,10 +658,19 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "1910 U.S. Census (Pittston, PA)",
-            "NYC Death Record (16 Jan 1933, Brooklyn)"
+            "NYC Death Record (16 Jan 1933, Brooklyn)",
+            "New York, New York, U.S., Index to Death Certificates, 1862-1948"
           ],
           "fatherId": "frank-callahan",
-          "motherId": "mary-mcnamara"
+          "motherId": "mary-mcnamara",
+          "timeline": [
+            {
+              "year": "1910",
+              "label": "1910 U.S. Census",
+              "place": "Pittston Ward 6, Luzerne, Pennsylvania",
+              "detail": "Wife · Married"
+            }
+          ]
         },
         "amos-stroh": {
           "id": "amos-stroh",
@@ -438,7 +702,32 @@ export const strohGilbertConfig = {
             "Salem UCC Baptismal Register (28 Oct 1827, Gilbert, PA)",
             "Pennsylvania Civil War Militia Rolls (Co. H, 19th PA Militia, 1862)",
             "1850–1880 U.S. Censuses (Pittston / West Pittston, PA)",
-            "Wilkes-Barre Times mortuary notice (31 Oct 1898)"
+            "Wilkes-Barre Times mortuary notice (31 Oct 1898)",
+            "Pennsylvania, U.S., Death Certificates, 1906-1974",
+            "1870 United States Federal Census",
+            "New York, New York, U.S., Index to Death Certificates, 1862-1948",
+            "Pennsylvania, U.S., Veterans Card Files, 1775-1948",
+            "U.S., Evangelical Lutheran Church in America, Region 7 (Northeastern) Church Records, 1623-1970"
+          ],
+          "timeline": [
+            {
+              "year": "1827",
+              "label": "Baptism",
+              "place": "Gilbert, Pennsylvania",
+              "detail": "28 October 1827"
+            },
+            {
+              "year": "1870",
+              "label": "1870 U.S. Census",
+              "place": "Pittston, Luzerne, Pennsylvania",
+              "detail": "Wagon Maker"
+            },
+            {
+              "year": "1880",
+              "label": "1880 U.S. Census",
+              "place": "Pittston, Luzerne, Pennsylvania",
+              "detail": "Wagonmaker · Head of household · Married"
+            }
           ]
         },
         "elizabeth-drum": {
@@ -458,8 +747,26 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "Children's Pennsylvania Death Certificates",
-            "1850–1880 U.S. Censuses (Pittston, PA)"
-          ]
+            "1850–1880 U.S. Censuses (Pittston, PA)",
+            "Pennsylvania, U.S., Death Certificates, 1906-1974",
+            "1870 United States Federal Census",
+            "New York, New York, U.S., Index to Death Certificates, 1862-1948"
+          ],
+          "timeline": [
+            {
+              "year": "1870",
+              "label": "1870 U.S. Census",
+              "place": "Pittston, Luzerne, Pennsylvania",
+              "detail": "Keeping House"
+            },
+            {
+              "year": "1880",
+              "label": "1880 U.S. Census",
+              "place": "Pittston, Luzerne, Pennsylvania",
+              "detail": "Housekeeper · Wife · Married"
+            }
+          ],
+          "occupation": "Keeping House (1870); Housekeeper (1880)"
         },
         "peter-stroh": {
           "id": "peter-stroh",
@@ -489,8 +796,11 @@ export const strohGilbertConfig = {
             "Salem UCC Baptismal Register (son Amos, 1827)",
             "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395",
             "Kulp, Families of the Wyoming Valley, vol. II (1885) & Brewster, History of Kingston Twp. (1929), p. 309",
-            "Forty Fort Cemetery records"
-          ]
+            "Forty Fort Cemetery records",
+            "U.S., Find a Grave® Index, 1600s-Current",
+            "U.S., Evangelical Lutheran Church in America, Region 7 (Northeastern) Church Records, 1623-1970"
+          ],
+          "burial": "Forty Fort, Luzerne County, Pennsylvania"
         },
         "julianna-neuhart": {
           "id": "julianna-neuhart",
@@ -501,7 +811,7 @@ export const strohGilbertConfig = {
           "years": "1805 – 1859/60",
           "datesLine": "1805 – July 1859/1860",
           "shortPlace": "Stroudsburg & Luzerne Co., PA",
-          "birth": "1805 · Stroudsburg, Monroe County, Pennsylvania",
+          "birth": "14 November 1805 · Stroudsburg, Monroe County, Pennsylvania",
           "death": "July 1859/1860 (some compiled records cite 1873 probate)",
           "confidence": "published",
           "spouseId": "peter-stroh",
@@ -510,7 +820,9 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "Salem UCC Baptismal Register (son Amos, 1827)",
-            "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395"
+            "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395",
+            "U.S., Federal Census Mortality Schedules, 1850-1885",
+            "U.S., Evangelical Lutheran Church in America, Region 7 (Northeastern) Church Records, 1623-1970"
           ],
           "motherId": "maria-magdalena-mary-henry"
         },
@@ -523,7 +835,7 @@ export const strohGilbertConfig = {
           "years": "c. 1761 – 1825",
           "datesLine": "c. 1761 – 1825 (Northampton Co. probate)",
           "shortPlace": "Berks & Northampton Co., PA",
-          "birth": "c. 1761",
+          "birth": "9 August 1761 · Montgomery Co, Pennsylvania, British America",
           "death": "1825 (Northampton County probate; some cemetery compilations list 1850)",
           "occupation": "Sawmill owner & farmer",
           "confidence": "verified",
@@ -540,10 +852,30 @@ export const strohGilbertConfig = {
             "1790 U.S. Census (Hereford Twp., Berks Co., PA)",
             "1800 U.S. Census (Upper Milford, Northampton Co., PA)",
             "1825 Northampton County Probate Record",
-            "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395"
+            "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395",
+            "Pennsylvania and New Jersey, U.S., Church and Town Records, 1669-2013",
+            "Pennsylvania, U.S., Wills and Probate Records, 1683-1993"
           ],
           "fatherId": "david-stroh",
-          "motherId": "anna-maria-fischer"
+          "motherId": "anna-maria-fischer",
+          "burial": "1852 · Forty Fort Cemetery, Luzerne Co, PA",
+          "timeline": [
+            {
+              "year": "2 August 1790",
+              "label": "1790 U.S. Census",
+              "place": "Hereford, Berks, Pennsylvania"
+            },
+            {
+              "year": "1800",
+              "label": "1800 U.S. Census",
+              "place": "Upper Milford, Northampton, Pennsylvania"
+            },
+            {
+              "year": "1825",
+              "label": "Probate",
+              "place": "Northampton, Pennsylvania"
+            }
+          ]
         },
         "christina-strauss": {
           "id": "christina-strauss",
@@ -554,7 +886,7 @@ export const strohGilbertConfig = {
           "years": "c. 1760 – 1850",
           "datesLine": "c. 1760/1761 – 1850",
           "shortPlace": "Germany → Bethlehem & Luzerne Co., PA",
-          "birth": "c. 1760–1761 · Germany (brought to America c. 1765)",
+          "birth": "18 November 1761 · Germany (brought to America c. 1765)",
           "death": "1850 · Luzerne County, Pennsylvania",
           "burial": "Forty Fort Cemetery, Luzerne County, PA",
           "confidence": "published",
@@ -831,7 +1163,8 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "Ancestry family tree hint (Person ID 222832653509) — awaiting primary vital-record verification."
-          ]
+          ],
+          "burial": "Neffs, Lehigh County, Pennsylvania"
         },
         "andrew-mcnamara": {
           "id": "andrew-mcnamara",
@@ -1017,7 +1350,8 @@ export const strohGilbertConfig = {
             "Frank Callahan was born Ireland."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832654213) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832654213) — awaiting primary vital-record verification.",
+            "New York, New York, U.S., Index to Death Certificates, 1862-1948"
           ],
           "spouseId": "mary-mcnamara"
         },
@@ -1037,7 +1371,8 @@ export const strohGilbertConfig = {
             "Mary McNamara was born Ireland."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832654229) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832654229) — awaiting primary vital-record verification.",
+            "New York, New York, U.S., Index to Death Certificates, 1862-1948"
           ],
           "spouseId": "frank-callahan"
         }
@@ -1164,8 +1499,55 @@ export const strohGilbertConfig = {
             "U.S. Army Service & Veteran Records (1954–1956)",
             "Connecticut Marriage Record (5 Sep 1959, Waterbury)",
             "1940 & 1950 U.S. Censuses (Waterbury, CT)",
-            "Obituary & family records (2020)"
-          ]
+            "Obituary & family records (2020)",
+            "U.S., Cemetery and Funeral Home Collection, 1847-Current",
+            "Connecticut, U.S., Marriage Index, 1959-2012",
+            "U.S., Find a Grave® Index, 1600s-Current",
+            "Connecticut, U.S., Federal Naturalization Records, 1790-1996",
+            "U.S., Index to Public Records, 1994-2019",
+            "U.S., Korean War Era Draft Cards, 1948-1959"
+          ],
+          "burial": "Wolcott, New Haven County, Connecticut",
+          "timeline": [
+            {
+              "year": "1935",
+              "label": "Residence",
+              "place": "Waterbury, New Haven, Connecticut"
+            },
+            {
+              "year": "1940",
+              "label": "1940 U.S. Census",
+              "place": "Waterbury Town, Waterbury, New Haven, Connecticut",
+              "detail": "Son · Single"
+            },
+            {
+              "year": "1950",
+              "label": "1950 U.S. Census",
+              "place": "Waterbury, New Haven, Connecticut",
+              "detail": "Retail Newsboy · Son · Never Married"
+            },
+            {
+              "year": "1965-2020",
+              "label": "Residence",
+              "place": "Wolcott, Connecticut"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Waterbury, New Haven, Connecticut"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Wolcott"
+            },
+            {
+              "year": "—",
+              "label": "Military",
+              "place": "Connecticut"
+            }
+          ],
+          "occupation": "Retail Newsboy (1950)"
         },
         "bernadette-ouellette": {
           "id": "bernadette-ouellette",
@@ -1190,7 +1572,32 @@ export const strohGilbertConfig = {
           "sources": [
             "Connecticut Marriage Record (5 Sep 1959, Waterbury)",
             "Connecticut Death Index (27 May 1996, Wolcott)",
-            "Family records & oral history"
+            "Family records & oral history",
+            "Maine, U.S., Arriving and Departing Passenger and Crew Lists, 1818-1962",
+            "U.S., Find a Grave® Index, 1600s-Current",
+            "U.S., Social Security Applications and Claims Index, 1936-2007",
+            "U.S., Index to Public Records, 1994-2019",
+            "Connecticut, U.S., Marriage Index, 1959-2012"
+          ],
+          "burial": "Wolcott, New Haven County, Connecticut",
+          "timeline": [
+            {
+              "year": "1953",
+              "label": "Arrival",
+              "place": "Fort Kent, Maine",
+              "detail": "11 September 1953"
+            },
+            {
+              "year": "1984-2004",
+              "label": "Residence",
+              "place": "Wolcott, Connecticut"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Wolcott, New Haven, Connecticut",
+              "detail": "Married"
+            }
           ]
         },
         "valere-gilbert": {
@@ -1216,8 +1623,40 @@ export const strohGilbertConfig = {
           "sources": [
             "1922 Marriage Record (Saint-Joseph-de-Beauce, QC)",
             "1930, 1940 & 1950 U.S. Censuses (Waterbury, CT)",
-            "Connecticut Death Index (11 Oct 1984, Waterbury)"
-          ]
+            "Connecticut Death Index (11 Oct 1984, Waterbury)",
+            "U.S., Find a Grave® Index, 1600s-Current"
+          ],
+          "burial": "Waterbury, New Haven County, Connecticut",
+          "timeline": [
+            {
+              "year": "1929",
+              "label": "Arrival"
+            },
+            {
+              "year": "1930",
+              "label": "1930 U.S. Census",
+              "place": "Waterbury, New Haven, Connecticut",
+              "detail": "Laborer · Head of household · Married"
+            },
+            {
+              "year": "1935",
+              "label": "Residence",
+              "place": "Waterbury, New Haven, Connecticut"
+            },
+            {
+              "year": "1940",
+              "label": "1940 U.S. Census",
+              "place": "Waterbury Town, Waterbury, New Haven, Connecticut",
+              "detail": "Scraper · Head of household · Married"
+            },
+            {
+              "year": "1950",
+              "label": "1950 U.S. Census",
+              "place": "Waterbury, New Haven, Connecticut",
+              "detail": "Machinist Helper in Machine Shop · Head of household · Married"
+            }
+          ],
+          "occupation": "Laborer (1930); Scraper (1940); Machinist Helper in Machine Shop (1950)"
         },
         "augustine-gilbert": {
           "id": "augustine-gilbert",
@@ -1240,10 +1679,60 @@ export const strohGilbertConfig = {
           "sources": [
             "U.S. Naturalization Records (arrival 16 Dec 1925, Newport, VT)",
             "1930, 1940 & 1950 U.S. Censuses (Waterbury, CT)",
-            "Connecticut Death Index (11 Nov 1999, Wolcott)"
+            "Connecticut Death Index (11 Nov 1999, Wolcott)",
+            "U.S., Find a Grave® Index, 1600s-Current",
+            "Connecticut, U.S., Federal Naturalization Records, 1790-1996"
           ],
           "fatherId": "eugene-homere-omer-dupuis-dit-gilbert",
-          "motherId": "regina-nadeau"
+          "motherId": "regina-nadeau",
+          "burial": "Waterbury, New Haven County, Connecticut",
+          "timeline": [
+            {
+              "year": "1925",
+              "label": "Arrival",
+              "place": "Newport, Vermont",
+              "detail": "16 December 1925"
+            },
+            {
+              "year": "1929",
+              "label": "Arrival"
+            },
+            {
+              "year": "1930",
+              "label": "1930 U.S. Census",
+              "place": "Waterbury, New Haven, Connecticut",
+              "detail": "Wife · Married"
+            },
+            {
+              "year": "1935",
+              "label": "Residence",
+              "place": "Waterbury"
+            },
+            {
+              "year": "1940",
+              "label": "1940 U.S. Census",
+              "place": "Waterbury Town, Waterbury, New Haven, Connecticut",
+              "detail": "Wife · Married"
+            },
+            {
+              "year": "1950",
+              "label": "1950 U.S. Census",
+              "place": "Waterbury, New Haven, Connecticut",
+              "detail": "Sewing Machine Operator · Wife · Married"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Wolcott, New Haven, Connecticut",
+              "detail": "Widowed"
+            },
+            {
+              "year": "—",
+              "label": "Departure",
+              "place": "St Joseph Beauce, Can"
+            }
+          ],
+          "occupation": "Sewing Machine Operator (1950)"
         },
         "philemon-gilbert": {
           "id": "philemon-gilbert",
@@ -1254,8 +1743,8 @@ export const strohGilbertConfig = {
           "years": "1863 – 1937",
           "datesLine": "1863 – 1937",
           "shortPlace": "Beauce, Quebec",
-          "birth": "1863 · Quebec",
-          "death": "1937 · Quebec",
+          "birth": "05 avril 1863 · Quebec",
+          "death": "05 octobre 1937 · Quebec",
           "confidence": "verified",
           "spouseId": "elisa-vachon",
           "bio": [
@@ -1266,7 +1755,8 @@ export const strohGilbertConfig = {
             "Son Valère's 1922 marriage record"
           ],
           "fatherId": "vital-dupuis-gilbert",
-          "motherId": "rose-de-lima-delina-adeline-boulet"
+          "motherId": "rose-de-lima-delina-adeline-boulet",
+          "burial": "1937 · St-Joseph, Beauce, Quebec"
         },
         "elisa-vachon": {
           "id": "elisa-vachon",
@@ -1277,8 +1767,8 @@ export const strohGilbertConfig = {
           "years": "1869 – 1951",
           "datesLine": "1869 – 1951",
           "shortPlace": "Beauce, Quebec",
-          "birth": "1869 · Quebec",
-          "death": "1951 · Quebec",
+          "birth": "02 juillet 1869 · Quebec",
+          "death": "08 Mars 1951 · Quebec",
           "confidence": "verified",
           "spouseId": "philemon-gilbert",
           "bio": [
@@ -1289,7 +1779,8 @@ export const strohGilbertConfig = {
             "Son Valère's 1922 marriage record"
           ],
           "fatherId": "joseph-pomerleau-vachon",
-          "motherId": "cesarie-dodier"
+          "motherId": "cesarie-dodier",
+          "burial": "1951 · St-Joseph, Beauce, Quebec"
         },
         "edmond-ouellette": {
           "id": "edmond-ouellette",
@@ -1314,7 +1805,22 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "Provincial Archives of New Brunswick Marriage Record (7 Jun 1922, Lac Baker)",
-            "U.S. Border Crossings from Canada (1940 & 1943, Maine)"
+            "U.S. Border Crossings from Canada (1940 & 1943, Maine)",
+            "U.S., Border Crossings from Canada to U.S., 1895-1960",
+            "U.S., Cemetery and Funeral Home Collection, 1847-Current",
+            "Maine, U.S., Arriving and Departing Passenger and Crew Lists, 1818-1962",
+            "Canada, Find a Grave® Index, 1600s-Current",
+            "U.S., Social Security Applications and Claims Index, 1936-2007",
+            "U.S., Newspapers.com™ Obituary Index, 1800s-current"
+          ],
+          "burial": "Lac-Baker, Madawaska County, New Brunswick",
+          "timeline": [
+            {
+              "year": "1940",
+              "label": "Arrival",
+              "place": "Madawaska, Maine",
+              "detail": "16 October 1940"
+            }
           ]
         },
         "emilie-beaulieu": {
@@ -1343,7 +1849,22 @@ export const strohGilbertConfig = {
           },
           "sources": [
             "Provincial Archives of New Brunswick Marriage Record (7 Jun 1922, Lac Baker)",
-            "U.S. Border Crossings from Canada (1940 & 1943)"
+            "U.S. Border Crossings from Canada (1940 & 1943)",
+            "U.S., Cemetery and Funeral Home Collection, 1847-Current",
+            "Maine, U.S., Death Index, 1960-1997",
+            "Maine, U.S., Arriving and Departing Passenger and Crew Lists, 1818-1962",
+            "Canada, Find a Grave® Index, 1600s-Current",
+            "U.S., Social Security Applications and Claims Index, 1936-2007",
+            "U.S., Newspapers.com™ Obituary Index, 1800s-current"
+          ],
+          "burial": "Lac-Baker, Madawaska County, New Brunswick",
+          "timeline": [
+            {
+              "year": "1943",
+              "label": "Arrival",
+              "place": "Fort Kent, Maine",
+              "detail": "12 October 1943"
+            }
           ]
         },
         "ferdinand-ouellet": {
@@ -1368,8 +1889,10 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "PANB Marriage Record (12 Jun 1899, Clair, NB)",
-            "PANB Death Record (5 Aug 1937, Lac Baker, NB)"
-          ]
+            "PANB Death Record (5 Aug 1937, Lac Baker, NB)",
+            "Canada, Find a Grave® Index, 1600s-Current"
+          ],
+          "burial": "Lac-Baker, Madawaska County, New Brunswick"
         },
         "celine-boutot": {
           "id": "celine-boutot",
@@ -1393,8 +1916,10 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "PANB Marriage Record (12 Jun 1899, Clair, NB)",
-            "PANB Death Record (8 Mar 1967, Edmundston, NB)"
-          ]
+            "PANB Death Record (8 Mar 1967, Edmundston, NB)",
+            "Canada, Find a Grave® Index, 1600s-Current"
+          ],
+          "burial": "Lac-Baker, Madawaska County, New Brunswick"
         },
         "ferdinand-ouellet-sr": {
           "id": "ferdinand-ouellet-sr",
@@ -1413,7 +1938,10 @@ export const strohGilbertConfig = {
             "PANB Marriage Record (1899) & Death Record (1937) of son Ferdinand"
           ],
           "fatherId": "charles-jean-ouellet-ouellette-sr",
-          "motherId": "marie-flavie-mouton"
+          "motherId": "marie-flavie-mouton",
+          "birth": "1 July 1839 · Lac Baker, Madawaska, New Brunswick",
+          "death": "18 March 1922 · Lac Baker, Madawaska, New Brunswick",
+          "burial": "Lac-Baker, Madawaska County, New Brunswick"
         },
         "amedee-labbe": {
           "id": "amedee-labbe",
@@ -1432,7 +1960,10 @@ export const strohGilbertConfig = {
             "PANB Marriage Record (1899) & Death Record (1937) of son Ferdinand"
           ],
           "fatherId": "joseph-labbe",
-          "motherId": "marie-olympe-berube"
+          "motherId": "marie-olympe-berube",
+          "birth": "18 July 1850 · Hancock Plantation, Aroostook, Maine",
+          "death": "2 October 1911 · Lac Baker, Madawaska, New Brunswick",
+          "burial": "Lac-Baker, Madawaska County, New Brunswick"
         },
         "pierre-boutot": {
           "id": "pierre-boutot",
@@ -1451,7 +1982,9 @@ export const strohGilbertConfig = {
             "PANB Marriage Record (1899) & Death Record (1967) of daughter Céline"
           ],
           "fatherId": "jean-ephrem-boutot-thiboutot",
-          "motherId": "marie-kennedy"
+          "motherId": "marie-kennedy",
+          "birth": "23 February 1841 · St Basile, Madawaska, New Brunswick",
+          "death": "10 October 1918 · Baker Lake, Madawaska, New Brunswick"
         },
         "demerise-saucier": {
           "id": "demerise-saucier",
@@ -1470,7 +2003,9 @@ export const strohGilbertConfig = {
             "PANB Marriage Record (1899) & Death Record (1967) of daughter Céline"
           ],
           "fatherId": "germain-saucier",
-          "motherId": "marie-adelaide-ouellet"
+          "motherId": "marie-adelaide-ouellet",
+          "birth": "23 October 1848 · St Hiliare, New Brunswick",
+          "death": "23 January 1912 · Eagle Lake, Aroostook, Maine, United States"
         },
         "fx-beaulieu": {
           "id": "fx-beaulieu",
@@ -1482,7 +2017,7 @@ export const strohGilbertConfig = {
           "datesLine": "November 1875 – 1963",
           "shortPlace": "Lac Baker, New Brunswick",
           "birth": "November 1875 · New Brunswick",
-          "death": "1963",
+          "death": "17 January 1963 · Edmundston, Madawaska, New Brunswick",
           "marriage": "10 June 1901 · Lac Baker, New Brunswick",
           "confidence": "verified",
           "spouseId": "seguille-collin",
@@ -1493,8 +2028,10 @@ export const strohGilbertConfig = {
           ],
           "sources": [
             "PANB Marriage Record (10 Jun 1901, Lac Baker, NB)",
-            "Daughter Émilie's 1922 Marriage Record"
-          ]
+            "Daughter Émilie's 1922 Marriage Record",
+            "Canada, Find a Grave® Index, 1600s-Current"
+          ],
+          "burial": "Lac-Baker, Madawaska County, New Brunswick"
         },
         "seguille-collin": {
           "id": "seguille-collin",
@@ -1505,7 +2042,7 @@ export const strohGilbertConfig = {
           "years": "1878 – 1922",
           "datesLine": "1878 – November 1922",
           "shortPlace": "Lac Baker, New Brunswick",
-          "birth": "1878 · New Brunswick",
+          "birth": "January 1878 · New Brunswick",
           "death": "November 1922",
           "marriage": "10 June 1901 · Lac Baker, New Brunswick",
           "confidence": "verified",
@@ -1516,8 +2053,10 @@ export const strohGilbertConfig = {
             "Daughter of Honoré Collin and Phélonise Martin, Séguille Collin married François-Xavier Beaulieu in Lac Baker on 10 June 1901."
           ],
           "sources": [
-            "PANB Marriage Record (10 Jun 1901, Lac Baker, NB)"
-          ]
+            "PANB Marriage Record (10 Jun 1901, Lac Baker, NB)",
+            "Canada, Find a Grave® Index, 1600s-Current"
+          ],
+          "burial": "Lac-Baker, Madawaska County, New Brunswick"
         },
         "salomon-beaulieu": {
           "id": "salomon-beaulieu",
@@ -2516,7 +3055,8 @@ export const strohGilbertConfig = {
           ],
           "fatherId": "francois-etienne-nadeau",
           "motherId": "marie-genevieve-martineau",
-          "spouseId": "marie-genevieve-lambert-champagne"
+          "spouseId": "marie-genevieve-lambert-champagne",
+          "marriage": "29 September 1795 · St-Joseph-de-Beauce, Quebec"
         },
         "francois-etienne-nadeau": {
           "id": "francois-etienne-nadeau",
@@ -2541,7 +3081,8 @@ export const strohGilbertConfig = {
             "Journal of Baby, Taschereau & Williams (1776 British Royal Inquiry in Quebec)",
             "Drouin Collection · Saint-Joseph-de-Beauce parish registers"
           ],
-          "spouseId": "marie-genevieve-martineau"
+          "spouseId": "marie-genevieve-martineau",
+          "marriage": "20 January 1748 · St Nicolas, Levis, Quebec; 10 July 1790 · Québec"
         },
         "marie-genevieve-martineau": {
           "id": "marie-genevieve-martineau",
@@ -2563,7 +3104,8 @@ export const strohGilbertConfig = {
             "Drouin Collection · Quebec parish registers",
             "PRDH / NosOrigines · Nadeau–Martineau family record"
           ],
-          "spouseId": "francois-etienne-nadeau"
+          "spouseId": "francois-etienne-nadeau",
+          "marriage": "24 November 1755 · Levis, St-Nicolas, Québec; 20 January 1748 · St Nicolas, Levis, Quebec; 10 July 1790 · Québec"
         },
         "marie-genevieve-lambert-champagne": {
           "id": "marie-genevieve-lambert-champagne",
@@ -2584,7 +3126,8 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708745) — awaiting primary vital-record verification."
           ],
-          "spouseId": "jean-alexis-nadeau"
+          "spouseId": "jean-alexis-nadeau",
+          "marriage": "29 September 1795 · St-Joseph-de-Beauce, Quebec"
         },
         "francois-dassise-dodier": {
           "id": "francois-dassise-dodier",
@@ -3114,7 +3657,7 @@ export const strohGilbertConfig = {
           "years": "1775 – 1827",
           "datesLine": "1775 – 1827",
           "shortPlace": "Montréal P.Q., Quebec",
-          "birth": "c. 1775 · Montréal P.Q., Québec, Canada",
+          "birth": "Abt. 1775 · Montréal P.Q., Québec, Canada",
           "death": "24 April 1827 · Kamouraska, Kamouraska, Bas-St-Laurent, QUÉBEC, Québec, Canada",
           "bio": [
             "Francois Mouton was born c. 1775 · Montréal P.Q., Québec, Canada and died 24 April 1827 · Kamouraska, Kamouraska, Bas-St-Laurent, QUÉBEC, Québec, Canada."
@@ -3122,7 +3665,8 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832706890) — awaiting primary vital-record verification."
           ],
-          "spouseId": "marie-eulalie-la-londe-dite-st-louis"
+          "spouseId": "marie-eulalie-la-londe-dite-st-louis",
+          "marriage": "19 September 1803 · St. Louis, Kamouraska, Quebec"
         },
         "marie-eulalie-la-londe-dite-st-louis": {
           "id": "marie-eulalie-la-londe-dite-st-louis",
@@ -3143,7 +3687,11 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708054) — awaiting primary vital-record verification."
           ],
-          "spouseId": "francois-mouton"
+          "spouseId": "francois-mouton",
+          "marriage": "19 September 1803 · St. Louis, Kamouraska, Quebec",
+          "recordNotes": [
+            "(Date of burial.) Died a week after the birth of her son Jeremie. The record says she was 32 years old. Refer to Drouin."
+          ]
         },
         "francois-labbe": {
           "id": "francois-labbe",
@@ -3247,7 +3795,8 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708067) — awaiting primary vital-record verification."
           ],
-          "spouseId": "marie-charlotte-thibault"
+          "spouseId": "marie-charlotte-thibault",
+          "marriage": "30 August 1802 · St-Roch-des-Aulnaies, Comté de L'Islet, Chaudière-Appalaches, Québec"
         },
         "marie-charlotte-thibault": {
           "id": "marie-charlotte-thibault",
@@ -3268,7 +3817,8 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708068) — awaiting primary vital-record verification."
           ],
-          "spouseId": "jean-pierre-boutot"
+          "spouseId": "jean-pierre-boutot",
+          "marriage": "30 August 1802 · St-Roch-des-Aulnaies, Comté de L'Islet, Chaudière-Appalaches, Québec"
         },
         "thomas-jacques-kennedy": {
           "id": "thomas-jacques-kennedy",
@@ -3345,7 +3895,7 @@ export const strohGilbertConfig = {
           "years": "1784 – 1823",
           "datesLine": "1784 – 1823",
           "shortPlace": "Madawaska, NB",
-          "birth": "c. 1784 · St Basile, Madawaska, New Brunswick, Canada",
+          "birth": "Abt. 1784 · St Basile, Madawaska, New Brunswick, Canada",
           "death": "19 Jul 1823 · St Basile, Madawaska, New Brunswick, Canada",
           "bio": [
             "Wife of Germain Saucier (1786–1884). Traces to Simon Martin (born at Port-Royal, Acadia in 1751) and the Port-Royal Barnabé Martin Acadian line."
@@ -3411,7 +3961,7 @@ export const strohGilbertConfig = {
           "years": "1761 – 1816",
           "datesLine": "1761 – 1816",
           "shortPlace": "Quebec City, Quebec Canada",
-          "birth": "c. 1761 · Quebec City, Quebec Canada",
+          "birth": "about 1761 · Quebec City, Quebec Canada",
           "death": "10 jan 1816 · Kamouraska, Québec, Canada",
           "bio": [
             "Marie Rose Jouvin was born c. 1761 · Quebec City, Quebec Canada and died 10 jan 1816 · Kamouraska, Québec, Canada."

@@ -80,8 +80,8 @@ export const kelseyConfig = {
           "years": "1932 – 1999",
           "datesLine": "1932 – 1999",
           "shortPlace": "Meriden, Connecticut",
-          "birth": "1932 · Connecticut",
-          "death": "1999",
+          "birth": "28 February 1932 · Connecticut",
+          "death": "24 January 1999 · Punta Gorda, Charlotte, Florida",
           "confidence": "verified",
           "military": true,
           "militaryBadge": "Korean War · U.S. Marine Corps",
@@ -99,7 +99,8 @@ export const kelseyConfig = {
           "sources": [
             "U.S. Marine Corps Korean War Casualty & Service Records",
             "Connecticut & family records"
-          ]
+          ],
+          "marriage": "15 June 1957 · Meriden, New Haven, Connecticut"
         },
         "carole-boucher": {
           "id": "carole-boucher",
@@ -124,7 +125,7 @@ export const kelseyConfig = {
           "years": "1906 – 1977",
           "datesLine": "1906 – 25 March 1977",
           "shortPlace": "Meriden & Middletown, CT",
-          "birth": "1906 · Connecticut",
+          "birth": "11 January 1906 · Connecticut",
           "death": "25 March 1977 · Middletown, Connecticut",
           "confidence": "verified",
           "spouseId": "anna-duslak",
@@ -147,8 +148,8 @@ export const kelseyConfig = {
           "years": "1906 – 1989",
           "datesLine": "1906 – 1989",
           "shortPlace": "Meriden, Connecticut",
-          "birth": "1906",
-          "death": "1989",
+          "birth": "28 June 1906 · Massachusetts",
+          "death": "5 January 1989 · Charlotte County, Florida",
           "burial": "Saint Stanislaus Cemetery, Meriden, Connecticut",
           "confidence": "verified",
           "spouseId": "adolph-renkiewicz",
@@ -171,8 +172,8 @@ export const kelseyConfig = {
           "years": "1912 – 1981",
           "datesLine": "1912 – 1981",
           "shortPlace": "Meriden, Connecticut",
-          "birth": "1912 · Connecticut",
-          "death": "1981 · Connecticut",
+          "birth": "29 April 1912 · Connecticut",
+          "death": "15 September 1981 · Connecticut",
           "burial": "Saint Stanislaus Cemetery, Meriden, Connecticut",
           "marriage": "21 June 1933 · Meriden, Connecticut",
           "confidence": "verified",
@@ -196,8 +197,8 @@ export const kelseyConfig = {
           "years": "1914 – 1998",
           "datesLine": "1914 – 1998",
           "shortPlace": "Meriden, Connecticut",
-          "birth": "1914 · Connecticut",
-          "death": "1998",
+          "birth": "13 March 1914 · Connecticut",
+          "death": "5 November 1998 · Meriden, New Haven, Connecticut",
           "marriage": "21 June 1933 · Meriden, Connecticut",
           "confidence": "verified",
           "spouseId": "harold-boucher",
@@ -228,8 +229,10 @@ export const kelseyConfig = {
             "Father of Adolph Thomas Renkiewicz. Part of the late-19th-century Polish immigrant wave that settled in Meriden, Connecticut."
           ],
           "sources": [
-            "Cemetery & Connecticut family records"
-          ]
+            "Cemetery & Connecticut family records",
+            "U.S., Find a Grave® Index, 1600s-Current"
+          ],
+          "burial": "Meriden, New Haven County, Connecticut"
         },
         "katherine-renkiewicz": {
           "id": "katherine-renkiewicz",
@@ -240,14 +243,26 @@ export const kelseyConfig = {
           "years": "d. 1949",
           "datesLine": "Died 1949",
           "shortPlace": "Meriden, Connecticut",
-          "death": "1949",
+          "death": "9 March 1949 · Meriden, New Haven County, Connecticut",
           "confidence": "published",
           "spouseId": "thomas-renkiewicz",
           "bio": [
             "Wife of Thomas Renkiewicz and mother of Adolph Thomas Renkiewicz."
           ],
           "sources": [
-            "Cemetery & Connecticut family records"
+            "Cemetery & Connecticut family records",
+            "Connecticut Death Index, 1949-2012",
+            "U.S., Find a Grave® Index, 1600s-Current"
+          ],
+          "birth": "1871 · Poland",
+          "burial": "Meriden, New Haven County, Connecticut",
+          "timeline": [
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Meriden, New Haven, Connecticut",
+              "detail": "Widowed"
+            }
           ]
         },
         "wojciech-duslak": {
@@ -283,7 +298,8 @@ export const kelseyConfig = {
             "Wife of Wojciech Duszlak and mother of Anna 'Sally' Duszlak in Meriden, Connecticut."
           ],
           "sources": [
-            "Saint Stanislaus Cemetery & U.S. Census records"
+            "Saint Stanislaus Cemetery & U.S. Census records",
+            "U.S., Social Security Applications and Claims Index, 1936-2007"
           ],
           "fatherId": "thomas-kania",
           "motherId": "agatha-sikora"
@@ -311,7 +327,8 @@ export const kelseyConfig = {
           "sources": [
             "Connecticut Marriage Index (30 May 1909, Meriden)",
             "Social Security Death Index (Dec 1971)",
-            "Find a Grave (Saint John Cemetery, Wallingford)"
+            "Find a Grave (Saint John Cemetery, Wallingford)",
+            "Massachusetts, U.S., Birth Records, 1840-1915"
           ]
         },
         "mabel-dontigney": {
@@ -324,7 +341,7 @@ export const kelseyConfig = {
           "datesLine": "April 1888 – 1953",
           "shortPlace": "Meriden, Connecticut",
           "birth": "c. April 1888 · Meriden, Connecticut",
-          "death": "1953 · Connecticut",
+          "death": "1 January 1953 · Connecticut",
           "burial": "Saint John Cemetery, Wallingford, Connecticut",
           "marriage": "30 May 1909 · Meriden, Connecticut",
           "confidence": "verified",
@@ -338,6 +355,14 @@ export const kelseyConfig = {
             "Connecticut Marriage Index (30 May 1909, Meriden)",
             "1900 U.S. Census (Meriden, CT)",
             "Find a Grave (Saint John Cemetery, Wallingford)"
+          ],
+          "timeline": [
+            {
+              "year": "1900",
+              "label": "1900 U.S. Census",
+              "place": "Meriden, New Haven, Connecticut",
+              "detail": "Student · Daughter · Single"
+            }
           ]
         },
         "jb-boucher": {
@@ -386,7 +411,7 @@ export const kelseyConfig = {
           "years": "1858 – 1911",
           "datesLine": "1858 – 1911",
           "shortPlace": "Quebec → Meriden, CT",
-          "birth": "1858 · Quebec",
+          "birth": "June 1857 · Quebec",
           "death": "1911 · Meriden, Connecticut",
           "burial": "Saint Laurent Cemetery, Meriden, Connecticut",
           "confidence": "published",
@@ -399,7 +424,21 @@ export const kelseyConfig = {
             "Find a Grave (Saint Laurent Cemetery, Meriden)"
           ],
           "fatherId": "francois-philippe-lucas-dit-dontigny",
-          "motherId": "marie-anne-lamotte"
+          "motherId": "marie-anne-lamotte",
+          "marriage": "1879",
+          "timeline": [
+            {
+              "year": "1863",
+              "label": "Arrival"
+            },
+            {
+              "year": "1900",
+              "label": "1900 U.S. Census",
+              "place": "Meriden, New Haven, Connecticut",
+              "detail": "Silver Burnisher · Head of household · Married"
+            }
+          ],
+          "occupation": "Silver Burnisher (1900)"
         },
         "leda-grimard": {
           "id": "leda-grimard",
@@ -410,7 +449,7 @@ export const kelseyConfig = {
           "years": "1858 – 1935",
           "datesLine": "1858 – 1935",
           "shortPlace": "Quebec → Meriden, CT",
-          "birth": "1858 · Quebec",
+          "birth": "October 1857 · Quebec",
           "death": "1935 · Meriden, Connecticut",
           "burial": "Saint Laurent Cemetery, Meriden, Connecticut",
           "confidence": "published",
@@ -423,7 +462,20 @@ export const kelseyConfig = {
             "Find a Grave (Saint Laurent Cemetery, Meriden)"
           ],
           "fatherId": "joseph-casimir-grimard-farmer-cultivator",
-          "motherId": "agathe-tessier"
+          "motherId": "agathe-tessier",
+          "marriage": "1879",
+          "timeline": [
+            {
+              "year": "1875",
+              "label": "Arrival"
+            },
+            {
+              "year": "1900",
+              "label": "1900 U.S. Census",
+              "place": "Meriden, New Haven, Connecticut",
+              "detail": "Wife · Married"
+            }
+          ]
         },
         "john-michalski": {
           "id": "john-michalski",
@@ -434,7 +486,7 @@ export const kelseyConfig = {
           "years": "b. 1878",
           "datesLine": "Born 1878",
           "shortPlace": "Poland → Meriden, CT",
-          "birth": "1878 · Poland",
+          "birth": "24 June 1878 · Poland",
           "marriage": "5 November 1902 · Meriden, Connecticut",
           "confidence": "verified",
           "spouseId": "eva-smieszek",
@@ -443,7 +495,8 @@ export const kelseyConfig = {
           ],
           "sources": [
             "Connecticut Marriage Index (5 Nov 1902, Meriden)",
-            "U.S. Census & naturalization records"
+            "U.S. Census & naturalization records",
+            "Web: Connecticut, U.S., Marriage Records, 1897-1968"
           ],
           "motherId": "katherine-michalski"
         },
@@ -456,8 +509,8 @@ export const kelseyConfig = {
           "years": "c. 1879 – 1951",
           "datesLine": "1879/1880 – 1951",
           "shortPlace": "Poland → Meriden, CT",
-          "birth": "1879/1880 · Poland",
-          "death": "1951 · Connecticut",
+          "birth": "15 December 1879 · Poland",
+          "death": "17 June 1951 · Connecticut",
           "marriage": "5 November 1902 · Meriden, Connecticut",
           "confidence": "verified",
           "spouseId": "john-michalski",
@@ -466,7 +519,8 @@ export const kelseyConfig = {
           ],
           "sources": [
             "Connecticut Marriage Index (5 Nov 1902, Meriden)",
-            "U.S. Census & family records"
+            "U.S. Census & family records",
+            "Web: Connecticut, U.S., Marriage Records, 1897-1968"
           ]
         },
         "josephus-duszlak": {
@@ -999,8 +1053,8 @@ export const kelseyConfig = {
           "years": "1935 – 1992",
           "datesLine": "1935 – 1992",
           "shortPlace": "Limestone, ME → Meriden, CT",
-          "birth": "1935 · Limestone, Aroostook County, Maine",
-          "death": "1992 · Meriden, Connecticut",
+          "birth": "5 June 1935 · Limestone, Aroostook County, Maine",
+          "death": "2 June 1992 · Meriden, Connecticut",
           "confidence": "verified",
           "military": true,
           "militaryBadge": "U.S. Air Force (1953–1957)",
@@ -1018,6 +1072,14 @@ export const kelseyConfig = {
           "sources": [
             "U.S. Air Force & Veteran records",
             "Connecticut & family records"
+          ],
+          "marriage": "8 April 1961 · Meriden, New Haven, Connecticut",
+          "timeline": [
+            {
+              "year": "1953",
+              "label": "Military",
+              "detail": "16 October 1953 · U.S. Air Force, enlisted 16 Oct 1953, discharged 15 Oct 1957 (VA BIRLS death file); earlier U.S. Naval Reserve, 26 Jan 1953 (Korean War era draft card)"
+            }
           ]
         },
         "joan-bowe": {
@@ -1029,8 +1091,8 @@ export const kelseyConfig = {
           "years": "1939 – 2013",
           "datesLine": "1939 – 2013",
           "shortPlace": "Meriden & Wallingford, CT",
-          "birth": "1939 · Meriden, Connecticut",
-          "death": "2013 · Wallingford, Connecticut",
+          "birth": "21 April 1939 · Meriden, Connecticut",
+          "death": "2 May 2013 · Wallingford, Connecticut",
           "confidence": "verified",
           "spouseId": "philip-gallagher",
           "fatherId": "hillard-bowe",
@@ -1040,7 +1102,8 @@ export const kelseyConfig = {
           ],
           "sources": [
             "Connecticut vital & obituary records"
-          ]
+          ],
+          "marriage": "8 April 1961 · Meriden, New Haven, Connecticut"
         },
         "lenwood-gallagher": {
           "id": "lenwood-gallagher",
@@ -1066,7 +1129,8 @@ export const kelseyConfig = {
             "Connecticut Death Index (6 Aug 1998, Branford)",
             "Find a Grave (Walnut Grove Cemetery, Meriden)",
             "Family obituaries"
-          ]
+          ],
+          "marriage": "3 August 1931 · Limestone, Aroostook, Maine"
         },
         "veleda-fitzsimmons": {
           "id": "veleda-fitzsimmons",
@@ -1077,8 +1141,8 @@ export const kelseyConfig = {
           "years": "1915 – 2007",
           "datesLine": "1915 – 2007",
           "shortPlace": "Aroostook Co., ME → Meriden, CT",
-          "birth": "1915 · Maine",
-          "death": "2007",
+          "birth": "29 June 1915 · Maine",
+          "death": "13 December 2007 · Boynton Beach, Palm Beach, Florida",
           "burial": "Walnut Grove Cemetery, Meriden, Connecticut",
           "confidence": "verified",
           "spouseId": "lenwood-gallagher",
@@ -1090,7 +1154,8 @@ export const kelseyConfig = {
           "sources": [
             "Hartford Courant obituary of sister Velma Cochran (17 Sep 1998)",
             "Find a Grave (Walnut Grove Cemetery, Meriden)"
-          ]
+          ],
+          "marriage": "3 August 1931 · Limestone, Aroostook, Maine"
         },
         "hillard-bowe": {
           "id": "hillard-bowe",
@@ -1101,7 +1166,7 @@ export const kelseyConfig = {
           "years": "1915 – 1981",
           "datesLine": "1915 – 12 June 1981",
           "shortPlace": "Meriden, Connecticut",
-          "birth": "1915 · Connecticut",
+          "birth": "10 April 1915 · Connecticut",
           "death": "12 June 1981 · Meriden, Connecticut",
           "confidence": "verified",
           "spouseId": "dorothy-eroh",
@@ -1112,7 +1177,8 @@ export const kelseyConfig = {
           ],
           "sources": [
             "Connecticut Death Index (12 Jun 1981, Meriden)"
-          ]
+          ],
+          "marriage": "26 May 1938 · Centralia, Columbia, Pennsylvania"
         },
         "dorothy-eroh": {
           "id": "dorothy-eroh",
@@ -1123,7 +1189,7 @@ export const kelseyConfig = {
           "years": "1920 – 1987",
           "datesLine": "1920 – 22 June 1987",
           "shortPlace": "Mount Carmel, PA → Meriden, CT",
-          "birth": "1920 · Pennsylvania",
+          "birth": "February 1920 · Pennsylvania",
           "death": "22 June 1987 · Meriden, Connecticut",
           "confidence": "verified",
           "spouseId": "hillard-bowe",
@@ -1135,7 +1201,8 @@ export const kelseyConfig = {
           "sources": [
             "Connecticut Death Index (22 Jun 1987, Meriden)",
             "Pennsylvania census & cemetery records"
-          ]
+          ],
+          "marriage": "26 May 1938 · Centralia, Columbia, Pennsylvania"
         },
         "chester-gallagher": {
           "id": "chester-gallagher",
@@ -1157,8 +1224,11 @@ export const kelseyConfig = {
             "Son of James W. Gallagher and Louisa Sarah DeMerchant, Chester Roy Gallagher was born in Limestone, Maine, married Laura Constance Richardson, and is buried at Webster Cemetery in Limestone."
           ],
           "sources": [
-            "Find a Grave #113722968 (Webster Cemetery, Limestone, ME)"
-          ]
+            "Find a Grave #113722968 (Webster Cemetery, Limestone, ME)",
+            "Maine, U.S., Birth Records, 1715-1922",
+            "Maine, U.S., Marriage Records, 1713-1922"
+          ],
+          "marriage": "23 February 1908 · Limestone, Aroostook, Maine"
         },
         "laura-richardson": {
           "id": "laura-richardson",
@@ -1180,8 +1250,10 @@ export const kelseyConfig = {
             "Born in Lower Brighton, Carleton County, New Brunswick, Laura Constance Richardson married Chester Roy Gallagher in Limestone, Maine, and passed away in Middletown, Connecticut, in 1953."
           ],
           "sources": [
-            "Find a Grave #113723085 (Webster Cemetery, Limestone, ME)"
-          ]
+            "Find a Grave #113723085 (Webster Cemetery, Limestone, ME)",
+            "Maine, U.S., Marriage Records, 1713-1922"
+          ],
+          "marriage": "23 February 1908 · Limestone, Aroostook, Maine"
         },
         "james-gallagher": {
           "id": "james-gallagher",
@@ -1200,7 +1272,8 @@ export const kelseyConfig = {
             "Born in Caribou, Maine, James William Gallagher married Louisa Sarah DeMerchant around 1872 in Limestone, Maine."
           ],
           "sources": [
-            "Find a Grave #121817738 (spouse Louisa's memorial)"
+            "Find a Grave #121817738 (spouse Louisa's memorial)",
+            "Maine, U.S., Birth Records, 1715-1922"
           ],
           "fatherId": "john-gallagher"
         },
@@ -1224,7 +1297,8 @@ export const kelseyConfig = {
             "Born in Upper Wicklow, Carleton County, New Brunswick, to George F. DeMerchant and Zilpha Anderson, Louisa married James W. Gallagher and settled across the border in Limestone, Maine."
           ],
           "sources": [
-            "Find a Grave #121817738 (Webster Cemetery, Limestone, ME)"
+            "Find a Grave #121817738 (Webster Cemetery, Limestone, ME)",
+            "Maine, U.S., Birth Records, 1715-1922"
           ]
         },
         "george-demerchant": {
@@ -1260,17 +1334,19 @@ export const kelseyConfig = {
           "years": "1820 – 1892",
           "datesLine": "1820 – 1892",
           "shortPlace": "New Brunswick / Maine",
-          "birth": "1820",
-          "death": "1892",
+          "birth": "15 August 1820 · Miramichi, Northumberland County, New Brunswick",
+          "death": "11 February 1892 · Washington",
           "confidence": "published",
           "spouseId": "george-demerchant",
           "bio": [
             "Wife of George F. DeMerchant and mother of Louisa Sarah DeMerchant."
           ],
           "sources": [
-            "Daughter Louisa's memorial #121817738"
+            "Daughter Louisa's memorial #121817738",
+            "U.S., Find a Grave® Index, 1600s-Current"
           ],
-          "motherId": "sarah-murphy"
+          "motherId": "sarah-murphy",
+          "burial": "Deer Park, Spokane County, Washington"
         },
         "c-richardson": {
           "id": "c-richardson",
@@ -1286,7 +1362,8 @@ export const kelseyConfig = {
             "Father of Laura Constance Richardson of Lower Brighton, Carleton County, New Brunswick."
           ],
           "sources": [
-            "Ancestry & family records"
+            "Ancestry & family records",
+            "Maine, U.S., Marriage Records, 1713-1922"
           ],
           "fatherId": "benjamin-niles-richardson"
         },
@@ -1304,7 +1381,8 @@ export const kelseyConfig = {
             "Mother of Laura Constance Richardson of Lower Brighton, Carleton County, New Brunswick."
           ],
           "sources": [
-            "Ancestry & family records"
+            "Ancestry & family records",
+            "Maine, U.S., Marriage Records, 1713-1922"
           ]
         },
         "roy-fitzsimmons": {
@@ -1328,7 +1406,8 @@ export const kelseyConfig = {
           ],
           "sources": [
             "Find a Grave (Pine Grove Cemetery, Middletown, CT)",
-            "Daughter Velma's 1998 Hartford Courant obituary"
+            "Daughter Velma's 1998 Hartford Courant obituary",
+            "Maine, U.S., Birth Records, 1715-1922"
           ]
         },
         "adelaide-adams": {
@@ -1369,7 +1448,8 @@ export const kelseyConfig = {
             "Father of Roy C. Fitzsimmons in Aroostook County, Maine."
           ],
           "sources": [
-            "Family records & Ancestry"
+            "Family records & Ancestry",
+            "Maine, U.S., Birth Records, 1715-1922"
           ],
           "fatherId": "william-fitzsimmons",
           "motherId": "margaret-hall"
@@ -1388,7 +1468,8 @@ export const kelseyConfig = {
             "Mother of Roy C. Fitzsimmons in Aroostook County, Maine."
           ],
           "sources": [
-            "Family records & Ancestry"
+            "Family records & Ancestry",
+            "Maine, U.S., Birth Records, 1715-1922"
           ]
         },
         "charles-adams": {
@@ -1405,9 +1486,13 @@ export const kelseyConfig = {
             "Father of Adelaide Adams."
           ],
           "sources": [
-            "Ancestry & family records"
+            "Ancestry & family records",
+            "U.S., Find a Grave® Index, 1600s-Current"
           ],
-          "motherId": "ellen-philbrick-tuttle"
+          "motherId": "ellen-philbrick-tuttle",
+          "birth": "10 February 1863 · Canaan, Somerset County, Maine",
+          "death": "1932 · Limestone, Aroostook County, Maine",
+          "burial": "Limestone, Aroostook County, Maine"
         },
         "mary-ann-adams": {
           "id": "mary-ann-adams",
@@ -1423,10 +1508,14 @@ export const kelseyConfig = {
             "Mother of Adelaide Adams."
           ],
           "sources": [
-            "Ancestry & family records"
+            "Ancestry & family records",
+            "U.S., Find a Grave® Index, 1600s-Current"
           ],
           "fatherId": "jean-baptiste-john-dugrenier-sr",
-          "motherId": "margaret-cyr"
+          "motherId": "margaret-cyr",
+          "birth": "11 November 1867 · Hamlin, Aroostook County, Maine",
+          "death": "22 September 1955 · Limestone, Aroostook County, Maine",
+          "burial": "Limestone, Aroostook County, Maine"
         },
         "joseph-bowe": {
           "id": "joseph-bowe",
@@ -1460,7 +1549,7 @@ export const kelseyConfig = {
           "datesLine": "c. 1898 – 1957",
           "shortPlace": "Nova Scotia → Meriden, CT",
           "birth": "c. 1898 · Nova Scotia, Canada",
-          "death": "1957 · Meriden, Connecticut",
+          "death": "27 February 1957 · Meriden, Connecticut",
           "marriage": "24 April 1914 · Southington, Connecticut",
           "confidence": "verified",
           "spouseId": "joseph-bowe",
@@ -1471,7 +1560,20 @@ export const kelseyConfig = {
           ],
           "sources": [
             "Connecticut Marriage Index (24 Apr 1914, Southington)",
-            "Connecticut Death Index (1957, Meriden)"
+            "Connecticut Death Index (1957, Meriden)",
+            "1910 United States Federal Census"
+          ],
+          "timeline": [
+            {
+              "year": "1906",
+              "label": "Arrival"
+            },
+            {
+              "year": "1910",
+              "label": "1910 U.S. Census",
+              "place": "Southington, Hartford, Connecticut",
+              "detail": "Daughter · Single"
+            }
           ]
         },
         "byron-patterson": {
@@ -1488,10 +1590,25 @@ export const kelseyConfig = {
             "Father of Almeda F. Patterson."
           ],
           "sources": [
-            "Ancestry & family records"
+            "Ancestry & family records",
+            "1910 United States Federal Census"
           ],
           "fatherId": "william-finis-patterson",
-          "motherId": "elizabeth-estabrooks"
+          "motherId": "elizabeth-estabrooks",
+          "birth": "1874 · Canada",
+          "timeline": [
+            {
+              "year": "1900",
+              "label": "Arrival"
+            },
+            {
+              "year": "1910",
+              "label": "1910 U.S. Census",
+              "place": "Southington, Hartford, Connecticut",
+              "detail": "Laborer · Head of household · Married"
+            }
+          ],
+          "occupation": "Laborer (1910)"
         },
         "beatrice-patterson": {
           "id": "beatrice-patterson",
@@ -1507,10 +1624,24 @@ export const kelseyConfig = {
             "Mother of Almeda F. Patterson."
           ],
           "sources": [
-            "Ancestry & family records"
+            "Ancestry & family records",
+            "1910 United States Federal Census"
           ],
           "fatherId": "chauncey-sears",
-          "motherId": "mary-jane-wheaton"
+          "motherId": "mary-jane-wheaton",
+          "birth": "1881 · Canada",
+          "timeline": [
+            {
+              "year": "1906",
+              "label": "Arrival"
+            },
+            {
+              "year": "1910",
+              "label": "1910 U.S. Census",
+              "place": "Southington, Hartford, Connecticut",
+              "detail": "Wife · Married"
+            }
+          ]
         },
         "william-eroh": {
           "id": "william-eroh",
@@ -1521,7 +1652,7 @@ export const kelseyConfig = {
           "years": "1892 – 1940",
           "datesLine": "1892 – 1940",
           "shortPlace": "Mount Carmel & Centralia, PA",
-          "birth": "1892 · Pennsylvania",
+          "birth": "September 1892 · Pennsylvania",
           "death": "1940 · Pennsylvania",
           "burial": "Odd Fellows Cemetery, Centralia, Pennsylvania",
           "confidence": "verified",
@@ -1533,7 +1664,16 @@ export const kelseyConfig = {
           ],
           "sources": [
             "1920 U.S. Census (Mount Carmel, PA)",
-            "Find a Grave (Odd Fellows Cemetery, Centralia, PA)"
+            "Find a Grave (Odd Fellows Cemetery, Centralia, PA)",
+            "1900 United States Federal Census"
+          ],
+          "timeline": [
+            {
+              "year": "1900",
+              "label": "1900 U.S. Census",
+              "place": "Conyngham, Columbia, Pennsylvania",
+              "detail": "Student · Son · Single"
+            }
           ]
         },
         "elizabeth-thirloway": {
@@ -1545,8 +1685,8 @@ export const kelseyConfig = {
           "years": "1897 – 1950",
           "datesLine": "1897 – 1950",
           "shortPlace": "Mount Carmel & Centralia, PA",
-          "birth": "1897 · Pennsylvania",
-          "death": "1950 · Pennsylvania",
+          "birth": "21 March 1897 · Pennsylvania",
+          "death": "15 March 1950 · Pennsylvania",
           "burial": "Odd Fellows Cemetery, Centralia, Pennsylvania",
           "confidence": "verified",
           "spouseId": "william-eroh",
@@ -1574,10 +1714,22 @@ export const kelseyConfig = {
             "Father of William L. Eroh Sr."
           ],
           "sources": [
-            "Ancestry & Pennsylvania records"
+            "Ancestry & Pennsylvania records",
+            "1900 United States Federal Census"
           ],
           "fatherId": "william-harrison-eroh",
-          "motherId": "sarah-ann-gerhard"
+          "motherId": "sarah-ann-gerhard",
+          "birth": "May 1871 · Pennsylvania",
+          "marriage": "1890",
+          "timeline": [
+            {
+              "year": "1900",
+              "label": "1900 U.S. Census",
+              "place": "Conyngham, Columbia, Pennsylvania",
+              "detail": "Mine Laborer · Head of household · Married"
+            }
+          ],
+          "occupation": "Mine Laborer (1900)"
         },
         "annie-eroh": {
           "id": "annie-eroh",
@@ -1593,10 +1745,21 @@ export const kelseyConfig = {
             "Mother of William L. Eroh Sr."
           ],
           "sources": [
-            "Ancestry & Pennsylvania records"
+            "Ancestry & Pennsylvania records",
+            "1900 United States Federal Census"
           ],
           "fatherId": "lewis-luther-brown",
-          "motherId": "lavina-twin-thomas"
+          "motherId": "lavina-twin-thomas",
+          "birth": "October 1873 · Pennsylvania",
+          "marriage": "1890",
+          "timeline": [
+            {
+              "year": "1900",
+              "label": "1900 U.S. Census",
+              "place": "Conyngham, Columbia, Pennsylvania",
+              "detail": "Wife · Married"
+            }
+          ]
         },
         "william-thirloway": {
           "id": "william-thirloway",
@@ -1612,10 +1775,14 @@ export const kelseyConfig = {
             "Father of Elizabeth Thirloway."
           ],
           "sources": [
-            "Ancestry & Pennsylvania records"
+            "Ancestry & Pennsylvania records",
+            "U.S., Find a Grave® Index, 1600s-Current"
           ],
           "fatherId": "ralph-thirloway",
-          "motherId": "martha-hudson"
+          "motherId": "martha-hudson",
+          "birth": "13 January 1869",
+          "death": "4 March 1900",
+          "burial": "Mount Carmel, Northumberland County, Pennsylvania"
         },
         "margaret-bowers": {
           "id": "margaret-bowers",
@@ -1632,10 +1799,14 @@ export const kelseyConfig = {
             "Ancestry tree records identify her parents as Prussian immigrant Carl Wilhelm Ludwig “Lewis” Blank (1847–1878) and Thuringia-born Elizabeth Welsch (1848–1906) of Ashland, Schuylkill County, PA, indicating her maiden surname was likely Blank."
           ],
           "sources": [
-            "Ancestry & Pennsylvania records"
+            "Ancestry & Pennsylvania records",
+            "U.S., Find a Grave® Index, 1600s-Current"
           ],
           "fatherId": "carl-blank",
-          "motherId": "elizabeth-welsch"
+          "motherId": "elizabeth-welsch",
+          "birth": "15 April 1877 · Ashland, Schuylkill County, Pennsylvania",
+          "death": "12 June 1929 · Ashland, Schuylkill County, Pennsylvania",
+          "burial": "Centralia, Columbia County, Pennsylvania"
         },
         "john-gallagher": {
           "id": "john-gallagher",
@@ -2263,11 +2434,13 @@ export const kelseyConfig = {
             "Ebenezer Currier was born 22 Aug 1690 · Amesbury, Essex, Massachusetts, USA and died 5 Mar 1750 · Amesbury, Essex, Massachusetts, USA."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709102) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709102) — awaiting primary vital-record verification.",
+            "North America, Family Histories, 1500-2000"
           ],
           "fatherId": "thomas-currier",
           "motherId": "mary-osgood",
-          "spouseId": "judith-william-colby-osgood"
+          "spouseId": "judith-william-colby-osgood",
+          "marriage": "8 December 1713 · Salisbury, Mass"
         },
         "thomas-currier": {
           "id": "thomas-currier",
@@ -2286,11 +2459,13 @@ export const kelseyConfig = {
             "Thomas Currier was born 8 Mar 1646 · Salisbury and died 27 Sep 1712."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709132) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709132) — awaiting primary vital-record verification.",
+            "North America, Family Histories, 1500-2000"
           ],
           "fatherId": "capt-richard-currier",
           "motherId": "ann-turner",
-          "spouseId": "mary-osgood"
+          "spouseId": "mary-osgood",
+          "marriage": "9 December 1668"
         },
         "capt-richard-currier": {
           "id": "capt-richard-currier",
@@ -2352,9 +2527,11 @@ export const kelseyConfig = {
             "Mary Osgood was born 3 Mar 1650 · Salisbury and died 2 Nov 1705 · Amesbury."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709133) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709133) — awaiting primary vital-record verification.",
+            "North America, Family Histories, 1500-2000"
           ],
-          "spouseId": "thomas-currier"
+          "spouseId": "thomas-currier",
+          "marriage": "9 December 1668"
         },
         "judith-william-colby-osgood": {
           "id": "judith-william-colby-osgood",
@@ -2373,9 +2550,11 @@ export const kelseyConfig = {
             "Judith William \"Colby\" Osgood was born 7 March 1696 · Salisbury, Essex County, Massachusetts, United States of America \"Colonial America\" and died 18 September 1745 · Salisbury, Essex, Massachusetts, Great Britain (America)."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709096) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709096) — awaiting primary vital-record verification.",
+            "North America, Family Histories, 1500-2000"
           ],
-          "spouseId": "ebenezer-currier"
+          "spouseId": "ebenezer-currier",
+          "marriage": "8 December 1713 · Salisbury, Mass"
         },
         "abigail-dalton-osgood": {
           "id": "abigail-dalton-osgood",
@@ -2442,7 +2621,8 @@ export const kelseyConfig = {
           ],
           "fatherId": "william-barnes-morrill",
           "motherId": "lydia-pillsbury",
-          "spouseId": "sarah-herbert"
+          "spouseId": "sarah-herbert",
+          "marriage": "3 November 1744 · Salisbury, Essex, Massachusetts"
         },
         "william-barnes-morrill": {
           "id": "william-barnes-morrill",
@@ -2461,11 +2641,13 @@ export const kelseyConfig = {
             "William Barnes Morrill was born 19 Mar 1688 · Amesbury, Essex, Massachusetts, USA and died after 1739 · Amesbury, Essex, Massachusetts, United States."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709225) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709225) — awaiting primary vital-record verification.",
+            "U.S., Family History Books"
           ],
           "fatherId": "moses-morrill",
           "motherId": "rebecca-barnes",
-          "spouseId": "lydia-pillsbury"
+          "spouseId": "lydia-pillsbury",
+          "marriage": "6 June 1717 · Salisbury, Massachusetts"
         },
         "moses-morrill": {
           "id": "moses-morrill",
@@ -2483,7 +2665,9 @@ export const kelseyConfig = {
             "Moses Morrill was born 1655 · Salisbury, Massachusetts, USA."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709246) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709246) — awaiting primary vital-record verification.",
+            "U.S., Family History Books",
+            "Massachusetts, U.S., Vital Records, 1640-1849"
           ],
           "fatherId": "abraham-morrill",
           "motherId": "sarah-morrill",
@@ -2508,9 +2692,27 @@ export const kelseyConfig = {
           "sources": [
             "Governor John Winthrop’s Journal (arrival of the ship Lyon, 16 Sep 1632)",
             "Robert Charles Anderson, The Great Migration Begins (NEHGS)",
-            "David W. Hoyt, The Old Families of Salisbury and Amesbury, Massachusetts (1897)"
+            "David W. Hoyt, The Old Families of Salisbury and Amesbury, Massachusetts (1897)",
+            "New England, The Great Migration and The Great Migration Begins, 1620-1635",
+            "Massachusetts, U.S., Vital Records, 1640-1849"
           ],
-          "spouseId": "sarah-morrill"
+          "spouseId": "sarah-morrill",
+          "timeline": [
+            {
+              "year": "1635",
+              "label": "Departure"
+            },
+            {
+              "year": "1640",
+              "label": "Residence",
+              "place": "Salisbury"
+            },
+            {
+              "year": "—",
+              "label": "Residence",
+              "place": "Cambridge, Middlesex, Massachusetts"
+            }
+          ]
         },
         "sarah-morrill": {
           "id": "sarah-morrill",
@@ -2524,7 +2726,8 @@ export const kelseyConfig = {
             "Sarah Morrill, direct ancestor on the Father's Side (Gallagher / Bowe) line."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709285) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709285) — awaiting primary vital-record verification.",
+            "Massachusetts, U.S., Vital Records, 1640-1849"
           ],
           "spouseId": "abraham-morrill"
         },
@@ -2568,7 +2771,8 @@ export const kelseyConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832709226) — awaiting primary vital-record verification."
           ],
-          "spouseId": "william-barnes-morrill"
+          "spouseId": "william-barnes-morrill",
+          "marriage": "6 June 1717 · Salisbury, Massachusetts"
         },
         "sarah-herbert": {
           "id": "sarah-herbert",
@@ -2589,7 +2793,8 @@ export const kelseyConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832709180) — awaiting primary vital-record verification."
           ],
-          "spouseId": "increase-william-pillsbury-morrill"
+          "spouseId": "increase-william-pillsbury-morrill",
+          "marriage": "3 November 1744 · Salisbury, Essex, Massachusetts"
         },
         "robert-snell-tuttle": {
           "id": "robert-snell-tuttle",
@@ -2762,11 +2967,13 @@ export const kelseyConfig = {
             "Joseph François Cyr was born 1735 · Nova Scotia, Canada and died 27 March 1803 · Madawaska, Aroostook County, ME, Maine, USA."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709413) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709413) — awaiting primary vital-record verification.",
+            "Geneanet Community Trees Index"
           ],
           "fatherId": "jean-baptiste-cyr-dit-croc",
           "motherId": "marguerite-cormier",
-          "spouseId": "marguerite-tante-blanche-thibodeau"
+          "spouseId": "marguerite-tante-blanche-thibodeau",
+          "marriage": "1758 · Beausejour, Acadia"
         },
         "jean-baptiste-cyr-dit-croc": {
           "id": "jean-baptiste-cyr-dit-croc",
@@ -2788,7 +2995,8 @@ export const kelseyConfig = {
           "sources": [
             "Beaubassin, Acadia parish register (marriage 26 Jan 1734)",
             "Stephen A. White, Dictionnaire généalogique des familles acadiennes",
-            "NosOrigines & Leo G. Cyr, Madawaskan Heritage"
+            "NosOrigines & Leo G. Cyr, Madawaskan Heritage",
+            "Geneanet Community Trees Index"
           ],
           "spouseId": "marguerite-cormier"
         },
@@ -2810,7 +3018,8 @@ export const kelseyConfig = {
           ],
           "sources": [
             "Beaubassin, Acadia parish register (baptism 16 Feb 1718, marriage 26 Jan 1734)",
-            "Stephen A. White, Dictionnaire généalogique des familles acadiennes"
+            "Stephen A. White, Dictionnaire généalogique des familles acadiennes",
+            "Geneanet Community Trees Index"
           ],
           "spouseId": "jean-baptiste-cyr-dit-croc"
         },
@@ -2831,9 +3040,11 @@ export const kelseyConfig = {
             "Marguerite \"Tante Blanche\" Thibodeau was born 23 Mar 1738 · Grand Pre, Acadia, Nova Scotia, Canada and died March 27, 1810 · Saint-Basile, Madawaska, New Brunswick, Canada."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709403) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709403) — awaiting primary vital-record verification.",
+            "Geneanet Community Trees Index"
           ],
-          "spouseId": "joseph-francois-cyr"
+          "spouseId": "joseph-francois-cyr",
+          "marriage": "1758 · Beausejour, Acadia"
         },
         "marie-anne-charlotte-tardif": {
           "id": "marie-anne-charlotte-tardif",
@@ -3089,11 +3300,13 @@ export const kelseyConfig = {
             "David Wheaton was born 1782 and died 15 Jan 1831 · Sackville, Westmorland, New Brunswick, Canada."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832700825) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832700825) — awaiting primary vital-record verification.",
+            "Geneanet Community Trees Index"
           ],
           "fatherId": "thomas-wheaton",
           "motherId": "abigail-fillmore",
-          "spouseId": "martha-wry"
+          "spouseId": "martha-wry",
+          "marriage": "1822 · Westmoreland, New Brunswick"
         },
         "thomas-wheaton": {
           "id": "thomas-wheaton",
@@ -3112,7 +3325,8 @@ export const kelseyConfig = {
             "Thomas Wheaton was born 1758 · Sackville, Westmoreland, NB, New Brunswick, Canada and died 1830."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709607) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709607) — awaiting primary vital-record verification.",
+            "Geneanet Community Trees Index"
           ],
           "spouseId": "abigail-fillmore"
         },
@@ -3131,7 +3345,8 @@ export const kelseyConfig = {
             "Abigail Fillmore was born 1760."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832709608) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832709608) — awaiting primary vital-record verification.",
+            "Geneanet Community Trees Index"
           ],
           "spouseId": "thomas-wheaton"
         },
@@ -3152,9 +3367,11 @@ export const kelseyConfig = {
             "Martha Wry was born 1802 · Sackville, Westmorland, New Brunswick, Canada and died 1867 · Sackville, Westmorland, New Brunswick, Canada."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832700834) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832700834) — awaiting primary vital-record verification.",
+            "Geneanet Community Trees Index"
           ],
-          "spouseId": "david-wheaton"
+          "spouseId": "david-wheaton",
+          "marriage": "1822 · Westmoreland, New Brunswick"
         }
       }
     }

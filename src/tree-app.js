@@ -512,11 +512,56 @@ export function initFamilyTree(config) {
         "</div></div>"
       : "";
 
+    const timelineHtml =
+      !person.living && person.timeline && person.timeline.length
+        ? '<div class="timeline-box">' +
+          '<p class="timeline-label">Life Timeline &amp; Census Records</p>' +
+          '<ol class="timeline-list">' +
+          person.timeline
+            .map(
+              (ev) =>
+                '<li class="timeline-item">' +
+                '<span class="timeline-year">' +
+                escapeHtml(ev.year || "—") +
+                "</span>" +
+                '<div class="timeline-body">' +
+                '<span class="timeline-event">' +
+                escapeHtml(ev.label) +
+                "</span>" +
+                (ev.place ? '<span class="timeline-place"> · ' + escapeHtml(ev.place) + "</span>" : "") +
+                (ev.detail ? '<div class="timeline-detail">' + escapeHtml(ev.detail) + "</div>" : "") +
+                "</div>" +
+                "</li>"
+            )
+            .join("") +
+          "</ol>" +
+          "</div>"
+        : "";
+
+    const notesHtml =
+      !person.living && person.recordNotes && person.recordNotes.length
+        ? '<div class="record-notes-box">' +
+          '<p class="record-notes-label">Record Notes</p>' +
+          person.recordNotes.map((n) => "<p>" + escapeHtml(n) + "</p>").join("") +
+          "</div>"
+        : "";
+
     const sourcesHtml =
       person.sources && person.sources.length
-        ? '<div class="sources-box"><p class="sources-label">Sources &amp; records</p><ul class="sources-list">' +
-          person.sources.map((s) => "<li>" + escapeHtml(s) + "</li>").join("") +
-          "</ul></div>"
+        ? person.sources.length > 4
+          ? '<div class="sources-box">' +
+            '<details class="sources-details">' +
+            '<summary class="sources-summary">Verified Sources &amp; Records <span class="sources-count">' +
+            person.sources.length +
+            "</span></summary>" +
+            '<ul class="sources-list">' +
+            person.sources.map((s) => "<li>" + escapeHtml(s) + "</li>").join("") +
+            "</ul>" +
+            "</details>" +
+            "</div>"
+          : '<div class="sources-box"><p class="sources-label">Sources &amp; records</p><ul class="sources-list">' +
+            person.sources.map((s) => "<li>" + escapeHtml(s) + "</li>").join("") +
+            "</ul></div>"
         : "";
 
     detailEl.innerHTML =
@@ -541,6 +586,8 @@ export function initFamilyTree(config) {
       '<div class="detail-bio">' +
       bioParas +
       calloutHtml +
+      timelineHtml +
+      notesHtml +
       "</div>" +
       '<div class="detail-side">' +
       factsHtml +

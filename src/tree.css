@@ -1207,3 +1207,143 @@ body.tree-page {
     padding: 16px 14px 20px;
   }
 }
+
+
+/* ==========================================================================
+   Enriched Ancestry Life Timeline, Record Notes & Collapsible Sources
+   ========================================================================== */
+.timeline-box {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--line);
+}
+
+.timeline-label,
+.record-notes-label {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 10px !important;
+}
+
+.timeline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: minmax(68px, auto) minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+  padding-left: 10px;
+  border-left: 2px solid rgba(224, 177, 92, 0.42);
+}
+
+.timeline-year {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--straw);
+  white-space: nowrap;
+}
+
+.timeline-body {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ivory);
+}
+
+.timeline-event {
+  font-weight: 500;
+  color: var(--ivory);
+}
+
+.timeline-place {
+  color: var(--ivory-dim);
+}
+
+.timeline-detail {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--ivory-muted);
+}
+
+.record-notes-box {
+  margin-top: 14px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  background: rgba(224, 177, 92, 0.06);
+  border: 1px solid rgba(224, 177, 92, 0.24);
+}
+
+.record-notes-box p:not(.record-notes-label) {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ivory-dim);
+}
+
+.sources-details {
+  width: 100%;
+}
+
+.sources-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 11.5px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--straw);
+  padding: 4px 0;
+  user-select: none;
+}
+
+.sources-summary::-webkit-details-marker {
+  display: none;
+}
+
+.sources-summary::before {
+  content: "▸";
+  color: var(--gold);
+  font-size: 13px;
+  transition: transform 140ms ease;
+}
+
+.sources-details[open] .sources-summary::before {
+  transform: rotate(90deg);
+}
+
+.sources-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  letter-spacing: 0;
+  background: rgba(224, 177, 92, 0.16);
+  color: var(--gold);
+  border: 1px solid rgba(224, 177, 92, 0.4);
+}
+
+.sources-details .sources-list {
+  margin-top: 10px;
+}
+
+@media (max-width: 560px) {
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
