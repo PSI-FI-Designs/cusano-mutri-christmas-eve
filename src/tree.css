@@ -980,3 +980,230 @@ body.tree-page {
     line-height: 1.25;
   }
 }
+
+
+/* ==========================================================================
+   V2 Tightened Interactive Pedigree: +N Expand Pills, Slim Cards, Zoom Bar
+   ========================================================================== */
+.dot-hint {
+  background: transparent;
+  border: 1.5px dashed rgba(224, 177, 92, 0.72);
+}
+
+.badge-hint {
+  background: rgba(224, 177, 92, 0.08);
+  color: var(--ivory-dim);
+  border: 1px dashed rgba(224, 177, 92, 0.48);
+}
+
+.hist-badge-hint {
+  background: rgba(224, 177, 92, 0.08);
+  color: var(--ivory-dim);
+  border: 1px dashed rgba(224, 177, 92, 0.42);
+}
+
+.tree-bar {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+
+.tree-controls {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.zoom-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line);
+}
+
+.t-btn {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ivory-dim);
+  font-family: Outfit, sans-serif;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.t-btn:hover {
+  background: rgba(224, 177, 92, 0.14);
+  border-color: var(--gold-border);
+  color: var(--ivory);
+}
+
+.t-btn-expand[aria-pressed="true"] {
+  background: var(--gold-soft);
+  border-color: var(--gold);
+  color: var(--straw);
+}
+
+.t-btn-zoom,
+.t-btn-fit {
+  border-color: transparent;
+  background: transparent;
+  padding: 5px 9px;
+  min-width: 28px;
+}
+
+.t-btn-zoom:hover,
+.t-btn-fit:hover {
+  background: rgba(224, 177, 92, 0.16);
+  border-color: transparent;
+}
+
+.zoom-readout {
+  font-size: 11.5px;
+  color: var(--ivory-muted);
+  padding: 0 7px 0 4px;
+  font-variant-numeric: tabular-nums;
+  min-width: 40px;
+  text-align: center;
+}
+
+.tree-zoom-stage {
+  position: relative;
+  min-height: 120px;
+}
+
+.pedigree-root {
+  transform-origin: top left;
+  transition: transform 140ms ease;
+}
+
+/* Slimmer cards & tighter vertical spacing */
+.pedigree-parents {
+  gap: 7px;
+  margin-left: 22px;
+  padding-left: 22px;
+}
+
+.pedigree-branch.has-parents > .pedigree-node-col::after {
+  right: -22px;
+  width: 22px;
+}
+
+.pedigree-parent-row::before {
+  left: -22px;
+  width: 22px;
+}
+
+.pedigree-parent-row::after {
+  left: -22px;
+}
+
+.pedigree-parent-row:first-child::after {
+  bottom: -4px;
+}
+
+.pedigree-parent-row:last-child::after {
+  top: -4px;
+}
+
+.p-card-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.p-card {
+  padding: 7px 10px 8px;
+  width: 172px;
+  min-height: 46px;
+  border-radius: 11px;
+}
+
+.p-card.is-root {
+  width: 184px;
+}
+
+.p-gen {
+  font-size: 9px;
+}
+
+.p-name {
+  font-size: 15.5px;
+  line-height: 1.1;
+}
+
+.p-meta {
+  margin-top: 2px;
+  font-size: 11px;
+}
+
+.p-place {
+  font-size: 10.5px;
+}
+
+/* Gold +N expand/collapse pill on deeper-generation ancestors */
+.expand-pill {
+  appearance: none;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  background: linear-gradient(180deg, rgba(224, 177, 92, 0.24), rgba(224, 177, 92, 0.12));
+  color: var(--straw);
+  font-family: Outfit, sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  transition: background 140ms ease, color 140ms ease, transform 140ms ease;
+}
+
+.expand-pill:hover {
+  background: var(--gold);
+  color: var(--ink);
+  transform: scale(1.05);
+}
+
+.expand-pill.is-open {
+  min-width: 22px;
+  padding: 0 6px;
+  border-color: var(--gold-border);
+  background: rgba(28, 22, 18, 0.94);
+  color: var(--gold);
+}
+
+.expand-pill.is-open:hover {
+  background: var(--gold-soft);
+  color: var(--straw);
+}
+
+@media (max-width: 680px) {
+  .tree-bar {
+    padding: 10px 14px;
+  }
+  .tree-bar-hint {
+    display: none;
+  }
+  .tree-controls {
+    width: 100%;
+    justify-content: space-between;
+    margin-left: 0;
+  }
+  .tree-scroll {
+    padding: 16px 14px 20px;
+  }
+}

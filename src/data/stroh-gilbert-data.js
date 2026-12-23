@@ -1,125 +1,144 @@
 export const strohGilbertConfig = {
-  defaultBranch: "stroh",
-  branches: {
-    stroh: {
-      tabLabel: "Stroh / DiBiase",
-      treeTitle: "Stroh & DiBiase Ancestry · 6 Generations",
-      rootId: "stroh-siblings",
-      defaultSelectedId: "b1",
-      historyHighlights: [
+  "defaultBranch": "stroh",
+  "branches": {
+    "stroh": {
+      "tabLabel": "Stroh / DiBiase",
+      "treeTitle": "Stroh & DiBiase Ancestry · 10 Generations",
+      "rootId": "stroh-siblings",
+      "defaultSelectedId": "b1",
+      "historyHighlights": [
         {
-          era: "1777",
-          confidence: "tradition",
-          title: "Breakfast for General Washington at Brandywine",
-          text: "According to the 1906 Wyoming Valley family sketch, Christina Strauss was visiting a friend near Lancaster on the morning of the Battle of Brandywine and helped cook and serve breakfast for General George Washington.",
-          personId: "christina-strauss",
-          personLabel: "Christina Strauss"
+          "era": "1777",
+          "confidence": "tradition",
+          "title": "Breakfast for General Washington at Brandywine",
+          "text": "According to the 1906 Wyoming Valley family sketch, Christina Strauss was visiting a friend near Lancaster on the morning of the Battle of Brandywine and helped cook and serve breakfast for General George Washington.",
+          "personId": "christina-strauss",
+          "personLabel": "Christina Strauss"
         },
         {
-          era: "1776 – 1782",
-          confidence: "tradition",
-          title: "Revolutionary War & the Battle of Trenton Tradition",
-          text: "The 1906 county history preserves family tradition that Henry (Heinrich) Stroh fought in the Revolutionary War and was wounded at Trenton. Northampton County militia rolls list a “Henery Strows” in 1780–1782, though primary records have not yet proven that he is the same man.",
-          personId: "henry-stroh",
-          personLabel: "Henry (Heinrich) Stroh"
+          "era": "1776 – 1782",
+          "confidence": "tradition",
+          "title": "Revolutionary War & the Battle of Trenton Tradition",
+          "text": "The 1906 county history preserves family tradition that Henry (Heinrich) Stroh fought in the Revolutionary War and was wounded at Trenton. Northampton County militia rolls list a “Henery Strows” in 1780–1782, though primary records have not yet proven that he is the same man.",
+          "personId": "henry-stroh",
+          "personLabel": "Henry (Heinrich) Stroh"
         },
         {
-          era: "1839",
-          confidence: "county",
-          title: "The Old Forty Fort Tavern & the War of 1812",
-          text: "Henry Stroh (1792–1851)—a War of 1812 sergeant, fellow miller, and likely older brother of Peter Stroh—bought the riverbank Forty Fort Tavern beside “The Raft and Ark Eddy” on the Susquehanna in 1839. His widow Margaret ran it for years, and their son Henry fought in the Civil War and served nearly 20 years as sexton of the Forty Fort Cemetery.",
-          personId: "peter-stroh",
-          personLabel: "Peter Stroh"
+          "era": "1839",
+          "confidence": "county",
+          "title": "The Old Forty Fort Tavern & the War of 1812",
+          "text": "Henry Stroh (1792–1851)—a War of 1812 sergeant, fellow miller, and likely older brother of Peter Stroh—bought the riverbank Forty Fort Tavern beside “The Raft and Ark Eddy” on the Susquehanna in 1839. His widow Margaret ran it for years, and their son Henry fought in the Civil War and served nearly 20 years as sexton of the Forty Fort Cemetery.",
+          "personId": "peter-stroh",
+          "personLabel": "Peter Stroh"
         },
         {
-          era: "1862 – 1946",
-          confidence: "verified",
-          title: "Three Consecutive Generations of U.S. Military Service",
-          text: "Amos Stroh served as a private in Company H, 19th Pennsylvania Militia, in 1862. His grandson Louis Stroh served in the U.S. Navy in World War I, and Louis's son William Francis Stroh I served with the 200th General Hospital in France in World War II.",
-          personId: "b1",
-          personLabel: "William Francis Stroh I",
-          link: { href: "../b1/", label: "WWII morning-report history →" }
+          "era": "1862 – 1946",
+          "confidence": "verified",
+          "title": "Three Consecutive Generations of U.S. Military Service",
+          "text": "Amos Stroh served as a private in Company H, 19th Pennsylvania Militia, in 1862. His grandson Louis Stroh served in the U.S. Navy in World War I, and Louis's son William Francis Stroh I served with the 200th General Hospital in France in World War II.",
+          "personId": "b1",
+          "personLabel": "William Francis Stroh I",
+          "link": {
+            "href": "../b1/",
+            "label": "WWII morning-report history →"
+          }
         },
         {
-          era: "1913",
-          confidence: "verified",
-          title: "From Cusano Mutri, Italy to Bristol, Connecticut",
-          text: "Born in Cusano Mutri, a mountain town in the Matese range of Campania, Tomaso DiBiase arrived in New York on 11 June 1913 aboard the steamship Berlin. He settled in Bristol, Connecticut, bringing the family's roots from the Matese Mountains to central Connecticut.",
-          personId: "tomaso-dibiase",
-          personLabel: "Tomaso DiBiase"
+          "era": "1913",
+          "confidence": "verified",
+          "title": "From Cusano Mutri, Italy to Bristol, Connecticut",
+          "text": "Born in Cusano Mutri, a mountain town in the Matese range of Campania, Tomaso DiBiase arrived in New York on 11 June 1913 aboard the steamship Berlin. He settled in Bristol, Connecticut, bringing the family's roots from the Matese Mountains to central Connecticut.",
+          "personId": "tomaso-dibiase",
+          "personLabel": "Tomaso DiBiase"
         },
         {
-          era: "September 1862",
-          confidence: "verified",
-          title: "Amos Stroh & Pennsylvania's Antietam Emergency Militia",
-          text: "In September 1862, as Confederate forces under Robert E. Lee invaded Maryland, Pennsylvania's governor called out the state militia, and thousands of militiamen were sent toward Hagerstown and Chambersburg. Amos Stroh answered that emergency call as a private in Company H, 19th Pennsylvania Militia; after the Union victory at Antietam and Lee's retreat across the Potomac, the emergency regiments were sent home.",
-          personId: "amos-stroh",
-          personLabel: "Amos Stroh"
+          "era": "September 1862",
+          "confidence": "verified",
+          "title": "Amos Stroh & Pennsylvania's Antietam Emergency Militia",
+          "text": "In September 1862, as Confederate forces under Robert E. Lee invaded Maryland, Pennsylvania's governor called out the state militia, and thousands of militiamen were sent toward Hagerstown and Chambersburg. Amos Stroh answered that emergency call as a private in Company H, 19th Pennsylvania Militia; after the Union victory at Antietam and Lee's retreat across the Potomac, the emergency regiments were sent home.",
+          "personId": "amos-stroh",
+          "personLabel": "Amos Stroh"
         },
         {
-          era: "1775 – 1910s",
-          confidence: "published",
-          title: "The Pittston Anthracite Coal Era",
-          text: "Pittston sits in the heart of Pennsylvania's anthracite coal region, where the first mine was opened nearby in 1775, and grew into a rail and canal center for moving coal. The Stroh, McDonnell, and McNamara families lived in this coal country: in 1910 Louis Stroh worked as a coal-mine car runner in nearby Olyphant, and Frank McDonnell is recorded as an engineer in Pittston.",
-          personId: "frank-mcdonnell",
-          personLabel: "Frank McDonnell"
+          "era": "1775 – 1910s",
+          "confidence": "published",
+          "title": "The Pittston Anthracite Coal Era",
+          "text": "Pittston sits in the heart of Pennsylvania's anthracite coal region, where the first mine was opened nearby in 1775, and grew into a rail and canal center for moving coal. The Stroh, McDonnell, and McNamara families lived in this coal country: in 1910 Louis Stroh worked as a coal-mine car runner in nearby Olyphant, and Frank McDonnell is recorded as an engineer in Pittston.",
+          "personId": "frank-mcdonnell",
+          "personLabel": "Frank McDonnell"
         },
         {
-          era: "Medieval – today",
-          confidence: "published",
-          title: "Cusano Mutri, One of Italy's Most Beautiful Villages",
-          text: "Cusano Mutri, the DiBiase hometown in the Matese Mountains, is recognized among I Borghi più belli d'Italia, Italy's association of the most beautiful villages. The area was settled in pre-Roman times by the Samnite Pentri, and the village still keeps its medieval layout of narrow, winding streets, stone houses, and Baroque palazzi.",
-          personId: "tomaso-dibiase",
-          personLabel: "Tomaso DiBiase"
+          "era": "Medieval – today",
+          "confidence": "published",
+          "title": "Cusano Mutri, One of Italy's Most Beautiful Villages",
+          "text": "Cusano Mutri, the DiBiase hometown in the Matese Mountains, is recognized among I Borghi più belli d'Italia, Italy's association of the most beautiful villages. The area was settled in pre-Roman times by the Samnite Pentri, and the village still keeps its medieval layout of narrow, winding streets, stone houses, and Baroque palazzi.",
+          "personId": "tomaso-dibiase",
+          "personLabel": "Tomaso DiBiase"
+        },
+        {
+          "era": "1765 – 1826",
+          "confidence": "published",
+          "title": "Capt. David Strauss & the Berks County Militia",
+          "text": "Born in Diez, Rhineland-Palatinate in 1734, Christina Strauss’s father David Strauss arrived in Philadelphia aboard the ship Betsey on 19 September 1765. During the Revolutionary War he served as Captain of the 5th Company, 1st and 5th Battalions, Berks County Militia, before settling in Monroe County, Pennsylvania, where he lived to age 91.",
+          "personId": "david-strauss",
+          "personLabel": "Capt. David Strauss"
+        },
+        {
+          "era": "1845 – 1860s",
+          "confidence": "published",
+          "title": "From Ballina, County Mayo to Scranton & Pittston",
+          "text": "County Mayo was among the Irish counties devastated most severely during the Great Famine (1845–1852), and emigration from Ballina poured straight into northeastern Pennsylvania’s anthracite valley — a link so enduring that Scranton and Ballina became official sister cities in 1990. Timothy Kearns (b. 1821 Ballina, d. 1867 Scranton), Andrew & Bridget Reap McNamara (b. 1803 Co. Mayo), and Patrick H. McDonnell (b. 1849 Co. Limerick, d. 1915 Pittston) all followed this corridor.",
+          "personId": "timothy-kearns",
+          "personLabel": "Timothy Kearns"
         }
       ],
-      people: {
+      "people": {
         "stroh-siblings": {
-          id: "stroh-siblings",
-          name: "William, Sandy & Scott",
-          shortName: "William · Sandy · Scott",
-          generationLabel: "Starting generation",
-          relationLabel: "Stroh / DiBiase branch",
-          living: true,
-          livingNote: "Living · Names only",
-          fatherId: "b1",
-          motherId: "susan-dibiase",
-          bio: [
+          "id": "stroh-siblings",
+          "name": "William, Sandy & Scott",
+          "shortName": "William · Sandy · Scott",
+          "generationLabel": "Starting generation",
+          "relationLabel": "Stroh / DiBiase branch",
+          "living": true,
+          "livingNote": "Living · Names only",
+          "fatherId": "b1",
+          "motherId": "susan-dibiase",
+          "bio": [
             "Children of William Francis Stroh I and Susan DiBiase Stroh. From here the pedigree traces upward through the Stroh and McDonnell lines of northeastern Pennsylvania and Brooklyn, and the DiBiase and Manca roots of Cusano Mutri, Italy, and Bristol, Connecticut.",
             "Living family members are listed by name only."
           ]
         },
-        b1: {
-          id: "b1",
-          name: "William Francis Stroh I",
-          shortName: "William Francis Stroh I",
-          generationLabel: "Parents",
-          relationLabel: "Paternal grandfather",
-          years: "1924 – 1979",
-          datesLine: "10 January 1924 – 8 September 1979",
-          shortPlace: "Olyphant, PA → Brooklyn & Bristol, CT",
-          birth: "10 January 1924 · Olyphant, Lackawanna County, Pennsylvania",
-          death: "8 September 1979 · Connecticut",
-          burial: "Saint Joseph Cemetery, Bristol, Connecticut",
-          confidence: "verified",
-          military: true,
-          militaryBadge: "WWII · U.S. Army Medical Dept.",
-          spouseId: "susan-dibiase",
-          fatherId: "louis-stroh",
-          motherId: "may-mcdonnell",
-          bio: [
+        "b1": {
+          "id": "b1",
+          "name": "William Francis Stroh I",
+          "shortName": "William Francis Stroh I",
+          "generationLabel": "Parents",
+          "relationLabel": "Paternal grandfather",
+          "years": "1924 – 1979",
+          "datesLine": "10 January 1924 – 8 September 1979",
+          "shortPlace": "Olyphant, PA → Brooklyn & Bristol, CT",
+          "birth": "10 January 1924 · Olyphant, Lackawanna County, Pennsylvania",
+          "death": "8 September 1979 · Connecticut",
+          "burial": "Saint Joseph Cemetery, Bristol, Connecticut",
+          "confidence": "verified",
+          "military": true,
+          "militaryBadge": "WWII · U.S. Army Medical Dept.",
+          "spouseId": "susan-dibiase",
+          "fatherId": "louis-stroh",
+          "motherId": "may-mcdonnell",
+          "bio": [
             "Born in Olyphant, Pennsylvania, and raised in Brooklyn, New York, William Francis Stroh I enlisted in the U.S. Army in 1943 and served in the Army Medical Department with the 200th General Hospital in the European Theater. He was the third consecutive generation of Stroh men to serve in the U.S. military, following his father Louis in WWI and his great-grandfather Amos in the Civil War.",
             "After the war he settled in Connecticut with his wife, Susan DiBiase Stroh. Family members remember his quiet faith and the Bible he kept by his bedside."
           ],
-          highlight: {
-            label: "Three generations of service · WWII morning reports",
-            text: "U.S. Army morning reports trace William Francis Stroh I from Camp Ellis, Illinois, to the 200th General Hospital in France, including March 1945 duty at Soissons.",
-            link: {
-              href: "../b1/",
-              label: "Read the full WWII morning-report history →"
+          "highlight": {
+            "label": "Three generations of service · WWII morning reports",
+            "text": "U.S. Army morning reports trace William Francis Stroh I from Camp Ellis, Illinois, to the 200th General Hospital in France, including March 1945 duty at Soissons.",
+            "link": {
+              "href": "../b1/",
+              "label": "Read the full WWII morning-report history →"
             }
           },
-          sources: [
+          "sources": [
             "U.S. Army Morning Reports (200th General Hospital, 1944–1945)",
             "NARA WWII Army Enlistment Records",
             "Connecticut Death Index",
@@ -127,64 +146,64 @@ export const strohGilbertConfig = {
           ]
         },
         "susan-dibiase": {
-          id: "susan-dibiase",
-          name: "Susan DiBiase Stroh",
-          shortName: "Susan DiBiase Stroh",
-          generationLabel: "Parents",
-          relationLabel: "Paternal grandmother",
-          years: "1927 – 2009",
-          datesLine: "1927 – 24 September 2009",
-          shortPlace: "Bristol & Waterbury, CT",
-          birth: "1927 · Connecticut",
-          death: "24 September 2009 · Waterbury, Connecticut",
-          burial: "Saint Joseph Cemetery, Bristol, Connecticut",
-          confidence: "verified",
-          spouseId: "b1",
-          fatherId: "tomaso-dibiase",
-          motherId: "mary-manca",
-          bio: [
+          "id": "susan-dibiase",
+          "name": "Susan DiBiase Stroh",
+          "shortName": "Susan DiBiase Stroh",
+          "generationLabel": "Parents",
+          "relationLabel": "Paternal grandmother",
+          "years": "1927 – 2009",
+          "datesLine": "1927 – 24 September 2009",
+          "shortPlace": "Bristol & Waterbury, CT",
+          "birth": "1927 · Connecticut",
+          "death": "24 September 2009 · Waterbury, Connecticut",
+          "burial": "Saint Joseph Cemetery, Bristol, Connecticut",
+          "confidence": "verified",
+          "spouseId": "b1",
+          "fatherId": "tomaso-dibiase",
+          "motherId": "mary-manca",
+          "bio": [
             "Daughter of Italian immigrants Tomaso DiBiase and Mary G. Manca, Susan DiBiase Stroh carried her family's southern Italian table and traditions forward in Bristol and Waterbury, Connecticut.",
             "Her family recipes—including her Thanksgiving turkey and gravy, meatballs, and sausage—remain treasured heirlooms passed down in the family."
           ],
-          highlight: {
-            label: "DiBiase family roots",
-            text: "Susan's father came from Cusano Mutri, a stone mountain village in the Matese mountains of Benevento, Campania, Italy—the inspiration for the family's Christmas Eve toast.",
-            link: {
-              href: "../",
-              label: "Explore the Cusano Mutri Christmas Eve map →"
+          "highlight": {
+            "label": "DiBiase family roots",
+            "text": "Susan's father came from Cusano Mutri, a stone mountain village in the Matese mountains of Benevento, Campania, Italy—the inspiration for the family's Christmas Eve toast.",
+            "link": {
+              "href": "../",
+              "label": "Explore the Cusano Mutri Christmas Eve map →"
             }
           },
-          sources: [
+          "sources": [
             "Connecticut Death Index (24 Sep 2009, Waterbury)",
             "Find a Grave (Saint Joseph Cemetery, Bristol)",
             "Family records & oral history"
           ]
         },
         "louis-stroh": {
-          id: "louis-stroh",
-          name: "Louis Stroh",
-          shortName: "Louis Stroh",
-          generationLabel: "Grandparents",
-          relationLabel: "Great-grandfather",
-          years: "1889 – 1944",
-          datesLine: "1 April 1889 – 5 December 1944",
-          shortPlace: "Pittston, PA → Brooklyn & Kingston, NY",
-          birth: "1 April 1889 · Pittston, Luzerne County, Pennsylvania",
-          death: "5 December 1944 · New York",
-          burial: "Long Island National Cemetery, Farmingdale, NY (Sec. L, Site 21588)",
-          marriage: "3 September 1922 · St. Francis de Chantal Church, Brooklyn, NY",
-          occupation: "Coal-mine car runner (1910); electrician (1922)",
-          confidence: "verified",
-          military: true,
-          militaryBadge: "WWI · U.S. Navy Fireman 2c",
-          spouseId: "may-mcdonnell",
-          fatherId: "william-g-stroh",
-          motherId: "ellen-mcnamara",
-          bio: [
+          "id": "louis-stroh",
+          "name": "Louis Stroh",
+          "shortName": "Louis Stroh",
+          "generationLabel": "Grandparents",
+          "relationLabel": "Great-grandfather",
+          "years": "1889 – 1944",
+          "datesLine": "1 April 1889 – 5 December 1944",
+          "shortPlace": "Pittston, PA → Brooklyn & Kingston, NY",
+          "birth": "1 April 1889 · Pittston, Luzerne County, Pennsylvania",
+          "death": "5 December 1944 · New York",
+          "burial": "Long Island National Cemetery, Farmingdale, NY (Sec. L, Site 21588)",
+          "marriage": "3 September 1922 · St. Francis de Chantal Church, Brooklyn, NY",
+          "occupation": "Coal-mine car runner (1910); electrician (1922)",
+          "confidence": "verified",
+          "military": true,
+          "militaryBadge": "WWI · U.S. Navy Fireman 2c",
+          "spouseId": "may-mcdonnell",
+          "fatherId": "william-g-stroh",
+          "motherId": "ellen-mcnamara",
+          "bio": [
             "Born in Pittston, Pennsylvania, Louis Stroh lived in Queens as a boy in 1900 and worked as a coal-mine car runner in Olyphant, Pennsylvania, in 1910. During World War I he served in the U.S. Navy as a Fireman 2nd Class.",
             "By September 1922 he was working as an electrician when he married Mae McDonnell at St. Francis de Chantal Church in Brooklyn. His 1942 WWII draft registration places him in Kingston, New York; he is buried at Long Island National Cemetery."
           ],
-          sources: [
+          "sources": [
             "NYC Marriage Certificate #10497 (3 Sep 1922, Brooklyn)",
             "1900 Queens NY & 1910 Olyphant PA U.S. Censuses",
             "U.S. Veterans' Gravesites (Long Island National Cemetery)",
@@ -192,52 +211,52 @@ export const strohGilbertConfig = {
           ]
         },
         "may-mcdonnell": {
-          id: "may-mcdonnell",
-          name: "May (Mae) McDonnell",
-          shortName: "May (Mae) McDonnell",
-          generationLabel: "Grandparents",
-          relationLabel: "Great-grandmother",
-          years: "c. 1902 – 1971",
-          datesLine: "c. 1902–1903 – 1971",
-          shortPlace: "Scranton, PA → Brooklyn, NY",
-          birth: "c. 1902–1903 · Scranton, Lackawanna County, Pennsylvania",
-          death: "1971",
-          marriage: "3 September 1922 · St. Francis de Chantal Church, Brooklyn, NY",
-          confidence: "verified",
-          spouseId: "louis-stroh",
-          fatherId: "frank-mcdonnell",
-          motherId: "loretta-callahan",
-          bio: [
+          "id": "may-mcdonnell",
+          "name": "May (Mae) McDonnell",
+          "shortName": "May (Mae) McDonnell",
+          "generationLabel": "Grandparents",
+          "relationLabel": "Great-grandmother",
+          "years": "c. 1902 – 1971",
+          "datesLine": "c. 1902–1903 – 1971",
+          "shortPlace": "Scranton, PA → Brooklyn, NY",
+          "birth": "c. 1902–1903 · Scranton, Lackawanna County, Pennsylvania",
+          "death": "1971",
+          "marriage": "3 September 1922 · St. Francis de Chantal Church, Brooklyn, NY",
+          "confidence": "verified",
+          "spouseId": "louis-stroh",
+          "fatherId": "frank-mcdonnell",
+          "motherId": "loretta-callahan",
+          "bio": [
             "Daughter of Frank McDonnell and Loretta Callahan, May (recorded as Mae on her marriage record) grew up in Pittston, Pennsylvania, where she appears with her parents in the 1910 U.S. Census.",
             "Her original 1922 Brooklyn marriage certificate confirms she was born in Scranton, Pennsylvania—settling an older family-tree error that had listed Montana."
           ],
-          sources: [
+          "sources": [
             "NYC Marriage Certificate #10497 (3 Sep 1922, Brooklyn)",
             "1910 U.S. Census (Pittston, Luzerne County, PA)"
           ]
         },
         "tomaso-dibiase": {
-          id: "tomaso-dibiase",
-          name: "Tomaso DiBiase",
-          shortName: "Tomaso DiBiase",
-          generationLabel: "Grandparents",
-          relationLabel: "Great-grandfather",
-          years: "1876 – 1942",
-          datesLine: "22 December 1876 – 19 August 1942",
-          shortPlace: "Cusano Mutri, Italy → Bristol, CT",
-          birth: "22 December 1876 · Cusano Mutri, Benevento, Campania, Italy",
-          death: "19 August 1942 · Bristol, Connecticut",
-          confidence: "verified",
-          spouseId: "mary-manca",
-          bio: [
+          "id": "tomaso-dibiase",
+          "name": "Tomaso DiBiase",
+          "shortName": "Tomaso DiBiase",
+          "generationLabel": "Grandparents",
+          "relationLabel": "Great-grandfather",
+          "years": "1876 – 1942",
+          "datesLine": "22 December 1876 – 19 August 1942",
+          "shortPlace": "Cusano Mutri, Italy → Bristol, CT",
+          "birth": "22 December 1876 · Cusano Mutri, Benevento, Campania, Italy",
+          "death": "19 August 1942 · Bristol, Connecticut",
+          "confidence": "verified",
+          "spouseId": "mary-manca",
+          "bio": [
             "Born in Cusano Mutri, a mountain town in the Matese range of Campania, Italy, Tomaso DiBiase emigrated to the United States, arriving in New York on 11 June 1913 aboard the steamship Berlin.",
             "He settled in Bristol, Connecticut, where he and his wife Mary raised their family and where he lived until his passing in August 1942."
           ],
-          highlight: {
-            label: "From the Matese mountains to Bristol",
-            text: "Cusano Mutri sits at about 450 meters elevation in the province of Benevento, near Pontelandolfo, Pietraroja, and San Lorenzello—recognized among Italy's most historic hill towns."
+          "highlight": {
+            "label": "From the Matese mountains to Bristol",
+            "text": "Cusano Mutri sits at about 450 meters elevation in the province of Benevento, near Pontelandolfo, Pietraroja, and San Lorenzello—recognized among Italy's most historic hill towns."
           },
-          sources: [
+          "sources": [
             "New York Passenger Arrival List (SS Berlin, 11 Jun 1913)",
             "U.S. WWI Draft Registration",
             "1930 & 1940 U.S. Censuses (Bristol, CT)",
@@ -245,169 +264,177 @@ export const strohGilbertConfig = {
           ]
         },
         "mary-manca": {
-          id: "mary-manca",
-          name: "Mary G. Manca",
-          shortName: "Mary G. Manca",
-          generationLabel: "Grandparents",
-          relationLabel: "Great-grandmother",
-          years: "1894 – 1967",
-          datesLine: "12 September 1894 – 31 August 1967",
-          shortPlace: "Italy → Bristol, CT",
-          birth: "12 September 1894 · Italy",
-          death: "31 August 1967 · Bristol, Connecticut",
-          confidence: "verified",
-          spouseId: "tomaso-dibiase",
-          bio: [
+          "id": "mary-manca",
+          "name": "Mary G. Manca",
+          "shortName": "Mary G. Manca",
+          "generationLabel": "Grandparents",
+          "relationLabel": "Great-grandmother",
+          "years": "1894 – 1967",
+          "datesLine": "12 September 1894 – 31 August 1967",
+          "shortPlace": "Italy → Bristol, CT",
+          "birth": "12 September 1894 · Italy",
+          "death": "31 August 1967 · Bristol, Connecticut",
+          "confidence": "verified",
+          "spouseId": "tomaso-dibiase",
+          "bio": [
             "Born in Italy, Mary lived in Bristol, Connecticut, with Tomaso DiBiase across the 1920, 1930, and 1940 U.S. Censuses, raising Susan and their family in the heart of central Connecticut's Italian American community."
           ],
-          sources: [
+          "sources": [
             "1920, 1930 & 1940 U.S. Censuses (Bristol, CT)",
             "Connecticut Death Index (31 Aug 1967, Bristol)",
             "Obituary & family records"
           ]
         },
         "william-g-stroh": {
-          id: "william-g-stroh",
-          name: "William G. Stroh",
-          shortName: "William G. Stroh",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandfather",
-          years: "c. 1858 – 1907",
-          datesLine: "c. 1858/1860 – 17 July 1907",
-          shortPlace: "Pittston, PA → Brooklyn, NY",
-          birth: "c. 1858–1860 · Pittston, Luzerne County, Pennsylvania",
-          death: "17 July 1907 · Brooklyn (Kings County), New York",
-          burial: "West Pittston, Pennsylvania",
-          occupation: "Carpenter & wagonmaker",
-          confidence: "verified",
-          spouseId: "ellen-mcnamara",
-          fatherId: "amos-stroh",
-          motherId: "elizabeth-drum",
-          bio: [
+          "id": "william-g-stroh",
+          "name": "William G. Stroh",
+          "shortName": "William G. Stroh",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandfather",
+          "years": "c. 1858 – 1907",
+          "datesLine": "c. 1858/1860 – 17 July 1907",
+          "shortPlace": "Pittston, PA → Brooklyn, NY",
+          "birth": "c. 1858–1860 · Pittston, Luzerne County, Pennsylvania",
+          "death": "17 July 1907 · Brooklyn (Kings County), New York",
+          "burial": "West Pittston, Pennsylvania",
+          "occupation": "Carpenter & wagonmaker",
+          "confidence": "verified",
+          "spouseId": "ellen-mcnamara",
+          "fatherId": "amos-stroh",
+          "motherId": "elizabeth-drum",
+          "bio": [
             "Son of Amos Stroh and Elizabeth Drum, William G. Stroh grew up in Pittston and West Pittston, Pennsylvania, appearing in his parents' household in the 1860, 1870, and 1880 U.S. Censuses.",
             "Trained as a wagonmaker and carpenter like his father, he later moved with his family to Brooklyn, New York, where he died in July 1907; his body was returned to West Pittston for burial."
           ],
-          sources: [
+          "sources": [
             "1860, 1870 & 1880 U.S. Censuses (Pittston / West Pittston, PA)",
             "NYC Death Certificate #14367 (17 Jul 1907, Kings County)"
           ]
         },
         "ellen-mcnamara": {
-          id: "ellen-mcnamara",
-          name: "Ellen (Helen) McNamara",
-          shortName: "Ellen McNamara",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandmother",
-          years: "Ireland – 1922",
-          datesLine: "Born in Ireland (arr. c. 1878–1879) – 5 November 1922",
-          shortPlace: "Ireland → Olyphant, PA",
-          birth: "Ireland (immigrated c. 1878–1879)",
-          death: "5 November 1922 · Olyphant, Lackawanna County, Pennsylvania",
-          confidence: "verified",
-          spouseId: "william-g-stroh",
-          fatherId: "michael-mcnamara",
-          bio: [
+          "id": "ellen-mcnamara",
+          "name": "Ellen (Helen) McNamara",
+          "shortName": "Ellen McNamara",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandmother",
+          "years": "Ireland – 1922",
+          "datesLine": "Born in Ireland (arr. c. 1878–1879) – 5 November 1922",
+          "shortPlace": "Ireland → Olyphant, PA",
+          "birth": "Ireland (immigrated c. 1878–1879)",
+          "death": "5 November 1922 · Olyphant, Lackawanna County, Pennsylvania",
+          "confidence": "verified",
+          "spouseId": "william-g-stroh",
+          "fatherId": "michael-mcnamara",
+          "bio": [
             "Born in Ireland, Ellen (also recorded as Helen) McNamara immigrated to the United States around 1878–1879 and married William G. Stroh.",
             "After William's passing in Brooklyn, she returned to northeastern Pennsylvania and died in Olyphant on 5 November 1922. Her father was Michael McNamara."
           ],
-          sources: [
+          "sources": [
             "Pennsylvania Death Certificate (5 Nov 1922, Olyphant)",
             "1900 Queens NY & 1910 Olyphant PA U.S. Censuses"
-          ]
+          ],
+          "motherId": "ellen-mahon"
         },
         "michael-mcnamara": {
-          id: "michael-mcnamara",
-          name: "Michael McNamara",
-          shortName: "Michael McNamara",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandfather",
-          years: "d. 1912",
-          datesLine: "Died 1 February 1912",
-          shortPlace: "Pittston Twp., PA",
-          death: "1 February 1912 · Pittston Township, Luzerne County, Pennsylvania",
-          confidence: "verified",
-          bio: [
+          "id": "michael-mcnamara",
+          "name": "Michael McNamara",
+          "shortName": "Michael McNamara",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandfather",
+          "years": "d. 1912",
+          "datesLine": "Died 1 February 1912",
+          "shortPlace": "Pittston Twp., PA",
+          "death": "1 February 1912 · Pittston Township, Luzerne County, Pennsylvania",
+          "confidence": "verified",
+          "bio": [
             "Father of Ellen (Helen) McNamara. Confirmed through Pennsylvania death records in Pittston Township, Luzerne County."
           ],
-          sources: [
+          "sources": [
             "Pennsylvania Death Record (1 Feb 1912, Pittston Twp.)",
             "Daughter Ellen's Pennsylvania Death Certificate"
-          ]
+          ],
+          "fatherId": "andrew-mcnamara",
+          "motherId": "bridget-reap-mcnamara",
+          "spouseId": "ellen-mahon"
         },
         "frank-mcdonnell": {
-          id: "frank-mcdonnell",
-          name: "Frank A. McDonnell",
-          shortName: "Frank A. McDonnell",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandfather",
-          years: "c. 1875 – 1913",
-          datesLine: "1875/1877 – 2 July 1913",
-          shortPlace: "Pittston, PA",
-          birth: "c. 1875–1877 · Pennsylvania",
-          death: "2 July 1913 · Pittston, Luzerne County, Pennsylvania",
-          burial: "St. John the Evangelist Cemetery, Pittston, PA",
-          occupation: "Engineer",
-          confidence: "verified",
-          spouseId: "loretta-callahan",
-          bio: [
+          "id": "frank-mcdonnell",
+          "name": "Frank A. McDonnell",
+          "shortName": "Frank A. McDonnell",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandfather",
+          "years": "c. 1875 – 1913",
+          "datesLine": "1875/1877 – 2 July 1913",
+          "shortPlace": "Pittston, PA",
+          "birth": "c. 1875–1877 · Pennsylvania",
+          "death": "2 July 1913 · Pittston, Luzerne County, Pennsylvania",
+          "burial": "St. John the Evangelist Cemetery, Pittston, PA",
+          "occupation": "Engineer",
+          "confidence": "verified",
+          "spouseId": "loretta-callahan",
+          "bio": [
             "An engineer in Pittston, Pennsylvania, Frank A. McDonnell was the father of May (Mae) McDonnell and the namesake behind the middle name 'Francis' carried down through the Stroh line.",
             "He appears with his wife Loretta and daughter May in the 1910 Pittston census and is buried at St. John the Evangelist Cemetery in Pittston."
           ],
-          sources: [
+          "sources": [
             "1910 U.S. Census (Pittston, PA)",
             "Pennsylvania Death & Burial Records (St. John the Evangelist, 1913)"
-          ]
+          ],
+          "fatherId": "patrick-mcdonnell",
+          "motherId": "winifred-nina-kearns"
         },
         "loretta-callahan": {
-          id: "loretta-callahan",
-          name: "Loretta Callahan",
-          shortName: "Loretta Callahan",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandmother",
-          years: "1878 – 1933",
-          datesLine: "1878 – 16 January 1933",
-          shortPlace: "Pittston, PA → Brooklyn, NY",
-          birth: "1878 · Pennsylvania",
-          death: "16 January 1933 · Brooklyn, New York",
-          burial: "Pittston, Pennsylvania",
-          confidence: "verified",
-          spouseId: "frank-mcdonnell",
-          bio: [
+          "id": "loretta-callahan",
+          "name": "Loretta Callahan",
+          "shortName": "Loretta Callahan",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandmother",
+          "years": "1878 – 1933",
+          "datesLine": "1878 – 16 January 1933",
+          "shortPlace": "Pittston, PA → Brooklyn, NY",
+          "birth": "1878 · Pennsylvania",
+          "death": "16 January 1933 · Brooklyn, New York",
+          "burial": "Pittston, Pennsylvania",
+          "confidence": "verified",
+          "spouseId": "frank-mcdonnell",
+          "bio": [
             "Mother of May (Mae) McDonnell. After Frank McDonnell's death in 1913, Loretta later moved to Brooklyn, New York, where she remarried William Coyne in 1922.",
             "She passed away in Brooklyn on 16 January 1933 and was brought back to Pittston, Pennsylvania, for burial."
           ],
-          sources: [
+          "sources": [
             "1910 U.S. Census (Pittston, PA)",
             "NYC Death Record (16 Jan 1933, Brooklyn)"
-          ]
+          ],
+          "fatherId": "frank-callahan",
+          "motherId": "mary-mcnamara"
         },
         "amos-stroh": {
-          id: "amos-stroh",
-          name: "Amos Stroh",
-          shortName: "Amos Stroh",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandfather",
-          years: "1827 – 1898",
-          datesLine: "7 September 1827 – 31 October 1898",
-          shortPlace: "Gilbert & Pittston, PA",
-          birth: "7 September 1827 (baptized 28 Oct 1827, Salem UCC, Gilbert, PA)",
-          death: "31 October 1898 · Pittston, Luzerne County, Pennsylvania",
-          occupation: "Wagonmaker",
-          confidence: "verified",
-          military: true,
-          militaryBadge: "Civil War · 19th PA Militia",
-          spouseId: "elizabeth-drum",
-          fatherId: "peter-stroh",
-          motherId: "julianna-neuhart",
-          bio: [
+          "id": "amos-stroh",
+          "name": "Amos Stroh",
+          "shortName": "Amos Stroh",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandfather",
+          "years": "1827 – 1898",
+          "datesLine": "7 September 1827 – 31 October 1898",
+          "shortPlace": "Gilbert & Pittston, PA",
+          "birth": "7 September 1827 (baptized 28 Oct 1827, Salem UCC, Gilbert, PA)",
+          "death": "31 October 1898 · Pittston, Luzerne County, Pennsylvania",
+          "occupation": "Wagonmaker",
+          "confidence": "verified",
+          "military": true,
+          "militaryBadge": "Civil War · 19th PA Militia",
+          "spouseId": "elizabeth-drum",
+          "fatherId": "peter-stroh",
+          "motherId": "julianna-neuhart",
+          "bio": [
             "Baptized at Salem United Church of Christ in Gilbert, Pennsylvania, Amos Stroh was a wagonmaker in Pittston and West Pittston across the 1850–1880 censuses.",
             "In September 1862 he answered Pennsylvania's emergency call during the Antietam campaign, serving as a Private in Company H, 19th Pennsylvania Militia—beginning three consecutive generations of Stroh military service."
           ],
-          highlight: {
-            label: "Civil War service",
-            text: "Private, Company H, 19th Regiment Pennsylvania Militia (1862). His son's and grandchildren's records link him cleanly to both his parents Peter & Julianna and his wife Elizabeth Drum."
+          "highlight": {
+            "label": "Civil War service",
+            "text": "Private, Company H, 19th Regiment Pennsylvania Militia (1862). His son's and grandchildren's records link him cleanly to both his parents Peter & Julianna and his wife Elizabeth Drum."
           },
-          sources: [
+          "sources": [
             "Salem UCC Baptismal Register (28 Oct 1827, Gilbert, PA)",
             "Pennsylvania Civil War Militia Rolls (Co. H, 19th PA Militia, 1862)",
             "1850–1880 U.S. Censuses (Pittston / West Pittston, PA)",
@@ -415,50 +442,50 @@ export const strohGilbertConfig = {
           ]
         },
         "elizabeth-drum": {
-          id: "elizabeth-drum",
-          name: "Elizabeth Drum",
-          shortName: "Elizabeth Drum",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandmother",
-          years: "b. c. 1828",
-          datesLine: "Born c. 1828 · New Jersey",
-          shortPlace: "New Jersey → Pittston, PA",
-          birth: "c. 1828 · New Jersey",
-          confidence: "verified",
-          spouseId: "amos-stroh",
-          bio: [
+          "id": "elizabeth-drum",
+          "name": "Elizabeth Drum",
+          "shortName": "Elizabeth Drum",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandmother",
+          "years": "b. c. 1828",
+          "datesLine": "Born c. 1828 · New Jersey",
+          "shortPlace": "New Jersey → Pittston, PA",
+          "birth": "c. 1828 · New Jersey",
+          "confidence": "verified",
+          "spouseId": "amos-stroh",
+          "bio": [
             "Born in New Jersey, Elizabeth Drum married Amos Stroh and raised their large family in Pittston and West Pittston, Pennsylvania. Her maiden name is confirmed on her children's Pennsylvania death certificates."
           ],
-          sources: [
+          "sources": [
             "Children's Pennsylvania Death Certificates",
             "1850–1880 U.S. Censuses (Pittston, PA)"
           ]
         },
         "peter-stroh": {
-          id: "peter-stroh",
-          name: "Peter Stroh",
-          shortName: "Peter Stroh",
-          generationLabel: "3× Great-grandparents",
-          relationLabel: "4× Great-grandfather",
-          years: "1805 – 1840",
-          datesLine: "20 November 1805 – October 1840",
-          shortPlace: "Berks Co. → Wilkes-Barre, PA",
-          birth: "20 November 1805 · Berks County / Hamilton Twp., Pennsylvania",
-          death: "October 1840 · Forty Fort / Wilkes-Barre, Luzerne County, PA",
-          occupation: "Miller",
-          confidence: "published",
-          spouseId: "julianna-neuhart",
-          fatherId: "henry-stroh",
-          motherId: "christina-strauss",
-          bio: [
+          "id": "peter-stroh",
+          "name": "Peter Stroh",
+          "shortName": "Peter Stroh",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "4× Great-grandfather",
+          "years": "1805 – 1840",
+          "datesLine": "20 November 1805 – October 1840",
+          "shortPlace": "Berks Co. → Wilkes-Barre, PA",
+          "birth": "20 November 1805 · Berks County / Hamilton Twp., Pennsylvania",
+          "death": "October 1840 · Forty Fort / Wilkes-Barre, Luzerne County, PA",
+          "occupation": "Miller",
+          "confidence": "published",
+          "spouseId": "julianna-neuhart",
+          "fatherId": "henry-stroh",
+          "motherId": "christina-strauss",
+          "bio": [
             "Youngest son of Henry Stroh and Christina Strauss, Peter Stroh followed his brothers into the milling trade, moving to Luzerne County in 1825 and operating mills at Tuttle's Mill, Ross' Mill, and Wilkes-Barre.",
             "In October 1840, Peter and one of his young sons, John, tragically drowned while crossing the Susquehanna River near Wilkes-Barre."
           ],
-          highlight: {
-            label: "The Forty Fort Tavern · Likely Older Brother Henry Stroh (1792–1851)",
-            text: "Luzerne County histories (1885 and 1929) tie Henry Stroh (b. Feb 20, 1792 at Chestnut Hill near Stroudsburg, d. Nov 21, 1851) to mother Christina Strauss—making him very likely Peter's older brother (pending primary baptism or probate confirmation). A War of 1812 sergeant and fellow miller, Henry bought the historic riverbank Forty Fort Tavern beside 'The Raft and Ark Eddy' on the Susquehanna in 1839, one year before Peter's death in Forty Fort. After Henry died, his widow Margaret (Kridler) Stroh kept running the tavern for years, and their son Henry (1842–1892), a Civil War veteran, served nearly 20 years as sexton of the Forty Fort Cemetery."
+          "highlight": {
+            "label": "The Forty Fort Tavern · Likely Older Brother Henry Stroh (1792–1851)",
+            "text": "Luzerne County histories (1885 and 1929) tie Henry Stroh (b. Feb 20, 1792 at Chestnut Hill near Stroudsburg, d. Nov 21, 1851) to mother Christina Strauss—making him very likely Peter's older brother (pending primary baptism or probate confirmation). A War of 1812 sergeant and fellow miller, Henry bought the historic riverbank Forty Fort Tavern beside 'The Raft and Ark Eddy' on the Susquehanna in 1839, one year before Peter's death in Forty Fort. After Henry died, his widow Margaret (Kridler) Stroh kept running the tavern for years, and their son Henry (1842–1892), a Civil War veteran, served nearly 20 years as sexton of the Forty Fort Cemetery."
           },
-          sources: [
+          "sources": [
             "Salem UCC Baptismal Register (son Amos, 1827)",
             "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395",
             "Kulp, Families of the Wyoming Valley, vol. II (1885) & Brewster, History of Kingston Twp. (1929), p. 309",
@@ -466,170 +493,674 @@ export const strohGilbertConfig = {
           ]
         },
         "julianna-neuhart": {
-          id: "julianna-neuhart",
-          name: "Julianna Neuhart",
-          shortName: "Julianna Neuhart",
-          generationLabel: "3× Great-grandparents",
-          relationLabel: "4× Great-grandmother",
-          years: "1805 – 1859/60",
-          datesLine: "1805 – July 1859/1860",
-          shortPlace: "Stroudsburg & Luzerne Co., PA",
-          birth: "1805 · Stroudsburg, Monroe County, Pennsylvania",
-          death: "July 1859/1860 (some compiled records cite 1873 probate)",
-          confidence: "published",
-          spouseId: "peter-stroh",
-          bio: [
+          "id": "julianna-neuhart",
+          "name": "Julianna Neuhart",
+          "shortName": "Julianna Neuhart",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "4× Great-grandmother",
+          "years": "1805 – 1859/60",
+          "datesLine": "1805 – July 1859/1860",
+          "shortPlace": "Stroudsburg & Luzerne Co., PA",
+          "birth": "1805 · Stroudsburg, Monroe County, Pennsylvania",
+          "death": "July 1859/1860 (some compiled records cite 1873 probate)",
+          "confidence": "published",
+          "spouseId": "peter-stroh",
+          "bio": [
             "Recorded as Julia Neyhart or Julianna Neuhart, she was a native of Stroudsburg, Monroe County, Pennsylvania. Together with Peter Stroh she raised six children to adulthood in the Wyoming Valley."
           ],
-          sources: [
+          "sources": [
             "Salem UCC Baptismal Register (son Amos, 1827)",
             "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395"
-          ]
+          ],
+          "motherId": "maria-magdalena-mary-henry"
         },
         "henry-stroh": {
-          id: "henry-stroh",
-          name: "Henry (Heinrich) Stroh",
-          shortName: "Henry Stroh",
-          generationLabel: "4× Great-grandparents",
-          relationLabel: "5× Great-grandfather",
-          years: "c. 1761 – 1825",
-          datesLine: "c. 1761 – 1825 (Northampton Co. probate)",
-          shortPlace: "Berks & Northampton Co., PA",
-          birth: "c. 1761",
-          death: "1825 (Northampton County probate; some cemetery compilations list 1850)",
-          occupation: "Sawmill owner & farmer",
-          confidence: "verified",
-          spouseId: "christina-strauss",
-          bio: [
+          "id": "henry-stroh",
+          "name": "Henry (Heinrich) Stroh",
+          "shortName": "Henry Stroh",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "5× Great-grandfather",
+          "years": "c. 1761 – 1825",
+          "datesLine": "c. 1761 – 1825 (Northampton Co. probate)",
+          "shortPlace": "Berks & Northampton Co., PA",
+          "birth": "c. 1761",
+          "death": "1825 (Northampton County probate; some cemetery compilations list 1850)",
+          "occupation": "Sawmill owner & farmer",
+          "confidence": "verified",
+          "spouseId": "christina-strauss",
+          "bio": [
             "Earliest documented ancestor on the Stroh line. Henry (Heinrich) Stroh appears in the 1790 U.S. Census in Hereford Township, Berks County, and in the 1800 U.S. Census in Upper Milford Township, Northampton County, Pennsylvania, with an 1825 Northampton County probate record.",
             "His sons were all millers who moved north to Luzerne County in 1825 to operate George Hollenback's mill."
           ],
-          highlight: {
-            label: "Family tradition (1906 county history)",
-            text: "The 1906 Genealogical and Family History of the Wyoming and Lackawanna Valleys records family tradition that Henry's father, David Stroh, immigrated from Germany in 1742 and settled in New Jersey, and that Henry fought in the Revolutionary War and was wounded at the Battle of Trenton. (Militia rolls list a 'Henery Strows' in Northampton County in 1780–1782, though primary records have not yet proven the link.)"
+          "highlight": {
+            "label": "Family tradition (1906 county history)",
+            "text": "The 1906 Genealogical and Family History of the Wyoming and Lackawanna Valleys records family tradition that Henry's father, David Stroh, immigrated from Germany in 1742 and settled in New Jersey, and that Henry fought in the Revolutionary War and was wounded at the Battle of Trenton. (Militia rolls list a 'Henery Strows' in Northampton County in 1780–1782, though primary records have not yet proven the link.)"
           },
-          sources: [
+          "sources": [
             "1790 U.S. Census (Hereford Twp., Berks Co., PA)",
             "1800 U.S. Census (Upper Milford, Northampton Co., PA)",
             "1825 Northampton County Probate Record",
             "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395"
-          ]
+          ],
+          "fatherId": "david-stroh",
+          "motherId": "anna-maria-fischer"
         },
         "christina-strauss": {
-          id: "christina-strauss",
-          name: "Christina E. Strauss",
-          shortName: "Christina Strauss",
-          generationLabel: "4× Great-grandparents",
-          relationLabel: "5× Great-grandmother",
-          years: "c. 1760 – 1850",
-          datesLine: "c. 1760/1761 – 1850",
-          shortPlace: "Germany → Bethlehem & Luzerne Co., PA",
-          birth: "c. 1760–1761 · Germany (brought to America c. 1765)",
-          death: "1850 · Luzerne County, Pennsylvania",
-          burial: "Forty Fort Cemetery, Luzerne County, PA",
-          confidence: "published",
-          spouseId: "henry-stroh",
-          bio: [
+          "id": "christina-strauss",
+          "name": "Christina E. Strauss",
+          "shortName": "Christina Strauss",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "5× Great-grandmother",
+          "years": "c. 1760 – 1850",
+          "datesLine": "c. 1760/1761 – 1850",
+          "shortPlace": "Germany → Bethlehem & Luzerne Co., PA",
+          "birth": "c. 1760–1761 · Germany (brought to America c. 1765)",
+          "death": "1850 · Luzerne County, Pennsylvania",
+          "burial": "Forty Fort Cemetery, Luzerne County, PA",
+          "confidence": "published",
+          "spouseId": "henry-stroh",
+          "bio": [
             "Born in Germany and brought to Pennsylvania as a young child around 1765, Christina Strauss grew up near Bethlehem in Northampton County before marrying Henry Stroh."
           ],
-          highlight: {
-            label: "Family tradition (1906 county history)",
-            text: "According to the 1906 Wyoming Valley family sketch, Christina was visiting a friend near Lancaster on the morning of the Battle of Brandywine and helped cook and serve breakfast for General George Washington."
+          "highlight": {
+            "label": "Family tradition (1906 county history)",
+            "text": "According to the 1906 Wyoming Valley family sketch, Christina was visiting a friend near Lancaster on the morning of the Battle of Brandywine and helped cook and serve breakfast for General George Washington."
           },
-          sources: [
+          "sources": [
             "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395",
             "Find a Grave #106137468 (Forty Fort Cemetery)"
+          ],
+          "fatherId": "david-strauss",
+          "motherId": "anna-maria-roscher"
+        },
+        "david-stroh": {
+          "id": "david-stroh",
+          "name": "David Stroh",
+          "shortName": "David Stroh",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "b. 1743",
+          "datesLine": "b. 1743",
+          "shortPlace": "New Jersey",
+          "birth": "1743",
+          "death": "New Jersey",
+          "bio": [
+            "David Stroh was born 1743 and died New Jersey."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832654012) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "christopher-christian-stroh-straw",
+          "spouseId": "anna-maria-fischer"
+        },
+        "christopher-christian-stroh-straw": {
+          "id": "christopher-christian-stroh-straw",
+          "name": "Christopher (Christian) Stroh / Straw",
+          "shortName": "Christopher Stroh / Straw",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1723 – 1759",
+          "datesLine": "1723 – 1759",
+          "shortPlace": "Alsace, France",
+          "birth": "abt 1723 · Alsace,France",
+          "death": "1759 · Lebanon, Pennsylvania",
+          "bio": [
+            "Christopher (Christian) Stroh / Straw was born abt 1723 · Alsace,France and died 1759 · Lebanon, Pennsylvania."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832654086) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "jost-joseph-stroh"
+        },
+        "jost-joseph-stroh": {
+          "id": "jost-joseph-stroh",
+          "name": "Jost Joseph Stroh",
+          "shortName": "Jost Joseph Stroh",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1682 – 1752",
+          "datesLine": "1682 – 1752",
+          "shortPlace": "Wolfskirchen, Nassau-Saarwerde",
+          "birth": "12 OCT 1682 · Wolfskirchen, Nassau-Saarwerde",
+          "death": "17 Apr 1752 · Weilburg, Limburg-Weilburg, Hessen, Germany",
+          "bio": [
+            "Jost Joseph Stroh was born 12 OCT 1682 · Wolfskirchen, Nassau-Saarwerde and died 17 Apr 1752 · Weilburg, Limburg-Weilburg, Hessen, Germany."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832654108) — awaiting primary vital-record verification."
           ]
+        },
+        "anna-maria-fischer": {
+          "id": "anna-maria-fischer",
+          "name": "Anna Maria Fischer",
+          "shortName": "Anna Maria Fischer",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1730 – 1789",
+          "datesLine": "1730 – 1789",
+          "shortPlace": "Montgomery County, Pennsylvania",
+          "birth": "JUL 1730",
+          "death": "February 16, 1789 · Montgomery County, Pennsylvania",
+          "bio": [
+            "Anna Maria Fischer was born JUL 1730 and died February 16, 1789 · Montgomery County, Pennsylvania."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832654276) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "david-stroh"
+        },
+        "david-strauss": {
+          "id": "david-strauss",
+          "name": "Capt. David Strauss (Strouse)",
+          "shortName": "Capt. David Strauss",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "published",
+          "years": "1734 – 1826",
+          "datesLine": "27 Dec 1734 – 4 Mar 1826 (age 91)",
+          "shortPlace": "Diez, Germany → Monroe Co., PA",
+          "birth": "27 December 1734 · Diez, Rhein-Lahn-Kreis, Rheinland-Pfalz, Germany",
+          "death": "4 March 1826 · Stroudsburg, Monroe County, Pennsylvania",
+          "bio": [
+            "Born 27 December 1734 in Diez, Rhineland-Palatinate (Nassau-Diez), Germany, son of Johann Philipp Strauss and Anna Gertraud Luckenbach, and grandson of Johann Jost Strauss (1664–1717) of Burbach.",
+            "Married Anna Maria Philipina Roscher in August 1761 in Germany and emigrated to Pennsylvania aboard the ship Betsey, arriving in Philadelphia on 19 September 1765. During the Revolutionary War he served as Captain of the 5th Company, 1st and 5th Battalions, Berks County Militia.",
+            "Later settled in Northampton (now Monroe) County, Pennsylvania, where he was a communicant at Union Church in 1804 and died in Hamilton Township near Stroudsburg on 4 March 1826 at age 91."
+          ],
+          "sources": [
+            "Ship Betsey passenger arrival list, Philadelphia, 19 September 1765.",
+            "Pennsylvania Archives — Berks County Militia, Captain 5th Company, 1st & 5th Battalions.",
+            "Union Church communicant records (Northampton / Monroe County, PA, 1804) & Ancestry ID 222832682201."
+          ],
+          "fatherId": "johan-philips-strauss",
+          "motherId": "anna-gertraud-luckenbach",
+          "spouseId": "anna-maria-roscher",
+          "military": true,
+          "militaryBadge": "Revolutionary War · Berks Co. Militia"
+        },
+        "johan-philips-strauss": {
+          "id": "johan-philips-strauss",
+          "name": "Johan Philips Straus",
+          "shortName": "Johan Philips Straus",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1689 – 1745",
+          "datesLine": "1689 – 1745",
+          "shortPlace": "Rhineland-Palatinate, Germany",
+          "birth": "10 Mar 1689 · Rhineland-Palatinate, Germany",
+          "death": "4 Jul 1745 · Diez, Rhein-Lahn-Kreis, Rheinland-Pfalz, Germany",
+          "bio": [
+            "Johan Philips Straus was born 10 Mar 1689 · Rhineland-Palatinate, Germany and died 4 Jul 1745 · Diez, Rhein-Lahn-Kreis, Rheinland-Pfalz, Germany."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682258) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "johann-jost-strauss",
+          "spouseId": "anna-gertraud-luckenbach"
+        },
+        "johann-jost-strauss": {
+          "id": "johann-jost-strauss",
+          "name": "Johann Jost Strauss",
+          "shortName": "Johann Jost Strauss",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1664 – 1717",
+          "datesLine": "1664 – 1717",
+          "shortPlace": "Burbach, Allemagne",
+          "birth": "7 February 1664 · Burbach, Rheinland, Preussen, Allemagne",
+          "death": "5 January 1717 · Burbach, Rheinland, Preussen, Germany",
+          "bio": [
+            "Johann Jost Strauss was born 7 February 1664 · Burbach, Rheinland, Preussen, Allemagne and died 5 January 1717 · Burbach, Rheinland, Preussen, Germany."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682265) — awaiting primary vital-record verification."
+          ]
+        },
+        "anna-gertraud-luckenbach": {
+          "id": "anna-gertraud-luckenbach",
+          "name": "Anna Gertraud Luckenbach",
+          "shortName": "Anna Gertraud Luckenbach",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1694 – 1760",
+          "datesLine": "1694 – 1760",
+          "shortPlace": "Emmerichenhain, Germany",
+          "birth": "1694 · Emmerichenhain, Nassau, Hessen, Germany",
+          "death": "29 Apr 1760 · Diez, Rhein-Lahn-Kreis, Rheinland-Pfalz, Germany",
+          "bio": [
+            "Anna Gertraud Luckenbach was born 1694 · Emmerichenhain, Nassau, Hessen, Germany and died 29 Apr 1760 · Diez, Rhein-Lahn-Kreis, Rheinland-Pfalz, Germany."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682332) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "johan-philips-strauss"
+        },
+        "anna-maria-roscher": {
+          "id": "anna-maria-roscher",
+          "name": "Anna Maria Philipina Roscher",
+          "shortName": "Anna Maria Philipina Roscher",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1739 – 1825",
+          "datesLine": "1739 – 1825",
+          "shortPlace": "Diez, Germany",
+          "birth": "23 Aug 1739 · Diez, Rhein-Lahn-Kreis, Rheinland-Pfalz, Germany",
+          "death": "24 Sep 1825 · Hamilton, Monroe, Pennsylvania",
+          "bio": [
+            "Anna Maria Philipina Roscher was born 23 Aug 1739 · Diez, Rhein-Lahn-Kreis, Rheinland-Pfalz, Germany and died 24 Sep 1825 · Hamilton, Monroe, Pennsylvania."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682220) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "christian-friderich-ruoff-roscher",
+          "motherId": "sophie-dorothee-wieser",
+          "spouseId": "david-strauss"
+        },
+        "christian-friderich-ruoff-roscher": {
+          "id": "christian-friderich-ruoff-roscher",
+          "name": "Christian Friderich Ruoff (Roscher)",
+          "shortName": "Christian Friderich Ruoff",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "b. 1720",
+          "datesLine": "b. 1720",
+          "shortPlace": "Wahlbach, Prussia",
+          "birth": "bef 31 Dec 1720 · Wahlbach, Nassau-Diaz, Prussia",
+          "bio": [
+            "Christian Friderich Ruoff (Roscher) was born bef 31 Dec 1720 · Wahlbach, Nassau-Diaz, Prussia."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682277) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "sophie-dorothee-wieser"
+        },
+        "sophie-dorothee-wieser": {
+          "id": "sophie-dorothee-wieser",
+          "name": "Sophie Dorothee Wieser",
+          "shortName": "Sophie Dorothee Wieser",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1722 – 1757",
+          "datesLine": "1722 – 1757",
+          "shortPlace": "Diez, Deutschland",
+          "birth": "18 Sep 1722 · Diez, Rhein-Lahn-Kreis, Rheinland-Pfalz, Deutschland",
+          "death": "Abt 1757 · Hilmersdorf, Chimntz, Saxony, Deutschland",
+          "bio": [
+            "Sophie Dorothee Wieser was born 18 Sep 1722 · Diez, Rhein-Lahn-Kreis, Rheinland-Pfalz, Deutschland and died Abt 1757 · Hilmersdorf, Chimntz, Saxony, Deutschland."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682288) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "christian-friderich-ruoff-roscher"
+        },
+        "maria-magdalena-mary-henry": {
+          "id": "maria-magdalena-mary-henry",
+          "name": "Maria Magdalena \"Mary\" Henry",
+          "shortName": "Maria Magdalena \"Mary\" Henry",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1779 – 1823",
+          "datesLine": "1779 – 1823",
+          "shortPlace": "Pocono Twp., PA",
+          "birth": "1779 · Pocono Twp., Monroe, PA",
+          "death": "11 Aug 1823 · Egypt, Lehigh, Pennsylvania",
+          "bio": [
+            "Maria Magdalena \"Mary\" Henry was born 1779 · Pocono Twp., Monroe, PA and died 11 Aug 1823 · Egypt, Lehigh, Pennsylvania."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832653509) — awaiting primary vital-record verification."
+          ]
+        },
+        "andrew-mcnamara": {
+          "id": "andrew-mcnamara",
+          "name": "Andrew McNamara",
+          "shortName": "Andrew McNamara",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "b. 1803",
+          "datesLine": "b. 1803",
+          "shortPlace": "County Mayo, Ireland",
+          "birth": "1803 · County Mayo, Ireland",
+          "death": "Pittston, Luzerne County, Pennsylvania",
+          "bio": [
+            "Andrew McNamara was born 1803 · County Mayo, Ireland and died Pittston, Luzerne County, Pennsylvania."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682566) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "bridget-reap-mcnamara"
+        },
+        "bridget-reap-mcnamara": {
+          "id": "bridget-reap-mcnamara",
+          "name": "Bridget Reap McNamara",
+          "shortName": "Bridget Reap McNamara",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "b. 1803",
+          "datesLine": "b. 1803",
+          "shortPlace": "County Mayo, Ireland",
+          "birth": "1803 · County Mayo, Ireland",
+          "death": "Pittston, Luzerne, Pennsylvania",
+          "bio": [
+            "Bridget Reap McNamara was born 1803 · County Mayo, Ireland and died Pittston, Luzerne, Pennsylvania."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682574) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "andrew-mcnamara"
+        },
+        "ellen-mahon": {
+          "id": "ellen-mahon",
+          "name": "Ellen Mahon",
+          "shortName": "Ellen Mahon",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "Ireland",
+          "datesLine": "Ireland",
+          "shortPlace": "Ireland",
+          "birth": "Ireland",
+          "bio": [
+            "Ellen Mahon was born Ireland."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682610) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "michael-mcnamara"
+        },
+        "patrick-mcdonnell": {
+          "id": "patrick-mcdonnell",
+          "name": "Patrick H McDonnell",
+          "shortName": "Patrick H McDonnell",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1849 – 1915",
+          "datesLine": "1849 – 1915",
+          "shortPlace": "Limerick, Ireland",
+          "birth": "3 Aug 1849 · Limerick, Ireland",
+          "death": "24 Mar 1915 · Pittston, Luzerne, Pennsylvania",
+          "bio": [
+            "Patrick H McDonnell was born 3 Aug 1849 · Limerick, Ireland and died 24 Mar 1915 · Pittston, Luzerne, Pennsylvania."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682427) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "john-mcdonnell",
+          "spouseId": "winifred-nina-kearns"
+        },
+        "john-mcdonnell": {
+          "id": "john-mcdonnell",
+          "name": "John McDonnell",
+          "shortName": "John McDonnell",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "c. 1820s",
+          "datesLine": "Born c. 1820s (Ireland)",
+          "shortPlace": "Ireland",
+          "bio": [
+            "John McDonnell was the father of Patrick H. McDonnell (born 1849 in County Limerick, Ireland). Though his exact dates were not recorded on the initial Ancestry export, his son’s 1849 birth places John’s birth around the 1820s."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682437) — awaiting primary vital-record verification."
+          ]
+        },
+        "winifred-nina-kearns": {
+          "id": "winifred-nina-kearns",
+          "name": "Winifred \"Nina\" Kearns",
+          "shortName": "Winifred \"Nina\" Kearns",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "1849 – 1891",
+          "datesLine": "1849 – 1891",
+          "shortPlace": "Pittston, Pennsylvania",
+          "birth": "abt 1849 · Pittston, Luzerne, Pennsylvania",
+          "death": "28 Dec 1891 · Pittston, Luzerne, Pennsylvania",
+          "bio": [
+            "Winifred \"Nina\" Kearns was born abt 1849 · Pittston, Luzerne, Pennsylvania and died 28 Dec 1891 · Pittston, Luzerne, Pennsylvania."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682470) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "timothy-kearns",
+          "motherId": "mary-gilligan",
+          "spouseId": "patrick-mcdonnell"
+        },
+        "timothy-kearns": {
+          "id": "timothy-kearns",
+          "name": "Timothy Kearns",
+          "shortName": "Timothy Kearns",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "published",
+          "years": "1821 – 1867",
+          "datesLine": "1821 – 1867",
+          "shortPlace": "Ballina, Co. Mayo → Scranton, PA",
+          "birth": "1821 · Ballina, Co Mayo, Ireland",
+          "death": "10 Feb 1867 · Scranton, Lackawanna, Pennsylvania Carbon Street",
+          "bio": [
+            "Born in 1821 in Ballina, County Mayo, Ireland — one of the counties hit hardest by the Great Famine (1845–1852). Like thousands of Mayo emigrants, he settled in northeastern Pennsylvania’s anthracite valley, dying in Scranton on 10 February 1867.",
+            "So many families followed this exact Ballina-to-Scranton migration corridor that Scranton and Ballina became official sister cities in 1990."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682621) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "mary-gilligan"
+        },
+        "mary-gilligan": {
+          "id": "mary-gilligan",
+          "name": "Mary Gilligan",
+          "shortName": "Mary Gilligan",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "b. 1822",
+          "datesLine": "b. 1822",
+          "shortPlace": "Ireland",
+          "birth": "abt 1822 · Ireland",
+          "death": "Scranton, Lackawanna, Pennsylvania",
+          "bio": [
+            "Mary Gilligan was born abt 1822 · Ireland and died Scranton, Lackawanna, Pennsylvania."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682660) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "timothy-kearns"
+        },
+        "frank-callahan": {
+          "id": "frank-callahan",
+          "name": "Frank Callahan",
+          "shortName": "Frank Callahan",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "Ireland",
+          "datesLine": "Ireland",
+          "shortPlace": "Ireland",
+          "birth": "Ireland",
+          "bio": [
+            "Frank Callahan was born Ireland."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832654213) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "mary-mcnamara"
+        },
+        "mary-mcnamara": {
+          "id": "mary-mcnamara",
+          "name": "Mary McNamara",
+          "shortName": "Mary McNamara",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Stroh / DiBiase",
+          "living": false,
+          "confidence": "hint",
+          "years": "Ireland",
+          "datesLine": "Ireland",
+          "shortPlace": "Ireland",
+          "birth": "Ireland",
+          "bio": [
+            "Mary McNamara was born Ireland."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832654229) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "frank-callahan"
         }
       }
     },
-
-    gilbert: {
-      tabLabel: "Gilbert / Ouellette",
-      treeTitle: "Gilbert & Ouellette Ancestry · 5 Generations",
-      rootId: "gilbert-siblings",
-      defaultSelectedId: "donald-gilbert",
-      historyHighlights: [
+    "gilbert": {
+      "tabLabel": "Gilbert / Ouellette",
+      "treeTitle": "Gilbert & Ouellette Ancestry · 8 Generations",
+      "rootId": "gilbert-siblings",
+      "defaultSelectedId": "donald-gilbert",
+      "historyHighlights": [
         {
-          era: "1954 – 1956",
-          confidence: "verified",
-          title: "Korean War Army Service",
-          text: "Born in Waterbury to French Canadian immigrants Valère and Augustine Gilbert, Donald Claude Gilbert served in the U.S. Army during the Korean War era from 1954 to 1956. He married Bernadette Ouellette in Waterbury, Connecticut, on 5 September 1959.",
-          personId: "donald-gilbert",
-          personLabel: "Donald Claude Gilbert"
+          "era": "1954 – 1956",
+          "confidence": "verified",
+          "title": "Korean War Army Service",
+          "text": "Born in Waterbury to French Canadian immigrants Valère and Augustine Gilbert, Donald Claude Gilbert served in the U.S. Army during the Korean War era from 1954 to 1956. He married Bernadette Ouellette in Waterbury, Connecticut, on 5 September 1959.",
+          "personId": "donald-gilbert",
+          "personLabel": "Donald Claude Gilbert"
         },
         {
-          era: "1925",
-          confidence: "verified",
-          title: "The Quebec-to-New England Migration",
-          text: "Valère and Augustine Gilbert, married in Saint-Joseph-de-Beauce in 1922, crossed into the United States at Newport, Vermont, in December 1925 and settled in Waterbury, Connecticut. Their move was part of the historic French Canadian migration into Connecticut's industrial cities.",
-          personId: "valere-gilbert",
-          personLabel: "Valère Gilbert"
+          "era": "1925",
+          "confidence": "verified",
+          "title": "The Quebec-to-New England Migration",
+          "text": "Valère and Augustine Gilbert, married in Saint-Joseph-de-Beauce in 1922, crossed into the United States at Newport, Vermont, in December 1925 and settled in Waterbury, Connecticut. Their move was part of the historic French Canadian migration into Connecticut's industrial cities.",
+          "personId": "valere-gilbert",
+          "personLabel": "Valère Gilbert"
         },
         {
-          era: "1870s – 1920s",
-          confidence: "verified",
-          title: "Madawaska & Lac Baker Borderland Roots",
-          text: "Blacksmith Joseph Edmond Ouellette married Marie Émilie Beaulieu, one of 18 children, in Lac Baker, New Brunswick, on 7 June 1922. The Ouellet and Beaulieu lines spanned the French Canadian borderland of Lac Baker, New Brunswick, and Sainte-Luce, Maine, across the St. John River.",
-          personId: "edmond-ouellette",
-          personLabel: "Edmond Ouellette"
+          "era": "1870s – 1920s",
+          "confidence": "verified",
+          "title": "Madawaska & Lac Baker Borderland Roots",
+          "text": "Blacksmith Joseph Edmond Ouellette married Marie Émilie Beaulieu, one of 18 children, in Lac Baker, New Brunswick, on 7 June 1922. The Ouellet and Beaulieu lines spanned the French Canadian borderland of Lac Baker, New Brunswick, and Sainte-Luce, Maine, across the St. John River.",
+          "personId": "edmond-ouellette",
+          "personLabel": "Edmond Ouellette"
         },
         {
-          era: "1741",
-          confidence: "published",
-          title: "Dupuis dit Gilbert: From Bourges, France to the Beauce",
-          text: "The Beauce “Dupuis dit Gilbert” line traces back to an immigrant from the Bourges region of France who married Marie Brunet at Sainte-Foy, near Québec City, on 13 November 1741; when the family settled in Saint-Joseph-de-Beauce, it adopted the name Gilbert. NosOrigines traces Philemon Dupuis Gilbert (1863–1937) back through Vital, Olivier, Pierre, and Charles-Joseph to this founding couple.",
-          personId: "philemon-gilbert",
-          personLabel: "Philemon Dupuis Gilbert"
+          "era": "1741",
+          "confidence": "published",
+          "title": "Dupuis dit Gilbert: From Bourges, France to the Beauce",
+          "text": "The Beauce “Dupuis dit Gilbert” line traces back to an immigrant from the Bourges region of France who married Marie Brunet at Sainte-Foy, near Québec City, on 13 November 1741; when the family settled in Saint-Joseph-de-Beauce, it adopted the name Gilbert. NosOrigines traces Philemon Dupuis Gilbert (1863–1937) back through Vital, Olivier, Pierre, and Charles-Joseph to this founding couple.",
+          "personId": "philemon-gilbert",
+          "personLabel": "Philemon Dupuis Gilbert"
         },
         {
-          era: "1842",
-          confidence: "published",
-          title: "The Webster–Ashburton Treaty & the Madawaska Border",
-          text: "The 1842 Webster–Ashburton Treaty settled the long-disputed northeastern boundary and established the present border between Maine and New Brunswick, following the St. John River through the Madawaska region. The Ouellet, Boutot, Beaulieu, and Collin families lived on both sides of that river, at Lac Baker in New Brunswick and Sainte-Luce, Maine.",
-          personId: "ferdinand-ouellet",
-          personLabel: "Ferdinand Ouellet"
+          "era": "1842",
+          "confidence": "published",
+          "title": "The Webster–Ashburton Treaty & the Madawaska Border",
+          "text": "The 1842 Webster–Ashburton Treaty settled the long-disputed northeastern boundary and established the present border between Maine and New Brunswick, following the St. John River through the Madawaska region. The Ouellet, Boutot, Beaulieu, and Collin families lived on both sides of that river, at Lac Baker in New Brunswick and Sainte-Luce, Maine.",
+          "personId": "ferdinand-ouellet",
+          "personLabel": "Ferdinand Ouellet"
+        },
+        {
+          "era": "1800s",
+          "confidence": "published",
+          "title": "Saint-Joseph-de-Beauce & Kamouraska Pioneer Parishes",
+          "text": "With the newly traced generations back to 1802–1829, both sides of the Gilbert and Ouellette tree anchor in historic St. Lawrence and Chaudière river parishes — Saint-Joseph-de-Beauce (Vital Dupuis Gilbert, b. 1823, and Rose-de-Lima Boulet) and Kamouraska / Saint-Jean-Port-Joli (Ouellette, Labbé, Boutot, Saucier, Beaulieu, Pelletier, and Honoré Collin, b. 1826) — before moving eastward into the Madawaska and Saint John River valley.",
+          "personId": "vital-dupuis-gilbert",
+          "personLabel": "Vital Dupuis Gilbert"
+        },
+        {
+          "era": "1776",
+          "confidence": "verified",
+          "title": "DAR Patriot François-Étienne Nadeau in Quebec",
+          "text": "Saint-Joseph-de-Beauce parish miller François-Étienne Nadeau (1727–1803) is confirmed DAR Patriot Ancestor #A211627 (“Rendered aid, 1776”). The 1776 British royal inquiry journal (Baby, Taschereau & Williams) names him as a “grand amateur des rebels” (“great friend of the rebels”) who handed over the seigneur’s wheat and money to American forces without objection—giving William Revolutionary War Patriots on both his father’s side (Capt. David Strauss, PA) and mother’s side (Nadeau, Quebec).",
+          "personId": "francois-etienne-nadeau",
+          "personLabel": "François-Étienne Nadeau"
+        },
+        {
+          "era": "1734 – 1800s",
+          "confidence": "published",
+          "title": "Acadian Deportation & Madawaska Founders",
+          "text": "Bernadette Ouellette’s branches trace to Jean-Baptiste “dit Croc” Cyr (1708–1785) and Marguerite Cormier (1718–1792) of Beaubassin, Acadia (married 1734—also direct ancestors on Kelsey’s tree), Alexis Landry of Grand-Pré, Simon Martin (born Port-Royal, 1751), Henri Saucier (first settler of Sainte-Luce / Frenchville, Maine), and Irish-born Kamouraska miller Thomas Kennedy (c. 1760–1801).",
+          "personId": "marie-luce-cyr",
+          "personLabel": "Marie-Luce Cyr"
+        },
+        {
+          "era": "1901 – 1922",
+          "confidence": "verified",
+          "title": "Lac-Baker’s Large Beaulieu & Collin Family",
+          "text": "François-Xavier Beaulieu and Séguille Collin married at Lac-Baker, New Brunswick, near the Quebec and Maine border, in 1901. Original New Brunswick Provincial Archives birth registrations confirm 15 living children by August 1922—with a 1905–1909 index gap fitting the family memory of 18 siblings.",
+          "personId": "fx-beaulieu",
+          "personLabel": "François-Xavier Beaulieu"
         }
       ],
-      people: {
+      "people": {
         "gilbert-siblings": {
-          id: "gilbert-siblings",
-          name: "Charlene, Shirley, Bruce & Mark",
-          shortName: "Charlene · Shirley · Bruce · Mark",
-          generationLabel: "Starting generation",
-          relationLabel: "Gilbert / Ouellette branch",
-          living: true,
-          livingNote: "Charlene & Shirley (twins)",
-          fatherId: "donald-gilbert",
-          motherId: "bernadette-ouellette",
-          bio: [
+          "id": "gilbert-siblings",
+          "name": "Charlene, Shirley, Bruce & Mark",
+          "shortName": "Charlene · Shirley · Bruce · Mark",
+          "generationLabel": "Starting generation",
+          "relationLabel": "Gilbert / Ouellette branch",
+          "living": true,
+          "livingNote": "Charlene & Shirley (twins)",
+          "fatherId": "donald-gilbert",
+          "motherId": "bernadette-ouellette",
+          "bio": [
             "Children of Donald Claude Gilbert and Bernadette Ouellette—including twin sisters Charlene and Shirley alongside brothers Bruce and Mark.",
             "From here the tree reaches back into French Canadian roots in Beauce, Quebec, and the Madawaska / Lac Baker borderlands of New Brunswick and northern Maine. Living family members are listed by name only."
           ]
         },
         "donald-gilbert": {
-          id: "donald-gilbert",
-          name: "Donald Claude Gilbert",
-          shortName: "Donald Claude Gilbert",
-          generationLabel: "Parents",
-          relationLabel: "Maternal grandfather",
-          years: "1934 – 2020",
-          datesLine: "22 November 1934 – 8 July 2020",
-          shortPlace: "Waterbury & Wolcott, CT",
-          birth: "22 November 1934 · Waterbury, Connecticut",
-          death: "8 July 2020 · Connecticut",
-          marriage: "5 September 1959 · Waterbury, Connecticut",
-          confidence: "verified",
-          military: true,
-          militaryBadge: "Korean War · U.S. Army (1954–1956)",
-          spouseId: "bernadette-ouellette",
-          fatherId: "valere-gilbert",
-          motherId: "augustine-gilbert",
-          bio: [
+          "id": "donald-gilbert",
+          "name": "Donald Claude Gilbert",
+          "shortName": "Donald Claude Gilbert",
+          "generationLabel": "Parents",
+          "relationLabel": "Maternal grandfather",
+          "years": "1934 – 2020",
+          "datesLine": "22 November 1934 – 8 July 2020",
+          "shortPlace": "Waterbury & Wolcott, CT",
+          "birth": "22 November 1934 · Waterbury, Connecticut",
+          "death": "8 July 2020 · Connecticut",
+          "marriage": "5 September 1959 · Waterbury, Connecticut",
+          "confidence": "verified",
+          "military": true,
+          "militaryBadge": "Korean War · U.S. Army (1954–1956)",
+          "spouseId": "bernadette-ouellette",
+          "fatherId": "valere-gilbert",
+          "motherId": "augustine-gilbert",
+          "bio": [
             "Born in Waterbury, Connecticut, to French Canadian immigrants Valère and Augustine Gilbert, Donald Claude Gilbert served in the U.S. Army during the Korean War era from 1954 to 1956.",
             "On 5 September 1959 he married Bernadette Ouellette in Waterbury, raising their four children in Connecticut."
           ],
-          sources: [
+          "sources": [
             "U.S. Army Service & Veteran Records (1954–1956)",
             "Connecticut Marriage Record (5 Sep 1959, Waterbury)",
             "1940 & 1950 U.S. Censuses (Waterbury, CT)",
@@ -637,410 +1168,2553 @@ export const strohGilbertConfig = {
           ]
         },
         "bernadette-ouellette": {
-          id: "bernadette-ouellette",
-          name: "Bernadette Ouellette",
-          shortName: "Bernadette Ouellette",
-          generationLabel: "Parents",
-          relationLabel: "Maternal grandmother",
-          years: "1938 – 1996",
-          datesLine: "23 November 1938 – 27 May 1996",
-          shortPlace: "Lac Baker, NB → Wolcott, CT",
-          birth: "23 November 1938 · Lac Baker, Madawaska County, New Brunswick",
-          death: "27 May 1996 · Wolcott, Connecticut",
-          marriage: "5 September 1959 · Waterbury, Connecticut",
-          confidence: "verified",
-          spouseId: "donald-gilbert",
-          fatherId: "edmond-ouellette",
-          motherId: "emilie-beaulieu",
-          bio: [
+          "id": "bernadette-ouellette",
+          "name": "Bernadette Ouellette",
+          "shortName": "Bernadette Ouellette",
+          "generationLabel": "Parents",
+          "relationLabel": "Maternal grandmother",
+          "years": "1938 – 1996",
+          "datesLine": "23 November 1938 – 27 May 1996",
+          "shortPlace": "Lac Baker, NB → Wolcott, CT",
+          "birth": "23 November 1938 · Lac Baker, Madawaska County, New Brunswick",
+          "death": "27 May 1996 · Wolcott, Connecticut",
+          "marriage": "5 September 1959 · Waterbury, Connecticut",
+          "confidence": "verified",
+          "spouseId": "donald-gilbert",
+          "fatherId": "edmond-ouellette",
+          "motherId": "emilie-beaulieu",
+          "bio": [
             "Born in Lac Baker, New Brunswick, Bernadette Ouellette came from a remarkably large French Canadian family whose reunions near the Vermont–Canadian border drew relatives in the thousands.",
             "Remembered by her family as a devout Catholic and a saintly woman, she married Donald Gilbert in Waterbury in 1959 and made her home in Wolcott, Connecticut."
           ],
-          sources: [
+          "sources": [
             "Connecticut Marriage Record (5 Sep 1959, Waterbury)",
             "Connecticut Death Index (27 May 1996, Wolcott)",
             "Family records & oral history"
           ]
         },
         "valere-gilbert": {
-          id: "valere-gilbert",
-          name: "Valère Gilbert",
-          shortName: "Valère Gilbert",
-          generationLabel: "Grandparents",
-          relationLabel: "Great-grandfather",
-          years: "1892 – 1984",
-          datesLine: "24 February 1892 – 11 October 1984",
-          shortPlace: "St-Joseph-de-Beauce, QC → Waterbury, CT",
-          birth: "24 February 1892 · Saint-Joseph-de-Beauce, Quebec",
-          death: "11 October 1984 · Waterbury, Connecticut",
-          marriage: "1922 · Saint-Joseph-de-Beauce, Quebec",
-          confidence: "verified",
-          spouseId: "augustine-gilbert",
-          fatherId: "philemon-gilbert",
-          motherId: "elisa-vachon",
-          bio: [
+          "id": "valere-gilbert",
+          "name": "Valère Gilbert",
+          "shortName": "Valère Gilbert",
+          "generationLabel": "Grandparents",
+          "relationLabel": "Great-grandfather",
+          "years": "1892 – 1984",
+          "datesLine": "24 February 1892 – 11 October 1984",
+          "shortPlace": "St-Joseph-de-Beauce, QC → Waterbury, CT",
+          "birth": "24 February 1892 · Saint-Joseph-de-Beauce, Quebec",
+          "death": "11 October 1984 · Waterbury, Connecticut",
+          "marriage": "1922 · Saint-Joseph-de-Beauce, Quebec",
+          "confidence": "verified",
+          "spouseId": "augustine-gilbert",
+          "fatherId": "philemon-gilbert",
+          "motherId": "elisa-vachon",
+          "bio": [
             "Son of Philemon Dupuis Gilbert and Elisa Vachon, Valère was born in Saint-Joseph-de-Beauce, Quebec, and married Augustine Alexina Gilbert there in 1922.",
             "The family crossed into the United States via Newport, Vermont, in December 1925 and settled in Waterbury, Connecticut, where they appear in the 1930, 1940, and 1950 U.S. Censuses."
           ],
-          sources: [
+          "sources": [
             "1922 Marriage Record (Saint-Joseph-de-Beauce, QC)",
             "1930, 1940 & 1950 U.S. Censuses (Waterbury, CT)",
             "Connecticut Death Index (11 Oct 1984, Waterbury)"
           ]
         },
         "augustine-gilbert": {
-          id: "augustine-gilbert",
-          name: "Augustine Alexina Gilbert",
-          shortName: "Augustine Gilbert",
-          generationLabel: "Grandparents",
-          relationLabel: "Great-grandmother",
-          years: "1903 – 1999",
-          datesLine: "17 February 1903 – 11 November 1999",
-          shortPlace: "Lévis/Lauzon, QC → Wolcott, CT",
-          birth: "17 February 1903 · Lévis / Lauzon, Quebec",
-          death: "11 November 1999 · Wolcott, Connecticut",
-          marriage: "1922 · Saint-Joseph-de-Beauce, Quebec",
-          confidence: "verified",
-          spouseId: "valere-gilbert",
-          bio: [
+          "id": "augustine-gilbert",
+          "name": "Augustine Alexina Gilbert",
+          "shortName": "Augustine Gilbert",
+          "generationLabel": "Grandparents",
+          "relationLabel": "Great-grandmother",
+          "years": "1903 – 1999",
+          "datesLine": "17 February 1903 – 11 November 1999",
+          "shortPlace": "Lévis/Lauzon, QC → Wolcott, CT",
+          "birth": "17 February 1903 · Lévis / Lauzon, Quebec",
+          "death": "11 November 1999 · Wolcott, Connecticut",
+          "marriage": "1922 · Saint-Joseph-de-Beauce, Quebec",
+          "confidence": "verified",
+          "spouseId": "valere-gilbert",
+          "bio": [
             "Born with the maiden name Gilbert in Lévis/Lauzon, Quebec, Augustine married Valère Gilbert in Saint-Joseph-de-Beauce in 1922.",
             "Her naturalization records document her arrival at Newport, Vermont, on 16 December 1925. She lived to age 96, passing away in Wolcott, Connecticut, in 1999."
           ],
-          sources: [
+          "sources": [
             "U.S. Naturalization Records (arrival 16 Dec 1925, Newport, VT)",
             "1930, 1940 & 1950 U.S. Censuses (Waterbury, CT)",
             "Connecticut Death Index (11 Nov 1999, Wolcott)"
-          ]
+          ],
+          "fatherId": "eugene-homere-omer-dupuis-dit-gilbert",
+          "motherId": "regina-nadeau"
         },
         "philemon-gilbert": {
-          id: "philemon-gilbert",
-          name: "Philemon Dupuis Gilbert",
-          shortName: "Philemon Dupuis Gilbert",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandfather",
-          years: "1863 – 1937",
-          datesLine: "1863 – 1937",
-          shortPlace: "Beauce, Quebec",
-          birth: "1863 · Quebec",
-          death: "1937 · Quebec",
-          confidence: "verified",
-          spouseId: "elisa-vachon",
-          bio: [
+          "id": "philemon-gilbert",
+          "name": "Philemon Dupuis Gilbert",
+          "shortName": "Philemon Dupuis Gilbert",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandfather",
+          "years": "1863 – 1937",
+          "datesLine": "1863 – 1937",
+          "shortPlace": "Beauce, Quebec",
+          "birth": "1863 · Quebec",
+          "death": "1937 · Quebec",
+          "confidence": "verified",
+          "spouseId": "elisa-vachon",
+          "bio": [
             "Father of Valère Gilbert. The 'Dupuis dit Gilbert' surname is a classic Beauce, Quebec dit-name lineage dating back to early French Canada."
           ],
-          sources: [
+          "sources": [
             "Quebec parish & civil records",
             "Son Valère's 1922 marriage record"
-          ]
+          ],
+          "fatherId": "vital-dupuis-gilbert",
+          "motherId": "rose-de-lima-delina-adeline-boulet"
         },
         "elisa-vachon": {
-          id: "elisa-vachon",
-          name: "Elisa Vachon",
-          shortName: "Elisa Vachon",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandmother",
-          years: "1869 – 1951",
-          datesLine: "1869 – 1951",
-          shortPlace: "Beauce, Quebec",
-          birth: "1869 · Quebec",
-          death: "1951 · Quebec",
-          confidence: "verified",
-          spouseId: "philemon-gilbert",
-          bio: [
+          "id": "elisa-vachon",
+          "name": "Elisa Vachon",
+          "shortName": "Elisa Vachon",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandmother",
+          "years": "1869 – 1951",
+          "datesLine": "1869 – 1951",
+          "shortPlace": "Beauce, Quebec",
+          "birth": "1869 · Quebec",
+          "death": "1951 · Quebec",
+          "confidence": "verified",
+          "spouseId": "philemon-gilbert",
+          "bio": [
             "Wife of Philemon Dupuis Gilbert and mother of Valère Gilbert in Saint-Joseph-de-Beauce, Quebec."
           ],
-          sources: [
+          "sources": [
             "Quebec parish & civil records",
             "Son Valère's 1922 marriage record"
-          ]
+          ],
+          "fatherId": "joseph-pomerleau-vachon",
+          "motherId": "cesarie-dodier"
         },
         "edmond-ouellette": {
-          id: "edmond-ouellette",
-          name: "Joseph Edmond Ouellette",
-          shortName: "Edmond Ouellette",
-          generationLabel: "Grandparents",
-          relationLabel: "Great-grandfather",
-          years: "1901 – 1978",
-          datesLine: "6 April 1901 – 28 November 1978",
-          shortPlace: "Lac Baker, New Brunswick",
-          birth: "6 April 1901 · Lac Baker, Madawaska County, New Brunswick",
-          death: "28 November 1978",
-          marriage: "7 June 1922 · Lac Baker, New Brunswick",
-          occupation: "Blacksmith",
-          confidence: "verified",
-          spouseId: "emilie-beaulieu",
-          fatherId: "ferdinand-ouellet",
-          motherId: "celine-boutot",
-          bio: [
+          "id": "edmond-ouellette",
+          "name": "Joseph Edmond Ouellette",
+          "shortName": "Edmond Ouellette",
+          "generationLabel": "Grandparents",
+          "relationLabel": "Great-grandfather",
+          "years": "1901 – 1978",
+          "datesLine": "6 April 1901 – 28 November 1978",
+          "shortPlace": "Lac Baker, New Brunswick",
+          "birth": "6 April 1901 · Lac Baker, Madawaska County, New Brunswick",
+          "death": "28 November 1978",
+          "marriage": "7 June 1922 · Lac Baker, New Brunswick",
+          "occupation": "Blacksmith",
+          "confidence": "verified",
+          "spouseId": "emilie-beaulieu",
+          "fatherId": "ferdinand-ouellet",
+          "motherId": "celine-boutot",
+          "bio": [
             "A 21-year-old blacksmith when he married Marie Émilie Beaulieu on 7 June 1922 in Lac Baker, New Brunswick, Edmond had both fathers serve as witnesses at the wedding, each signing the register with an X.",
             "Border-crossing records also document his travels into Maine in 1940 and 1943."
           ],
-          sources: [
+          "sources": [
             "Provincial Archives of New Brunswick Marriage Record (7 Jun 1922, Lac Baker)",
             "U.S. Border Crossings from Canada (1940 & 1943, Maine)"
           ]
         },
         "emilie-beaulieu": {
-          id: "emilie-beaulieu",
-          name: "Marie Émilie Beaulieu",
-          shortName: "Émilie Beaulieu",
-          generationLabel: "Grandparents",
-          relationLabel: "Great-grandmother",
-          years: "1902 – 1968",
-          datesLine: "17 March 1902 – 12 May 1968",
-          shortPlace: "Lac Baker, New Brunswick",
-          birth: "17 March 1902 · Lac Baker, Madawaska County, New Brunswick",
-          death: "12 May 1968",
-          marriage: "7 June 1922 · Lac Baker, New Brunswick",
-          confidence: "verified",
-          spouseId: "edmond-ouellette",
-          fatherId: "fx-beaulieu",
-          motherId: "seguille-collin",
-          bio: [
+          "id": "emilie-beaulieu",
+          "name": "Marie Émilie Beaulieu",
+          "shortName": "Émilie Beaulieu",
+          "generationLabel": "Grandparents",
+          "relationLabel": "Great-grandmother",
+          "years": "1902 – 1968",
+          "datesLine": "17 March 1902 – 12 May 1968",
+          "shortPlace": "Lac Baker, New Brunswick",
+          "birth": "17 March 1902 · Lac Baker, Madawaska County, New Brunswick",
+          "death": "12 May 1968",
+          "marriage": "7 June 1922 · Lac Baker, New Brunswick",
+          "confidence": "verified",
+          "spouseId": "edmond-ouellette",
+          "fatherId": "fx-beaulieu",
+          "motherId": "seguille-collin",
+          "bio": [
             "Born in Lac Baker, New Brunswick, Marie Émilie Beaulieu came from a family of 18 children—a story fondly remembered across generations.",
             "She married Joseph Edmond Ouellette in Lac Baker on 7 June 1922."
           ],
-          highlight: {
-            label: "Family of 18 children at Lac Baker",
-            text: "Émilie was one of eighteen children in the Beaulieu household at Lac Baker, anchoring the vast French Canadian reunions remembered by the family."
+          "highlight": {
+            "label": "Family of 18 children at Lac Baker",
+            "text": "Émilie was one of eighteen children in the Beaulieu household at Lac Baker, anchoring the vast French Canadian reunions remembered by the family."
           },
-          sources: [
+          "sources": [
             "Provincial Archives of New Brunswick Marriage Record (7 Jun 1922, Lac Baker)",
             "U.S. Border Crossings from Canada (1940 & 1943)"
           ]
         },
         "ferdinand-ouellet": {
-          id: "ferdinand-ouellet",
-          name: "Ferdinand Ouellet",
-          shortName: "Ferdinand Ouellet",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandfather",
-          years: "1873 – 1937",
-          datesLine: "20 December 1873 – 5 August 1937",
-          shortPlace: "Ste-Luce, ME → Lac Baker, NB",
-          birth: "20 December 1873 · Sainte-Luce, Aroostook County, Maine",
-          death: "5 August 1937 · Lac Baker, New Brunswick",
-          marriage: "12 June 1899 · Clair, Madawaska County, New Brunswick",
-          confidence: "verified",
-          spouseId: "celine-boutot",
-          fatherId: "ferdinand-ouellet-sr",
-          motherId: "amedee-labbe",
-          bio: [
+          "id": "ferdinand-ouellet",
+          "name": "Ferdinand Ouellet",
+          "shortName": "Ferdinand Ouellet",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandfather",
+          "years": "1873 – 1937",
+          "datesLine": "20 December 1873 – 5 August 1937",
+          "shortPlace": "Ste-Luce, ME → Lac Baker, NB",
+          "birth": "20 December 1873 · Sainte-Luce, Aroostook County, Maine",
+          "death": "5 August 1937 · Lac Baker, New Brunswick",
+          "marriage": "12 June 1899 · Clair, Madawaska County, New Brunswick",
+          "confidence": "verified",
+          "spouseId": "celine-boutot",
+          "fatherId": "ferdinand-ouellet-sr",
+          "motherId": "amedee-labbe",
+          "bio": [
             "Born across the St. John River in Sainte-Luce, Maine, Ferdinand Ouellet married Céline Boutot in Clair, New Brunswick, on 12 June 1899 and settled in Lac Baker.",
             "Both his 1899 marriage record and his 1937 New Brunswick death certificate confirm his parents as Ferdinand Ouellet Sr. and Amédée Labbé."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (12 Jun 1899, Clair, NB)",
             "PANB Death Record (5 Aug 1937, Lac Baker, NB)"
           ]
         },
         "celine-boutot": {
-          id: "celine-boutot",
-          name: "Céline Boutot",
-          shortName: "Céline Boutot",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandmother",
-          years: "1879 – 1967",
-          datesLine: "6 August 1879 – 8 March 1967",
-          shortPlace: "Lac Baker & Edmundston, NB",
-          birth: "6 August 1879 · Lac Baker, New Brunswick",
-          death: "8 March 1967 · Edmundston, New Brunswick",
-          marriage: "12 June 1899 · Clair, New Brunswick",
-          confidence: "verified",
-          spouseId: "ferdinand-ouellet",
-          fatherId: "pierre-boutot",
-          motherId: "demerise-saucier",
-          bio: [
+          "id": "celine-boutot",
+          "name": "Céline Boutot",
+          "shortName": "Céline Boutot",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandmother",
+          "years": "1879 – 1967",
+          "datesLine": "6 August 1879 – 8 March 1967",
+          "shortPlace": "Lac Baker & Edmundston, NB",
+          "birth": "6 August 1879 · Lac Baker, New Brunswick",
+          "death": "8 March 1967 · Edmundston, New Brunswick",
+          "marriage": "12 June 1899 · Clair, New Brunswick",
+          "confidence": "verified",
+          "spouseId": "ferdinand-ouellet",
+          "fatherId": "pierre-boutot",
+          "motherId": "demerise-saucier",
+          "bio": [
             "Born at Lac Baker, New Brunswick, Céline Boutot married Ferdinand Ouellet in Clair in 1899 and lived to age 87, passing away in Edmundston in March 1967.",
             "Her 1967 New Brunswick death record confirms her parents as Pierre Boutot and Démerise Saucier."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (12 Jun 1899, Clair, NB)",
             "PANB Death Record (8 Mar 1967, Edmundston, NB)"
           ]
         },
         "ferdinand-ouellet-sr": {
-          id: "ferdinand-ouellet-sr",
-          name: "Ferdinand Ouellet Sr.",
-          shortName: "Ferdinand Ouellet Sr.",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandfather",
-          years: "Madawaska / Maine",
-          shortPlace: "Ste-Luce, ME / Clair, NB",
-          confidence: "verified",
-          spouseId: "amedee-labbe",
-          bio: [
+          "id": "ferdinand-ouellet-sr",
+          "name": "Ferdinand Ouellet Sr.",
+          "shortName": "Ferdinand Ouellet Sr.",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandfather",
+          "years": "Madawaska / Maine",
+          "shortPlace": "Ste-Luce, ME / Clair, NB",
+          "confidence": "verified",
+          "spouseId": "amedee-labbe",
+          "bio": [
             "Confirmed as the father of Ferdinand Ouellet (1873–1937) on both his son's 1899 Clair marriage record and 1937 Lac Baker death certificate."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (1899) & Death Record (1937) of son Ferdinand"
-          ]
+          ],
+          "fatherId": "charles-jean-ouellet-ouellette-sr",
+          "motherId": "marie-flavie-mouton"
         },
         "amedee-labbe": {
-          id: "amedee-labbe",
-          name: "Amédée Labbé",
-          shortName: "Amédée Labbé",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandmother",
-          years: "Madawaska / Maine",
-          shortPlace: "Ste-Luce, ME / Clair, NB",
-          confidence: "verified",
-          spouseId: "ferdinand-ouellet-sr",
-          bio: [
+          "id": "amedee-labbe",
+          "name": "Amédée Labbé",
+          "shortName": "Amédée Labbé",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandmother",
+          "years": "Madawaska / Maine",
+          "shortPlace": "Ste-Luce, ME / Clair, NB",
+          "confidence": "verified",
+          "spouseId": "ferdinand-ouellet-sr",
+          "bio": [
             "Confirmed as the mother of Ferdinand Ouellet (1873–1937) on both his 1899 Clair marriage record and his 1937 New Brunswick death certificate."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (1899) & Death Record (1937) of son Ferdinand"
-          ]
+          ],
+          "fatherId": "joseph-labbe",
+          "motherId": "marie-olympe-berube"
         },
         "pierre-boutot": {
-          id: "pierre-boutot",
-          name: "Pierre (Pitre) Boutot",
-          shortName: "Pierre Boutot",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandfather",
-          years: "Lac Baker, NB",
-          shortPlace: "Madawaska Co., NB",
-          confidence: "verified",
-          spouseId: "demerise-saucier",
-          bio: [
+          "id": "pierre-boutot",
+          "name": "Pierre (Pitre) Boutot",
+          "shortName": "Pierre Boutot",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandfather",
+          "years": "Lac Baker, NB",
+          "shortPlace": "Madawaska Co., NB",
+          "confidence": "verified",
+          "spouseId": "demerise-saucier",
+          "bio": [
             "Confirmed as the father of Céline Boutot (1879–1967) on her 1899 Clair marriage record (as Pitre Boutot) and her 1967 Edmundston death record (as Pierre Boutot)."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (1899) & Death Record (1967) of daughter Céline"
-          ]
+          ],
+          "fatherId": "jean-ephrem-boutot-thiboutot",
+          "motherId": "marie-kennedy"
         },
         "demerise-saucier": {
-          id: "demerise-saucier",
-          name: "Démerise Saucier",
-          shortName: "Démerise Saucier",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandmother",
-          years: "Lac Baker, NB",
-          shortPlace: "Madawaska Co., NB",
-          confidence: "verified",
-          spouseId: "pierre-boutot",
-          bio: [
+          "id": "demerise-saucier",
+          "name": "Démerise Saucier",
+          "shortName": "Démerise Saucier",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandmother",
+          "years": "Lac Baker, NB",
+          "shortPlace": "Madawaska Co., NB",
+          "confidence": "verified",
+          "spouseId": "pierre-boutot",
+          "bio": [
             "Confirmed as the mother of Céline Boutot (1879–1967) on her 1899 marriage record and 1967 New Brunswick death certificate."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (1899) & Death Record (1967) of daughter Céline"
-          ]
+          ],
+          "fatherId": "germain-saucier",
+          "motherId": "marie-adelaide-ouellet"
         },
         "fx-beaulieu": {
-          id: "fx-beaulieu",
-          name: "François-Xavier Beaulieu",
-          shortName: "François-Xavier Beaulieu",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandfather",
-          years: "1875 – 1963",
-          datesLine: "November 1875 – 1963",
-          shortPlace: "Lac Baker, New Brunswick",
-          birth: "November 1875 · New Brunswick",
-          death: "1963",
-          marriage: "10 June 1901 · Lac Baker, New Brunswick",
-          confidence: "verified",
-          spouseId: "seguille-collin",
-          fatherId: "salomon-beaulieu",
-          motherId: "marie-pelletier",
-          bio: [
+          "id": "fx-beaulieu",
+          "name": "François-Xavier Beaulieu",
+          "shortName": "François-Xavier Beaulieu",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandfather",
+          "years": "1875 – 1963",
+          "datesLine": "November 1875 – 1963",
+          "shortPlace": "Lac Baker, New Brunswick",
+          "birth": "November 1875 · New Brunswick",
+          "death": "1963",
+          "marriage": "10 June 1901 · Lac Baker, New Brunswick",
+          "confidence": "verified",
+          "spouseId": "seguille-collin",
+          "fatherId": "salomon-beaulieu",
+          "motherId": "marie-pelletier",
+          "bio": [
             "Married Séguille Collin at Lac Baker on 10 June 1901; their marriage record confirms his parents as Salomon Beaulieu and Marie-Demerise Pelletier. He witnessed his daughter Émilie's wedding in 1922."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (10 Jun 1901, Lac Baker, NB)",
             "Daughter Émilie's 1922 Marriage Record"
           ]
         },
         "seguille-collin": {
-          id: "seguille-collin",
-          name: "Séguille Collin",
-          shortName: "Séguille Collin",
-          generationLabel: "Great-grandparents",
-          relationLabel: "2× Great-grandmother",
-          years: "1878 – 1922",
-          datesLine: "1878 – November 1922",
-          shortPlace: "Lac Baker, New Brunswick",
-          birth: "1878 · New Brunswick",
-          death: "November 1922",
-          marriage: "10 June 1901 · Lac Baker, New Brunswick",
-          confidence: "verified",
-          spouseId: "fx-beaulieu",
-          fatherId: "honore-collin",
-          motherId: "phelonise-martin",
-          bio: [
+          "id": "seguille-collin",
+          "name": "Séguille Collin",
+          "shortName": "Séguille Collin",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "2× Great-grandmother",
+          "years": "1878 – 1922",
+          "datesLine": "1878 – November 1922",
+          "shortPlace": "Lac Baker, New Brunswick",
+          "birth": "1878 · New Brunswick",
+          "death": "November 1922",
+          "marriage": "10 June 1901 · Lac Baker, New Brunswick",
+          "confidence": "verified",
+          "spouseId": "fx-beaulieu",
+          "fatherId": "honore-collin",
+          "motherId": "phelonise-martin",
+          "bio": [
             "Daughter of Honoré Collin and Phélonise Martin, Séguille Collin married François-Xavier Beaulieu in Lac Baker on 10 June 1901."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (10 Jun 1901, Lac Baker, NB)"
           ]
         },
         "salomon-beaulieu": {
-          id: "salomon-beaulieu",
-          name: "Salomon Beaulieu",
-          shortName: "Salomon Beaulieu",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandfather",
-          years: "Madawaska, NB",
-          shortPlace: "New Brunswick",
-          confidence: "verified",
-          spouseId: "marie-pelletier",
-          bio: [
+          "id": "salomon-beaulieu",
+          "name": "Salomon Beaulieu",
+          "shortName": "Salomon Beaulieu",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandfather",
+          "years": "Madawaska, NB",
+          "shortPlace": "New Brunswick",
+          "confidence": "verified",
+          "spouseId": "marie-pelletier",
+          "bio": [
             "Confirmed as the father of François-Xavier Beaulieu on his 10 June 1901 Lac Baker marriage record."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (10 Jun 1901, Lac Baker, NB)"
-          ]
+          ],
+          "fatherId": "edouard-hudon-dit-beaulieu",
+          "motherId": "marie-felicite-pelletier"
         },
         "marie-pelletier": {
-          id: "marie-pelletier",
-          name: "Marie-Demerise Pelletier",
-          shortName: "Marie Pelletier",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandmother",
-          years: "Madawaska, NB",
-          shortPlace: "New Brunswick",
-          confidence: "verified",
-          spouseId: "salomon-beaulieu",
-          bio: [
+          "id": "marie-pelletier",
+          "name": "Marie-Demerise Pelletier",
+          "shortName": "Marie Pelletier",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandmother",
+          "years": "Madawaska, NB",
+          "shortPlace": "New Brunswick",
+          "confidence": "verified",
+          "spouseId": "salomon-beaulieu",
+          "bio": [
             "Confirmed as the mother of François-Xavier Beaulieu on his 10 June 1901 Lac Baker marriage record."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (10 Jun 1901, Lac Baker, NB)"
-          ]
+          ],
+          "fatherId": "thomas-pelletier-pelkey",
+          "motherId": "angele-olive-lamarre-pelletier"
         },
         "honore-collin": {
-          id: "honore-collin",
-          name: "Honoré Collin",
-          shortName: "Honoré Collin",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandfather",
-          years: "Madawaska, NB",
-          shortPlace: "New Brunswick",
-          confidence: "verified",
-          spouseId: "phelonise-martin",
-          bio: [
+          "id": "honore-collin",
+          "name": "Honoré Collin",
+          "shortName": "Honoré Collin",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandfather",
+          "years": "Madawaska, NB",
+          "shortPlace": "New Brunswick",
+          "confidence": "verified",
+          "spouseId": "phelonise-martin",
+          "bio": [
             "Confirmed as the father of Séguille Collin on her 10 June 1901 Lac Baker marriage record."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (10 Jun 1901, Lac Baker, NB)"
-          ]
+          ],
+          "fatherId": "honore-henry-collin",
+          "motherId": "emerance-veneronde-plourde"
         },
         "phelonise-martin": {
-          id: "phelonise-martin",
-          name: "Phélonise Martin",
-          shortName: "Phélonise Martin",
-          generationLabel: "2× Great-grandparents",
-          relationLabel: "3× Great-grandmother",
-          years: "Madawaska, NB",
-          shortPlace: "New Brunswick",
-          confidence: "verified",
-          spouseId: "honore-collin",
-          bio: [
+          "id": "phelonise-martin",
+          "name": "Phélonise Martin",
+          "shortName": "Phélonise Martin",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "3× Great-grandmother",
+          "years": "Madawaska, NB",
+          "shortPlace": "New Brunswick",
+          "confidence": "verified",
+          "spouseId": "honore-collin",
+          "bio": [
             "Confirmed as the mother of Séguille Collin on her 10 June 1901 Lac Baker marriage record."
           ],
-          sources: [
+          "sources": [
             "PANB Marriage Record (10 Jun 1901, Lac Baker, NB)"
+          ],
+          "fatherId": "chrystome-thomas-martin",
+          "motherId": "ceguilde-seguille-albert-3xagm"
+        },
+        "vital-dupuis-gilbert": {
+          "id": "vital-dupuis-gilbert",
+          "name": "Vital Dupuis Gilbert",
+          "shortName": "Vital Dupuis Gilbert",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1823 – 1916",
+          "datesLine": "1823 – 1916",
+          "shortPlace": "St-Joseph, Canada",
+          "birth": "05 janvier 1823 · St-Joseph, Beauce, Québec, Canada",
+          "death": "19 Juillet 1916 · St-Joseph, Beauce, Chaudiere-Appalaches Region, Québec, Canada",
+          "bio": [
+            "Vital Dupuis Gilbert was born 05 janvier 1823 · St-Joseph, Beauce, Québec, Canada and died 19 Juillet 1916 · St-Joseph, Beauce, Chaudiere-Appalaches Region, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681589) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "rose-de-lima-delina-adeline-boulet",
+          "fatherId": "olivier-dupuy-dit-gilbert",
+          "motherId": "genevieve-vachon"
+        },
+        "rose-de-lima-delina-adeline-boulet": {
+          "id": "rose-de-lima-delina-adeline-boulet",
+          "name": "Rose-de-Lima-Délina-Adéline Boulet",
+          "shortName": "Rose-de-Lima-Délina-Adéline Boulet",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1826 – 1906",
+          "datesLine": "1826 – 1906",
+          "shortPlace": "St-Joseph-de-Beauce, Canada",
+          "birth": "3 October 1826 · St-Joseph-de-Beauce, (Beauce), Québec, Canada",
+          "death": "5 November 1906 · Saint-Joseph-de-Beauce, Chaudiere-Appalaches Region, Quebec, Canada",
+          "bio": [
+            "Rose-de-Lima-Délina-Adéline Boulet was born 3 October 1826 · St-Joseph-de-Beauce, (Beauce), Québec, Canada and died 5 November 1906 · Saint-Joseph-de-Beauce, Chaudiere-Appalaches Region, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681603) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "vital-dupuis-gilbert",
+          "fatherId": "joseph-boulet-dit-bouley",
+          "motherId": "marcelline-drouin"
+        },
+        "joseph-pomerleau-vachon": {
+          "id": "joseph-pomerleau-vachon",
+          "name": "Joseph Pomerleau Vachon",
+          "shortName": "Joseph Pomerleau Vachon",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1838 – 1910",
+          "datesLine": "1838 – 1910",
+          "shortPlace": "St-Joseph, Canada",
+          "birth": "04 janvier 1838 · St-Joseph, Beauce, Quebec, Canada",
+          "death": "11 Juin 1910 · St-Joseph, Beauce, Québec, Canada",
+          "bio": [
+            "Joseph Pomerleau Vachon was born 04 janvier 1838 · St-Joseph, Beauce, Quebec, Canada and died 11 Juin 1910 · St-Joseph, Beauce, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681615) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "cesarie-dodier",
+          "fatherId": "michel-vachon-dit-pomerleau",
+          "motherId": "euphrosine-nadeau"
+        },
+        "cesarie-dodier": {
+          "id": "cesarie-dodier",
+          "name": "Césarie Dodier",
+          "shortName": "Césarie Dodier",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1848 – 1900",
+          "datesLine": "1848 – 1900",
+          "shortPlace": "Beauce, Canada",
+          "birth": "26 Nov 1848 · Beauce,St-Joseph,P.Q, Canada",
+          "death": "06 Jun 1900 · Beauce,St-Joseph,P.Q, Canada",
+          "bio": [
+            "Césarie Dodier was born 26 Nov 1848 · Beauce,St-Joseph,P.Q, Canada and died 06 Jun 1900 · Beauce,St-Joseph,P.Q, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681633) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "joseph-pomerleau-vachon",
+          "fatherId": "francois-dassise-dodier",
+          "motherId": "angelique-labbe"
+        },
+        "eugene-homere-omer-dupuis-dit-gilbert": {
+          "id": "eugene-homere-omer-dupuis-dit-gilbert",
+          "name": "Eugene Homère (Omer) Dupuis dit Gilbert",
+          "shortName": "Eugene Homère Dupuis dit Gilbert",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1870 – 1960",
+          "datesLine": "1870 – 1960",
+          "shortPlace": "Montréal, Canada",
+          "birth": "29 Jan 1870 · Montréal, Montréal (Urban Agglomeration), Quebec, Canada",
+          "death": "10 Jan 1960 · Saint-Joseph-de-Beauce, Chaudiere-Appalaches Region, Quebec, Canada",
+          "bio": [
+            "Eugene Homère (Omer) Dupuis dit Gilbert was born 29 Jan 1870 · Montréal, Montréal (Urban Agglomeration), Quebec, Canada and died 10 Jan 1960 · Saint-Joseph-de-Beauce, Chaudiere-Appalaches Region, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681652) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "jean-baptiste-gilbert",
+          "motherId": "athalie-anathalie-nathalie-vachon",
+          "spouseId": "regina-nadeau"
+        },
+        "jean-baptiste-gilbert": {
+          "id": "jean-baptiste-gilbert",
+          "name": "Jean Baptiste Gilbert",
+          "shortName": "Jean Baptiste Gilbert",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1826 – 1916",
+          "datesLine": "1826 – 1916",
+          "shortPlace": "St-Joseph-de-Beauce, Canada",
+          "birth": "10 Nov 1826 · St-Joseph-de-Beauce, Québec, Canada",
+          "death": "04 Dec 1916 · St-Joseph-de-Beauce, Québec, Canada",
+          "bio": [
+            "Jean Baptiste Gilbert was born 10 Nov 1826 · St-Joseph-de-Beauce, Québec, Canada and died 04 Dec 1916 · St-Joseph-de-Beauce, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681701) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "athalie-anathalie-nathalie-vachon",
+          "fatherId": "jean-baptiste-dupuis-dit-gilbert",
+          "motherId": "marie-judith-vachon"
+        },
+        "athalie-anathalie-nathalie-vachon": {
+          "id": "athalie-anathalie-nathalie-vachon",
+          "name": "Athalie, Anathalie, Nathalie Vachon",
+          "shortName": "Athalie, Anathalie, Nathalie Vachon",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1832 – 1899",
+          "datesLine": "1832 – 1899",
+          "shortPlace": "St-Joseph-de-Beauce, Canada",
+          "birth": "5 April 1832 · St-Joseph-de-Beauce, (Beauce), Québec, Canada",
+          "death": "5 October 1899 · St-Joseph-de-Beauce, (Beauce), Québec, Canada",
+          "bio": [
+            "Athalie, Anathalie, Nathalie Vachon was born 5 April 1832 · St-Joseph-de-Beauce, (Beauce), Québec, Canada and died 5 October 1899 · St-Joseph-de-Beauce, (Beauce), Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681712) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "jean-baptiste-gilbert",
+          "fatherId": "augustin-vachon"
+        },
+        "regina-nadeau": {
+          "id": "regina-nadeau",
+          "name": "Régina Nadeau",
+          "shortName": "Régina Nadeau",
+          "generationLabel": "Great-grandparents",
+          "relationLabel": "Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1877 – 1952",
+          "datesLine": "1877 – 1952",
+          "shortPlace": "Saint-Georges-de-Cacouna, Canada",
+          "birth": "30 Jan 1877 · Saint-Georges-de-Cacouna, Bas-Saint-Laurent Region, Quebec, Canada",
+          "death": "19 Oct 1952 · SaiSaint Georges-de-Cacouna, Bas-Saint-Laurent Region, Quebec, Canada",
+          "bio": [
+            "Régina Nadeau was born 30 Jan 1877 · Saint-Georges-de-Cacouna, Bas-Saint-Laurent Region, Quebec, Canada and died 19 Oct 1952 · SaiSaint Georges-de-Cacouna, Bas-Saint-Laurent Region, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681682) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "edouard-nadeau",
+          "motherId": "thecle-sirois-dit-duplessis",
+          "spouseId": "eugene-homere-omer-dupuis-dit-gilbert"
+        },
+        "edouard-nadeau": {
+          "id": "edouard-nadeau",
+          "name": "Edouard Nadeau",
+          "shortName": "Edouard Nadeau",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1847 – 1925",
+          "datesLine": "1847 – 1925",
+          "shortPlace": "Ville de Quebec, Canada",
+          "birth": "9 june 1847 · Ville de Quebec, Québec, Canada",
+          "death": "1925 · Levis, Quebec, Canada",
+          "bio": [
+            "Edouard Nadeau was born 9 june 1847 · Ville de Quebec, Québec, Canada and died 1925 · Levis, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681722) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "thecle-sirois-dit-duplessis",
+          "fatherId": "germain-nadeau",
+          "motherId": "felicite-ursule-lucas"
+        },
+        "thecle-sirois-dit-duplessis": {
+          "id": "thecle-sirois-dit-duplessis",
+          "name": "Thècle Sirois dit Duplessis",
+          "shortName": "Thècle Sirois dit Duplessis",
+          "generationLabel": "2× Great-grandparents",
+          "relationLabel": "2× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "b. 1842",
+          "datesLine": "b. 1842",
+          "shortPlace": "St André, Canada",
+          "birth": "12 SEP 1842 · St André, Cte Kamouraska, Quebec, Canada",
+          "death": "Levis, Quebec, Canada",
+          "bio": [
+            "Thècle Sirois dit Duplessis was born 12 SEP 1842 · St André, Cte Kamouraska, Quebec, Canada and died Levis, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681732) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "edouard-nadeau",
+          "fatherId": "jean-benonie-sirois-duplessis",
+          "motherId": "marie-thecle-plourde"
+        },
+        "charles-jean-ouellet-ouellette-sr": {
+          "id": "charles-jean-ouellet-ouellette-sr",
+          "name": "Charles Jean Ouellet / Ouellette Sr",
+          "shortName": "Charles Jean Ouellet / Ouellette Sr",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1811 – 1876",
+          "datesLine": "1811 – 1876",
+          "shortPlace": "Kamouraska, Canada",
+          "birth": "1 May 1811 · Kamouraska, Bas-Saint-Laurent Region, Quebec, Canada",
+          "death": "15 January 1876 · Saint-François, Madawaska County, New Brunswick, Canada",
+          "bio": [
+            "Charles Jean Ouellet / Ouellette Sr was born 1 May 1811 · Kamouraska, Bas-Saint-Laurent Region, Quebec, Canada and died 15 January 1876 · Saint-François, Madawaska County, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681797) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-flavie-mouton",
+          "fatherId": "pierre-la-plante",
+          "motherId": "marie-madeleine-landry"
+        },
+        "marie-flavie-mouton": {
+          "id": "marie-flavie-mouton",
+          "name": "Marie Flavie Mouton",
+          "shortName": "Marie Flavie Mouton",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1807 – 1876",
+          "datesLine": "1807 – 1876",
+          "shortPlace": "Kamouraska (St-Louis), Canada",
+          "birth": "22 Sept. 1807 · Kamouraska (St-Louis), Kamouraska, Québec, Canada",
+          "death": "21 October 1876 · Saint-Francis, Madawaska, New Brunswick, Canada",
+          "bio": [
+            "Marie Flavie Mouton was born 22 Sept. 1807 · Kamouraska (St-Louis), Kamouraska, Québec, Canada and died 21 October 1876 · Saint-Francis, Madawaska, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681808) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "charles-jean-ouellet-ouellette-sr",
+          "fatherId": "francois-mouton",
+          "motherId": "marie-eulalie-la-londe-dite-st-louis"
+        },
+        "joseph-labbe": {
+          "id": "joseph-labbe",
+          "name": "JOSEPH LABBÉ",
+          "shortName": "JOSEPH LABBÉ",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1826 – 1913",
+          "datesLine": "1826 – 1913",
+          "shortPlace": "Saint-Louis-de-Kamouraska, British North America",
+          "birth": "12 Mar 1826 · Saint-Louis-de-Kamouraska, Cornwallis, Lower Canada, British North America",
+          "death": "16 Sep 1913 · Saint John Plantation, Saint John, Aroostook, Maine",
+          "bio": [
+            "JOSEPH LABBÉ was born 12 Mar 1826 · Saint-Louis-de-Kamouraska, Cornwallis, Lower Canada, British North America and died 16 Sep 1913 · Saint John Plantation, Saint John, Aroostook, Maine."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681817) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-olympe-berube",
+          "fatherId": "francois-labbe",
+          "motherId": "marie-judith-landry"
+        },
+        "marie-olympe-berube": {
+          "id": "marie-olympe-berube",
+          "name": "MARIE OLYMPE BÉRUBÉ",
+          "shortName": "MARIE OLYMPE BÉRUBÉ",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1829 – 1914",
+          "datesLine": "1829 – 1914",
+          "shortPlace": "Saint-Louis-de-Kamouraska, British Colonial America",
+          "birth": "27 May 1829 · Saint-Louis-de-Kamouraska, Cornwallis, Lower Canada, British Colonial America",
+          "death": "12 Dec 1914 · Saint John Plantation, Saint John, Aroostook, Maine",
+          "bio": [
+            "MARIE OLYMPE BÉRUBÉ was born 27 May 1829 · Saint-Louis-de-Kamouraska, Cornwallis, Lower Canada, British Colonial America and died 12 Dec 1914 · Saint John Plantation, Saint John, Aroostook, Maine."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681825) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "joseph-labbe",
+          "fatherId": "pierre-paschal-berube",
+          "motherId": "marie-euphrosine-kennedy"
+        },
+        "jean-ephrem-boutot-thiboutot": {
+          "id": "jean-ephrem-boutot-thiboutot",
+          "name": "Jean Ephrem Boutot (Thiboutot)",
+          "shortName": "Jean Ephrem Boutot (Thiboutot)",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1811 – 1887",
+          "datesLine": "1811 – 1887",
+          "shortPlace": "Saint-Roch-des-Aulnaies, Canada",
+          "birth": "7 Jan 1811 · Saint-Roch-des-Aulnaies, Chaudiere-Appalaches Region, Quebec, Canada",
+          "death": "09 Sep 1887 · Lac Baker, Madawaska, New Brunswick, Canada",
+          "bio": [
+            "Jean Ephrem Boutot (Thiboutot) was born 7 Jan 1811 · Saint-Roch-des-Aulnaies, Chaudiere-Appalaches Region, Quebec, Canada and died 09 Sep 1887 · Lac Baker, Madawaska, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681855) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-kennedy",
+          "fatherId": "jean-pierre-boutot",
+          "motherId": "marie-charlotte-thibault"
+        },
+        "marie-kennedy": {
+          "id": "marie-kennedy",
+          "name": "Marie Kennedy",
+          "shortName": "Marie Kennedy",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1817 – 1897",
+          "datesLine": "1817 – 1897",
+          "shortPlace": "St Andre, Canada",
+          "birth": "Aug 1817 · St Andre, Kamouraska, Quebec, Canada",
+          "death": "5 March 1897 · Lac-Baker, Madawaska County, New Brunswick, Canada",
+          "bio": [
+            "Marie Kennedy was born Aug 1817 · St Andre, Kamouraska, Quebec, Canada and died 5 March 1897 · Lac-Baker, Madawaska County, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681868) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "jean-ephrem-boutot-thiboutot",
+          "fatherId": "thomas-jacques-kennedy",
+          "motherId": "catherine-amiot"
+        },
+        "germain-saucier": {
+          "id": "germain-saucier",
+          "name": "Germain Saucier",
+          "shortName": "Germain Saucier",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1813 – 1905",
+          "datesLine": "1813 – 1905",
+          "shortPlace": "Saint-Basile, Canada",
+          "birth": "19 Oct 1813 · Saint-Basile, Madawaska County, New Brunswick, Canada",
+          "death": "10 March 1905 · Saint-Hilaire, Madawaska County, New Brunswick, Canada",
+          "bio": [
+            "Germain Saucier was born 19 Oct 1813 · Saint-Basile, Madawaska County, New Brunswick, Canada and died 10 March 1905 · Saint-Hilaire, Madawaska County, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681883) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-adelaide-ouellet",
+          "fatherId": "germain-saucier-1786",
+          "motherId": "suzanne-martin"
+        },
+        "marie-adelaide-ouellet": {
+          "id": "marie-adelaide-ouellet",
+          "name": "Marie Adelaide Ouellet",
+          "shortName": "Marie Adelaide Ouellet",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1820 – 1876",
+          "datesLine": "1820 – 1876",
+          "shortPlace": "Kamouraska, Canada",
+          "birth": "14 September 1820 · Kamouraska, Bas-Saint-Laurent Region, Quebec, Canada",
+          "death": "2 October 1876 · Saint-Hilaire, Madawaska County, New Brunswick, Canada",
+          "bio": [
+            "Marie Adelaide Ouellet was born 14 September 1820 · Kamouraska, Bas-Saint-Laurent Region, Quebec, Canada and died 2 October 1876 · Saint-Hilaire, Madawaska County, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681902) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "germain-saucier",
+          "fatherId": "pierre-ferdinand-ouellet",
+          "motherId": "marie-madeleine-landry-ouellet"
+        },
+        "edouard-hudon-dit-beaulieu": {
+          "id": "edouard-hudon-dit-beaulieu",
+          "name": "Edouard Hudon dit Beaulieu",
+          "shortName": "Edouard Hudon dit Beaulieu",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1802 – 1878",
+          "datesLine": "1802 – 1878",
+          "shortPlace": "Kamouraska, Canada",
+          "birth": "5 May 1802 · Kamouraska, Kamouraska, Québec, Canada",
+          "death": "16 Sep 1878 · Grand Isle, Aroostook, Maine",
+          "bio": [
+            "Edouard Hudon dit Beaulieu was born 5 May 1802 · Kamouraska, Kamouraska, Québec, Canada and died 16 Sep 1878 · Grand Isle, Aroostook, Maine."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681914) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-felicite-pelletier",
+          "motherId": "marie-rose-jouvin"
+        },
+        "marie-felicite-pelletier": {
+          "id": "marie-felicite-pelletier",
+          "name": "Marie Felicite Pelletier",
+          "shortName": "Marie Felicite Pelletier",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1811 – 1857",
+          "datesLine": "1811 – 1857",
+          "shortPlace": "Saint-Basile, Canada",
+          "birth": "22 Sep 1811 · Saint-Basile, Madawaska, New Brunswick, Canada",
+          "death": "1857",
+          "bio": [
+            "Marie Felicite Pelletier was born 22 Sep 1811 · Saint-Basile, Madawaska, New Brunswick, Canada and died 1857."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681926) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "edouard-hudon-dit-beaulieu",
+          "fatherId": "vincent-pelletier-m-albert",
+          "motherId": "marie-luce-albert"
+        },
+        "thomas-pelletier-pelkey": {
+          "id": "thomas-pelletier-pelkey",
+          "name": "Thomas Pelletier / Pelkey",
+          "shortName": "Thomas Pelletier / Pelkey",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1819 – 1892",
+          "datesLine": "1819 – 1892",
+          "shortPlace": "Kamouraska, Canada",
+          "birth": "23 Oct 1819 · Kamouraska, Bas-Saint-Laurent Region, Quebec, Canada",
+          "death": "25 May 1892 · Lac-Baker, Madawaska County, New Brunswick, Canada",
+          "bio": [
+            "Thomas Pelletier / Pelkey was born 23 Oct 1819 · Kamouraska, Bas-Saint-Laurent Region, Quebec, Canada and died 25 May 1892 · Lac-Baker, Madawaska County, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681951) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "angele-olive-lamarre-pelletier",
+          "fatherId": "hermenegilde-pelletier",
+          "motherId": "marie-theotiste-levesque"
+        },
+        "angele-olive-lamarre-pelletier": {
+          "id": "angele-olive-lamarre-pelletier",
+          "name": "Angele Olive Lamarre Pelletier",
+          "shortName": "Angele Olive Lamarre Pelletier",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1823 – 1896",
+          "datesLine": "1823 – 1896",
+          "shortPlace": "Saint-Basile, Canada",
+          "birth": "27 January 1823 · Saint-Basile, Madawaska County, New Brunswick, Canada",
+          "death": "December 1896 · Lac-Baker, Madawaska County, New Brunswick, Canada",
+          "bio": [
+            "Angele Olive Lamarre Pelletier was born 27 January 1823 · Saint-Basile, Madawaska County, New Brunswick, Canada and died December 1896 · Lac-Baker, Madawaska County, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681966) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "thomas-pelletier-pelkey",
+          "fatherId": "jean-charles-lamarre",
+          "motherId": "judith-michaud"
+        },
+        "honore-henry-collin": {
+          "id": "honore-henry-collin",
+          "name": "Honoré Henry Collin",
+          "shortName": "Honoré Henry Collin",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1826 – 1916",
+          "datesLine": "1826 – 1916",
+          "shortPlace": "St-Jean-Port-Joli, Canada",
+          "birth": "March 22, 1826 · St-Jean-Port-Joli, L'Islet, Quebec, Canada",
+          "death": "January 6, 1916 · St-Hilaire, Madawaska, New Brunswick, Canada",
+          "bio": [
+            "Honoré Henry Collin was born March 22, 1826 · St-Jean-Port-Joli, L'Islet, Quebec, Canada and died January 6, 1916 · St-Hilaire, Madawaska, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681981) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "emerance-veneronde-plourde",
+          "fatherId": "joseph-colin",
+          "motherId": "marie-francoise-chouinard"
+        },
+        "emerance-veneronde-plourde": {
+          "id": "emerance-veneronde-plourde",
+          "name": "Emerance Vénéronde Plourde",
+          "shortName": "Emerance Vénéronde Plourde",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1829 – 1872",
+          "datesLine": "1829 – 1872",
+          "shortPlace": "Rivière-du-Loup, Canada",
+          "birth": "13 Jun 1829 · Rivière-du-Loup, Rivière-du-Loup, Bas-Saint-Laurent, Québec, Canada",
+          "death": "15 Jul 1872 · St-Hilaire (Haut-Madawaska), Madawaska, New Brunswick, Canada",
+          "bio": [
+            "Emerance Vénéronde Plourde was born 13 Jun 1829 · Rivière-du-Loup, Rivière-du-Loup, Bas-Saint-Laurent, Québec, Canada and died 15 Jul 1872 · St-Hilaire (Haut-Madawaska), Madawaska, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832681993) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "honore-henry-collin",
+          "fatherId": "joseph-plourde",
+          "motherId": "rose-rosalie-delima-cote"
+        },
+        "chrystome-thomas-martin": {
+          "id": "chrystome-thomas-martin",
+          "name": "Chrystome Thomas *Martin",
+          "shortName": "Chrystome Thomas *Martin",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1818 – 1897",
+          "datesLine": "1818 – 1897",
+          "shortPlace": "St Basile, Canada",
+          "birth": "20 December 1818 · St Basile, Madawaska, New Brunswick, Canada",
+          "death": "16 December 1897 · Saint Hilaire, Madawaska Co., New Brunswick Canada",
+          "bio": [
+            "Chrystome Thomas *Martin was born 20 December 1818 · St Basile, Madawaska, New Brunswick, Canada and died 16 December 1897 · Saint Hilaire, Madawaska Co., New Brunswick Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682003) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "ceguilde-seguille-albert-3xagm",
+          "fatherId": "chrysostome-thomas-martin",
+          "motherId": "marie-luce-cyr"
+        },
+        "ceguilde-seguille-albert-3xagm": {
+          "id": "ceguilde-seguille-albert-3xagm",
+          "name": "Ceguilde / Seguille Albert (3xAGM)",
+          "shortName": "Ceguilde / Seguille Albert",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1824 – 1892",
+          "datesLine": "1824 – 1892",
+          "shortPlace": "St-Basile, Canada",
+          "birth": "25 Août 1824 · St-Basile, Comté de York (maintenant comté de Madawaska), Nouveau-Brunswick, Canada",
+          "death": "21 Mars 1892 · St Hilaire, comté de Madawaska, Nouveau-Brunswick, Canada",
+          "bio": [
+            "Ceguilde / Seguille Albert (3xAGM) was born 25 Août 1824 · St-Basile, Comté de York (maintenant comté de Madawaska), Nouveau-Brunswick, Canada and died 21 Mars 1892 · St Hilaire, comté de Madawaska, Nouveau-Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832682016) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "chrystome-thomas-martin",
+          "fatherId": "joseph-albert",
+          "motherId": "marie-demerise-migner-dit-lagasse"
+        },
+        "olivier-dupuy-dit-gilbert": {
+          "id": "olivier-dupuy-dit-gilbert",
+          "name": "Olivier Dupuy dit Gilbert",
+          "shortName": "Olivier Dupuy dit Gilbert",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1807 – 1884",
+          "datesLine": "1807 – 1884",
+          "shortPlace": "St-Joseph-de-Beauce, Québec",
+          "birth": "1 Mar 1807 · St-Joseph-de-Beauce, Québec",
+          "death": "1884 · St-Joseph-de-Beauce, Québec",
+          "bio": [
+            "Olivier Dupuy dit Gilbert was born 1 Mar 1807 · St-Joseph-de-Beauce, Québec and died 1884 · St-Joseph-de-Beauce, Québec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698140) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "pierre-dupuis-dit-gilbert",
+          "motherId": "theresa-jacques",
+          "spouseId": "genevieve-vachon"
+        },
+        "pierre-dupuis-dit-gilbert": {
+          "id": "pierre-dupuis-dit-gilbert",
+          "name": "Pierre Dupuis dit Gilbert",
+          "shortName": "Pierre Dupuis dit Gilbert",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1779 – 1859",
+          "datesLine": "1779 – 1859",
+          "shortPlace": "Saint-Joseph-de-Beauce, Quebec",
+          "birth": "5 May 1779 · Saint-Joseph-de-Beauce, Quebec, Canada",
+          "death": "6 October 1859 · Saint-Joseph, Beauce, Quebec, Canada",
+          "bio": [
+            "Pierre Dupuis dit Gilbert was born 5 May 1779 · Saint-Joseph-de-Beauce, Quebec, Canada and died 6 October 1859 · Saint-Joseph, Beauce, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708654) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "theresa-jacques"
+        },
+        "theresa-jacques": {
+          "id": "theresa-jacques",
+          "name": "Theresa Jacques",
+          "shortName": "Theresa Jacques",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1778 – 1833",
+          "datesLine": "1778 – 1833",
+          "shortPlace": "St-Joseph-de-Beauce (Chaudières-Appalaches) ; ; Qc ; Can",
+          "birth": "5 Dec 1778 · St-Joseph-de-Beauce (Chaudières-Appalaches) ; ; Qc ; Can",
+          "death": "11 Dec 1833 · St Joseph de Beauce, Beauce, Quebec, Canada",
+          "bio": [
+            "Theresa Jacques was born 5 Dec 1778 · St-Joseph-de-Beauce (Chaudières-Appalaches) ; ; Qc ; Can and died 11 Dec 1833 · St Joseph de Beauce, Beauce, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708664) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "pierre-dupuis-dit-gilbert"
+        },
+        "genevieve-vachon": {
+          "id": "genevieve-vachon",
+          "name": "Geneviève Vachon",
+          "shortName": "Geneviève Vachon",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1807 – 1874",
+          "datesLine": "1807 – 1874",
+          "shortPlace": "St Joseph, Quebec",
+          "birth": "2 Feb 1807 · St Joseph, Beauce, Quebec, Canada",
+          "death": "14 Jan 1874 · St-Joseph-de-Beauce, Québec",
+          "bio": [
+            "Geneviève Vachon was born 2 Feb 1807 · St Joseph, Beauce, Quebec, Canada and died 14 Jan 1874 · St-Joseph-de-Beauce, Québec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698148) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "olivier-dupuy-dit-gilbert"
+        },
+        "joseph-boulet-dit-bouley": {
+          "id": "joseph-boulet-dit-bouley",
+          "name": "Joseph Boulet dit Bouley",
+          "shortName": "Joseph Boulet dit Bouley",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1799 – 1834",
+          "datesLine": "1799 – 1834",
+          "shortPlace": "St-Joseph-de-Beauce, Bas Canada (Québec)",
+          "birth": "8 Jul 1799 · St-Joseph-de-Beauce, Bas Canada (Québec)",
+          "death": "22 Jul 1834 · St-Joseph-de-Beauce, Bas Canada (Québec)",
+          "bio": [
+            "Joseph Boulet dit Bouley was born 8 Jul 1799 · St-Joseph-de-Beauce, Bas Canada (Québec) and died 22 Jul 1834 · St-Joseph-de-Beauce, Bas Canada (Québec)."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698201) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "pierre-boulet",
+          "motherId": "marie-josephte-huard",
+          "spouseId": "marcelline-drouin"
+        },
+        "pierre-boulet": {
+          "id": "pierre-boulet",
+          "name": "Pierre Boulet",
+          "shortName": "Pierre Boulet",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1752 – 1811",
+          "datesLine": "1752 – 1811",
+          "shortPlace": "Lauzon, Quebec",
+          "birth": "10 Dec 1752 · Lauzon, Lévis, Quebec",
+          "death": "6 May 1811 · St-Joseph-de-Beauce, Québec",
+          "bio": [
+            "Pierre Boulet was born 10 Dec 1752 · Lauzon, Lévis, Quebec and died 6 May 1811 · St-Joseph-de-Beauce, Québec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708677) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-josephte-huard"
+        },
+        "marie-josephte-huard": {
+          "id": "marie-josephte-huard",
+          "name": "Marie Josephte Huard",
+          "shortName": "Marie Josephte Huard",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1772 – 1830",
+          "datesLine": "1772 – 1830",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "22 Oct. 1772 · St-Joseph-de-Beauce, Québec, Canada",
+          "death": "2 Dec 1830 · Ste-Marie, Beauce, Québec, Canada",
+          "bio": [
+            "Marie Josephte Huard was born 22 Oct. 1772 · St-Joseph-de-Beauce, Québec, Canada and died 2 Dec 1830 · Ste-Marie, Beauce, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708692) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "pierre-boulet"
+        },
+        "marcelline-drouin": {
+          "id": "marcelline-drouin",
+          "name": "Marcelline Drouin",
+          "shortName": "Marcelline Drouin",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1805 – 1883",
+          "datesLine": "1805 – 1883",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "22 August 1805 · St-Joseph-de-Beauce, Québec, Canada",
+          "death": "30 Apr. 1883 · Par. St-Odilon-de-Cranbourne, Dorchester, Québec, Canada (Inhumé à St-Édouard-de-Frampton)",
+          "bio": [
+            "Marcelline Drouin was born 22 August 1805 · St-Joseph-de-Beauce, Québec, Canada and died 30 Apr. 1883 · Par. St-Odilon-de-Cranbourne, Dorchester, Québec, Canada (Inhumé à St-Édouard-de-Frampton)."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698219) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "joseph-drouin",
+          "motherId": "marie-reine-boulet-dit-bouley-boule",
+          "spouseId": "joseph-boulet-dit-bouley"
+        },
+        "joseph-drouin": {
+          "id": "joseph-drouin",
+          "name": "Joseph Drouin",
+          "shortName": "Joseph Drouin",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1766 – 1835",
+          "datesLine": "1766 – 1835",
+          "shortPlace": "St Joseph de Beauce Que Can",
+          "birth": "26 Jan 1766 · St Joseph de Beauce Que Can",
+          "death": "23 May 1835 · St Joseph de Beauce Que Can",
+          "bio": [
+            "Joseph Drouin was born 26 Jan 1766 · St Joseph de Beauce Que Can and died 23 May 1835 · St Joseph de Beauce Que Can."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708696) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-reine-boulet-dit-bouley-boule"
+        },
+        "marie-reine-boulet-dit-bouley-boule": {
+          "id": "marie-reine-boulet-dit-bouley-boule",
+          "name": "Marie Reine Boulet dit Bouley (Boule)",
+          "shortName": "Marie Reine Boulet",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1769 – 1834",
+          "datesLine": "1769 – 1834",
+          "shortPlace": "St-Henri-de-Lauzon, Quebec",
+          "birth": "10 Nov 1769 · St-Henri-de-Lauzon, Levis, Quebec, Canada",
+          "death": "15 Jul 1834 · St-Joseph-de-Beauce, Beauce, Québec",
+          "bio": [
+            "Marie Reine Boulet dit Bouley (Boule) was born 10 Nov 1769 · St-Henri-de-Lauzon, Levis, Quebec, Canada and died 15 Jul 1834 · St-Joseph-de-Beauce, Beauce, Québec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708702) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "joseph-drouin"
+        },
+        "michel-vachon-dit-pomerleau": {
+          "id": "michel-vachon-dit-pomerleau",
+          "name": "Michel Vachon dit Pomerleau",
+          "shortName": "Michel Vachon dit Pomerleau",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1807 – 1882",
+          "datesLine": "1807 – 1882",
+          "shortPlace": "St-Joseph-de-Beauce, Québec",
+          "birth": "11 Jan 1807 · St-Joseph-de-Beauce, Québec",
+          "death": "14 Jan 1882 · St-Frederic-de-Beauce, Quebec",
+          "bio": [
+            "Michel Vachon dit Pomerleau was born 11 Jan 1807 · St-Joseph-de-Beauce, Québec and died 14 Jan 1882 · St-Frederic-de-Beauce, Quebec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698273) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "roger-vachon-dit-pomerleau",
+          "motherId": "marie-jacob",
+          "spouseId": "euphrosine-nadeau"
+        },
+        "roger-vachon-dit-pomerleau": {
+          "id": "roger-vachon-dit-pomerleau",
+          "name": "Roger Vachon dit Pomerleau",
+          "shortName": "Roger Vachon dit Pomerleau",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1778 – 1842",
+          "datesLine": "1778 – 1842",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "23 June 1778 · St-Joseph-de-Beauce, (Beauce), Québec, Canada",
+          "death": "16 September 1842 · St-Joseph-de-Beauce, (Beauce), Québec, Canada",
+          "bio": [
+            "Roger Vachon dit Pomerleau was born 23 June 1778 · St-Joseph-de-Beauce, (Beauce), Québec, Canada and died 16 September 1842 · St-Joseph-de-Beauce, (Beauce), Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708728) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-jacob"
+        },
+        "marie-jacob": {
+          "id": "marie-jacob",
+          "name": "Marie Jacob",
+          "shortName": "Marie Jacob",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1788 – 1851",
+          "datesLine": "1788 – 1851",
+          "shortPlace": "St-Joseph, Qc",
+          "birth": "3 July 1788 · St-Joseph, Beauce, Qc, Canada",
+          "death": "19 May 1851 · St-Joseph, Beauce, Qc, Canada",
+          "bio": [
+            "Marie Jacob was born 3 July 1788 · St-Joseph, Beauce, Qc, Canada and died 19 May 1851 · St-Joseph, Beauce, Qc, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708733) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "roger-vachon-dit-pomerleau"
+        },
+        "euphrosine-nadeau": {
+          "id": "euphrosine-nadeau",
+          "name": "Euphrosine Nadeau",
+          "shortName": "Euphrosine Nadeau",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1806 – 1858",
+          "datesLine": "1806 – 1858",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "27 Nov 1806 · St-Joseph-de-Beauce, Quebec",
+          "death": "26 Jun 1858 · St-Frédéric, Québec",
+          "bio": [
+            "Euphrosine Nadeau was born 27 Nov 1806 · St-Joseph-de-Beauce, Quebec and died 26 Jun 1858 · St-Frédéric, Québec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698295) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "jean-alexis-nadeau",
+          "motherId": "marie-genevieve-lambert-champagne",
+          "spouseId": "michel-vachon-dit-pomerleau"
+        },
+        "jean-alexis-nadeau": {
+          "id": "jean-alexis-nadeau",
+          "name": "Jean Alexis Nadeau",
+          "shortName": "Jean Alexis Nadeau",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1775 – 1854",
+          "datesLine": "1775 – 1854",
+          "shortPlace": "St Joseph-de-Beauce",
+          "birth": "30 Mar 1775 · St Joseph-de-Beauce",
+          "death": "1 May 1854 · St-Elzéar-de-Linere, Quebec",
+          "bio": [
+            "Jean Alexis Nadeau was born 30 Mar 1775 · St Joseph-de-Beauce and died 1 May 1854 · St-Elzéar-de-Linere, Quebec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708275) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "francois-etienne-nadeau",
+          "motherId": "marie-genevieve-martineau",
+          "spouseId": "marie-genevieve-lambert-champagne"
+        },
+        "francois-etienne-nadeau": {
+          "id": "francois-etienne-nadeau",
+          "name": "François-Étienne Nadeau",
+          "shortName": "François-Étienne Nadeau",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "military": true,
+          "years": "1727 – 1803",
+          "datesLine": "1727 – 1803",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "11 Feb 1727 · St Étienne, Beaumont, Bellechasse, Quebec, Canada",
+          "death": "1 Sep 1803 · St-Joseph-de-Beauce, Bellechasse, Quebec, Canada",
+          "bio": [
+            "Parish miller of Saint-Joseph-de-Beauce, Quebec, and confirmed Daughters of the American Revolution (DAR) Patriot Ancestor #A211627 (“Rendered aid, 1776”).",
+            "Named in the 1776 British royal inquiry journal (Baby, Taschereau & Williams) as a “grand amateur des rebels” (“great friend of the rebels”) who handed over the seigneur’s wheat and money to American forces without objection—giving William Revolutionary War Patriots on both his father’s side (Capt. David Strauss, PA) and mother’s side (Nadeau, Quebec)."
+          ],
+          "sources": [
+            "DAR Patriot Ancestor #A211627 (François-Étienne Nadeau, rendered aid 1776)",
+            "Journal of Baby, Taschereau & Williams (1776 British Royal Inquiry in Quebec)",
+            "Drouin Collection · Saint-Joseph-de-Beauce parish registers"
+          ],
+          "spouseId": "marie-genevieve-martineau"
+        },
+        "marie-genevieve-martineau": {
+          "id": "marie-genevieve-martineau",
+          "name": "Marie-Geneviève Martineau",
+          "shortName": "Marie-Geneviève Martineau",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1732 – 1811",
+          "datesLine": "1732 – 1811",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "28 Mar 1732 · St Nicolas, Lévis, Quebec, Canada",
+          "death": "24 Apr 1811 · St Joseph, Beauce, Bellechasse, Quebec, Canada",
+          "bio": [
+            "Wife of DAR Patriot François-Étienne Nadeau (1727–1803) of Saint-Joseph-de-Beauce, Quebec."
+          ],
+          "sources": [
+            "Drouin Collection · Quebec parish registers",
+            "PRDH / NosOrigines · Nadeau–Martineau family record"
+          ],
+          "spouseId": "francois-etienne-nadeau"
+        },
+        "marie-genevieve-lambert-champagne": {
+          "id": "marie-genevieve-lambert-champagne",
+          "name": "Marie Genevieve Lambert Champagne",
+          "shortName": "Marie Genevieve Lambert",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1778 – 1841",
+          "datesLine": "1778 – 1841",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "24 Jan 1778 · St-Joseph-de-Beauce, Québec, Canada",
+          "death": "28 Apr 1841 · St Joseph De Beauce, Quebec, Canada",
+          "bio": [
+            "Marie Genevieve Lambert Champagne was born 24 Jan 1778 · St-Joseph-de-Beauce, Québec, Canada and died 28 Apr 1841 · St Joseph De Beauce, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708745) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "jean-alexis-nadeau"
+        },
+        "francois-dassise-dodier": {
+          "id": "francois-dassise-dodier",
+          "name": "François Dassise Dodier",
+          "shortName": "François Dassise Dodier",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1812 – 1893",
+          "datesLine": "1812 – 1893",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "4 Oct 1812 · St-Joseph-de-Beauce, Québec, Canada",
+          "death": "15 Jan 1893 · Saint-Frédéric, Beauce, Québec, Canada",
+          "bio": [
+            "François Dassise Dodier was born 4 Oct 1812 · St-Joseph-de-Beauce, Québec, Canada and died 15 Jan 1893 · Saint-Frédéric, Beauce, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698320) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "louis-dodier",
+          "motherId": "catherine-nadeau",
+          "spouseId": "angelique-labbe"
+        },
+        "louis-dodier": {
+          "id": "louis-dodier",
+          "name": "Louis Dodier",
+          "shortName": "Louis Dodier",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1786 – 1828",
+          "datesLine": "1786 – 1828",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "27 Nov 1786 · St-Joseph-de-Beauce, Québec, Canada",
+          "death": "27 Oct 1828 · St-Joseph-de-Beauce, Québec, Canada",
+          "bio": [
+            "Louis Dodier was born 27 Nov 1786 · St-Joseph-de-Beauce, Québec, Canada and died 27 Oct 1828 · St-Joseph-de-Beauce, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708749) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "catherine-nadeau"
+        },
+        "catherine-nadeau": {
+          "id": "catherine-nadeau",
+          "name": "Catherine Nadeau",
+          "shortName": "Catherine Nadeau",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1783 – 1845",
+          "datesLine": "1783 – 1845",
+          "shortPlace": "St-Joseph-de-Beauce, Québec",
+          "birth": "11 March 1783 · St-Joseph-de-Beauce, Québec",
+          "death": "7 Jan 1845 · St-Joseph-de-Beauce, Québec",
+          "bio": [
+            "Catherine Nadeau was born 11 March 1783 · St-Joseph-de-Beauce, Québec and died 7 Jan 1845 · St-Joseph-de-Beauce, Québec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708755) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "louis-dodier"
+        },
+        "angelique-labbe": {
+          "id": "angelique-labbe",
+          "name": "Angelique Labbe",
+          "shortName": "Angelique Labbe",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1814 – 1889",
+          "datesLine": "1814 – 1889",
+          "shortPlace": "St-Joseph-de-Beauce, Québec",
+          "birth": "15 Mar 1814 · St-Joseph-de-Beauce, Québec",
+          "death": "24 Jan 1889 · St-Frédéric, Québec",
+          "bio": [
+            "Angelique Labbe was born 15 Mar 1814 · St-Joseph-de-Beauce, Québec and died 24 Jan 1889 · St-Frédéric, Québec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698328) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "pierre-labbe",
+          "motherId": "marie-angelique-nadeau",
+          "spouseId": "francois-dassise-dodier"
+        },
+        "pierre-labbe": {
+          "id": "pierre-labbe",
+          "name": "Pierre Labbe",
+          "shortName": "Pierre Labbe",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1778 – 1850",
+          "datesLine": "1778 – 1850",
+          "shortPlace": "St-Joseph, Quebec",
+          "birth": "9 May 1778 · St-Joseph, Beauce, Québec, Canada",
+          "death": "16 May 1850 · St-Joseph, Beauce, Québec, Canada",
+          "bio": [
+            "Pierre Labbe was born 9 May 1778 · St-Joseph, Beauce, Québec, Canada and died 16 May 1850 · St-Joseph, Beauce, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708776) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-angelique-nadeau"
+        },
+        "marie-angelique-nadeau": {
+          "id": "marie-angelique-nadeau",
+          "name": "Marie Angelique Nadeau",
+          "shortName": "Marie Angelique Nadeau",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1784 – 1832",
+          "datesLine": "1784 – 1832",
+          "shortPlace": "Saint-Joseph-de-Beauce, Quebec",
+          "birth": "19 Oct 1784 · Saint-Joseph-de-Beauce, Robert-Cliche, Quebec, Canada",
+          "death": "18 Mar 1832 · Saint-Joseph-de-Beauce, Robert-Cliche, Quebec, Canada",
+          "bio": [
+            "Marie Angelique Nadeau was born 19 Oct 1784 · Saint-Joseph-de-Beauce, Robert-Cliche, Quebec, Canada and died 18 Mar 1832 · Saint-Joseph-de-Beauce, Robert-Cliche, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708780) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "pierre-labbe"
+        },
+        "jean-baptiste-dupuis-dit-gilbert": {
+          "id": "jean-baptiste-dupuis-dit-gilbert",
+          "name": "Jean Baptiste Dupuis dit Gilbert",
+          "shortName": "Jean Baptiste Dupuis",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1804 – 1882",
+          "datesLine": "1804 – 1882",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "9 Oct 1804 · St-Joseph-de-Beauce, Robert-Cliche, Québec, Canada",
+          "death": "5 Dec 1882 · St-Joseph-de-Beauce, Robert-Cliche, Québec, Canada",
+          "bio": [
+            "Jean Baptiste Dupuis dit Gilbert was born 9 Oct 1804 · St-Joseph-de-Beauce, Robert-Cliche, Québec, Canada and died 5 Dec 1882 · St-Joseph-de-Beauce, Robert-Cliche, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698346) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "jean-baptiste-dupuis-dit-gilbert-1769",
+          "motherId": "genevieve-veronique-goulet",
+          "spouseId": "marie-judith-vachon"
+        },
+        "jean-baptiste-dupuis-dit-gilbert-1769": {
+          "id": "jean-baptiste-dupuis-dit-gilbert-1769",
+          "name": "Jean Baptiste Dupuis dit Gilbert",
+          "shortName": "Jean Baptiste Dupuis",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1769 – 1856",
+          "datesLine": "1769 – 1856",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "4 September 1769 · St-Joseph-de-Beauce, Quebec",
+          "death": "26 Oct 1856 · St-Joseph-de-Beauce, Quebec",
+          "bio": [
+            "Jean Baptiste Dupuis dit Gilbert was born 4 September 1769 · St-Joseph-de-Beauce, Quebec and died 26 Oct 1856 · St-Joseph-de-Beauce, Quebec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708787) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "genevieve-veronique-goulet"
+        },
+        "genevieve-veronique-goulet": {
+          "id": "genevieve-veronique-goulet",
+          "name": "Genevieve Veronique Goulet",
+          "shortName": "Genevieve Veronique Goulet",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1772 – 1842",
+          "datesLine": "1772 – 1842",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "30 Jul 1772 · St-Joseph-de-Beauce, Quebec",
+          "death": "10 Feb 1842 · St-Joseph-de-Beauce, Quebec, buried 10 Feb 1842 St-Joseph-de-Beauce, Quebec",
+          "bio": [
+            "Genevieve Veronique Goulet was born 30 Jul 1772 · St-Joseph-de-Beauce, Quebec and died 10 Feb 1842 · St-Joseph-de-Beauce, Quebec, buried 10 Feb 1842 St-Joseph-de-Beauce, Quebec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708792) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "jean-baptiste-dupuis-dit-gilbert-1769"
+        },
+        "marie-judith-vachon": {
+          "id": "marie-judith-vachon",
+          "name": "Marie-Judith Vachon",
+          "shortName": "Marie-Judith Vachon",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1802 – 1880",
+          "datesLine": "1802 – 1880",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "8 Oct 1802 · St-Joseph-de-Beauce, Robert-Cliche, Québec, Canada",
+          "death": "18 Mar 1880 · St-Joseph-de-Beauce, Robert-Cliche, Québec, Canada",
+          "bio": [
+            "Marie-Judith Vachon was born 8 Oct 1802 · St-Joseph-de-Beauce, Robert-Cliche, Québec, Canada and died 18 Mar 1880 · St-Joseph-de-Beauce, Robert-Cliche, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698354) — awaiting primary vital-record verification."
+          ],
+          "motherId": "marie-jeanne-nadeau",
+          "spouseId": "jean-baptiste-dupuis-dit-gilbert"
+        },
+        "marie-jeanne-nadeau": {
+          "id": "marie-jeanne-nadeau",
+          "name": "Marie Jeanne Nadeau",
+          "shortName": "Marie Jeanne Nadeau",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1782 – 1867",
+          "datesLine": "1782 – 1867",
+          "shortPlace": "Sainte-Marie-de-Beauce, Quebec",
+          "birth": "1 Feb 1782 · Sainte-Marie-de-Beauce, Québec, Canada",
+          "death": "28 Aug 1867 · Saint-Isidore, Dorchester, Québec, Canada",
+          "bio": [
+            "Marie Jeanne Nadeau was born 1 Feb 1782 · Sainte-Marie-de-Beauce, Québec, Canada and died 28 Aug 1867 · Saint-Isidore, Dorchester, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708800) — awaiting primary vital-record verification."
           ]
+        },
+        "augustin-vachon": {
+          "id": "augustin-vachon",
+          "name": "Augustin Vachon",
+          "shortName": "Augustin Vachon",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1802 – 1861",
+          "datesLine": "1802 – 1861",
+          "shortPlace": "St-Joseph-de-Beauce, Quebec",
+          "birth": "23 Jan 1802 · St-Joseph-de-Beauce, Québec, Canada",
+          "death": "22 Jun 1861 · St-Joseph-de-Beauce, Québec, Canada",
+          "bio": [
+            "Augustin Vachon was born 23 Jan 1802 · St-Joseph-de-Beauce, Québec, Canada and died 22 Jun 1861 · St-Joseph-de-Beauce, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832700488) — awaiting primary vital-record verification."
+          ]
+        },
+        "germain-nadeau": {
+          "id": "germain-nadeau",
+          "name": "Germain Nadeau",
+          "shortName": "Germain Nadeau",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1818 – 1908",
+          "datesLine": "1818 – 1908",
+          "shortPlace": "Rivière-du-Loup, Quebec",
+          "birth": "7 Oct 1818 · Rivière-du-Loup, Québec, Canada",
+          "death": "27 May 1908 · Rivière-du-Loup, Québec, Canada",
+          "bio": [
+            "Germain Nadeau was born 7 Oct 1818 · Rivière-du-Loup, Québec, Canada and died 27 May 1908 · Rivière-du-Loup, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832698416) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "felicite-ursule-lucas"
+        },
+        "felicite-ursule-lucas": {
+          "id": "felicite-ursule-lucas",
+          "name": "Félicité-Ursule Lucas",
+          "shortName": "Félicité-Ursule Lucas",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1818 – 1890",
+          "datesLine": "1818 – 1890",
+          "shortPlace": "Rivière-du-Loup, Quebec",
+          "birth": "1 May 1818 · Rivière-du-Loup, Québec, Canada",
+          "death": "18 Feb 1890 · Rivière-du-Loup, Québec, Canada",
+          "bio": [
+            "Félicité-Ursule Lucas was born 1 May 1818 · Rivière-du-Loup, Québec, Canada and died 18 Feb 1890 · Rivière-du-Loup, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832700430) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "joseph-ducas",
+          "motherId": "marie-thecle-fournier",
+          "spouseId": "germain-nadeau"
+        },
+        "joseph-ducas": {
+          "id": "joseph-ducas",
+          "name": "Joseph Ducas",
+          "shortName": "Joseph Ducas",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1777 – 1833",
+          "datesLine": "1777 – 1833",
+          "shortPlace": "Lauzon, Quebec",
+          "birth": "1 Nov 1777 · Lauzon, Lévis, Quebec, Canada",
+          "death": "18 Oct 1833 · St-Germain, Rimouski-Neigette, Quebec, Canada",
+          "bio": [
+            "Joseph Ducas was born 1 Nov 1777 · Lauzon, Lévis, Quebec, Canada and died 18 Oct 1833 · St-Germain, Rimouski-Neigette, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708818) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-thecle-fournier"
+        },
+        "marie-thecle-fournier": {
+          "id": "marie-thecle-fournier",
+          "name": "Marie Thecle Fournier",
+          "shortName": "Marie Thecle Fournier",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1796 – 1844",
+          "datesLine": "1796 – 1844",
+          "shortPlace": "La Pocatière, Quebec",
+          "birth": "5 May 1796 · La Pocatière, Kamouraska, Quebec, Canada",
+          "death": "15 Nov 1844 · Cacouna, Rivière-du-Loup, Quebec, Canada",
+          "bio": [
+            "Marie Thecle Fournier was born 5 May 1796 · La Pocatière, Kamouraska, Quebec, Canada and died 15 Nov 1844 · Cacouna, Rivière-du-Loup, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708823) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "joseph-ducas"
+        },
+        "jean-benonie-sirois-duplessis": {
+          "id": "jean-benonie-sirois-duplessis",
+          "name": "Jean Benonie Sirois Duplessis",
+          "shortName": "Jean Benonie Sirois Duplessis",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1801 – 1857",
+          "datesLine": "1801 – 1857",
+          "shortPlace": "Kamouraska, Quebec",
+          "birth": "5 Sep 1801 · Kamouraska, Québec, Canada",
+          "death": "6 Sep 1857 · Cacouna, Québec, Canada",
+          "bio": [
+            "Jean Benonie Sirois Duplessis was born 5 Sep 1801 · Kamouraska, Québec, Canada and died 6 Sep 1857 · Cacouna, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832700522) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "augustin-sirois-dit-duplessis",
+          "motherId": "marie-euphrosine-lebel",
+          "spouseId": "marie-thecle-plourde"
+        },
+        "augustin-sirois-dit-duplessis": {
+          "id": "augustin-sirois-dit-duplessis",
+          "name": "Augustin Sirois dit Duplessis",
+          "shortName": "Augustin Sirois dit Duplessis",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1771 – 1827",
+          "datesLine": "1771 – 1827",
+          "shortPlace": "Kamouraska, Quebec",
+          "birth": "17 Oct 1771 · Kamouraska, Québec, Canada",
+          "death": "9 Dec 1827 · Saint Andre, Quebec, Canada",
+          "bio": [
+            "Augustin Sirois dit Duplessis was born 17 Oct 1771 · Kamouraska, Québec, Canada and died 9 Dec 1827 · Saint Andre, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708835) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-euphrosine-lebel"
+        },
+        "marie-euphrosine-lebel": {
+          "id": "marie-euphrosine-lebel",
+          "name": "Marie Euphrosine Lebel",
+          "shortName": "Marie Euphrosine Lebel",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1774 – 1806",
+          "datesLine": "1774 – 1806",
+          "shortPlace": "Kamouraska, Quebec",
+          "birth": "31 Oct 1774 · Kamouraska, Quebec, Canada",
+          "death": "4 Nov 1806 · St-Andre, Kamouraska, Quebec, Canada",
+          "bio": [
+            "Marie Euphrosine Lebel was born 31 Oct 1774 · Kamouraska, Quebec, Canada and died 4 Nov 1806 · St-Andre, Kamouraska, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708840) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "augustin-sirois-dit-duplessis"
+        },
+        "marie-thecle-plourde": {
+          "id": "marie-thecle-plourde",
+          "name": "Marie Thecle Plourde",
+          "shortName": "Marie Thecle Plourde",
+          "generationLabel": "3× Great-grandparents",
+          "relationLabel": "3× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1805 – 1870",
+          "datesLine": "1805 – 1870",
+          "shortPlace": "Riviere Ouelle, Quebec",
+          "birth": "24 February 1805 · Riviere Ouelle, Quebec, Canada",
+          "death": "5 December 1870 · St Ulric, Cte Matane, Quebec, Canada",
+          "bio": [
+            "Marie Thecle Plourde was born 24 February 1805 · Riviere Ouelle, Quebec, Canada and died 5 December 1870 · St Ulric, Cte Matane, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832700528) — awaiting primary vital-record verification."
+          ],
+          "fatherId": "francois-plourde",
+          "motherId": "marie-anne-levesque",
+          "spouseId": "jean-benonie-sirois-duplessis"
+        },
+        "francois-plourde": {
+          "id": "francois-plourde",
+          "name": "Francois Plourde",
+          "shortName": "Francois Plourde",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1771 – 1855",
+          "datesLine": "1771 – 1855",
+          "shortPlace": "Riviere Ouelle, Quebec",
+          "birth": "2 Sep 1771 · Riviere Ouelle, Quebec, Canada",
+          "death": "7 January 1855 · St Denis de la Bouteillerie, Cte Kamouraska, Quebec, Canada",
+          "bio": [
+            "Francois Plourde was born 2 Sep 1771 · Riviere Ouelle, Quebec, Canada and died 7 January 1855 · St Denis de la Bouteillerie, Cte Kamouraska, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708850) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-anne-levesque"
+        },
+        "marie-anne-levesque": {
+          "id": "marie-anne-levesque",
+          "name": "Marie Anne Levesque",
+          "shortName": "Marie Anne Levesque",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1771 – 1842",
+          "datesLine": "1771 – 1842",
+          "shortPlace": "Riviere-Ouelle, Quebec",
+          "birth": "16 Jan 1771 · Riviere-Ouelle, (Notre-Dame-de-Liesse), Kamouraska, Quebec, Canada",
+          "death": "18 May 1842 · Saint Denis de la Bouteillerie, Cte Kamouraska, Quebec, Canada",
+          "bio": [
+            "Marie Anne Levesque was born 16 Jan 1771 · Riviere-Ouelle, (Notre-Dame-de-Liesse), Kamouraska, Quebec, Canada and died 18 May 1842 · Saint Denis de la Bouteillerie, Cte Kamouraska, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708855) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "francois-plourde"
+        },
+        "pierre-la-plante": {
+          "id": "pierre-la-plante",
+          "name": "Pierre La Plante",
+          "shortName": "Pierre La Plante",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1781 – 1853",
+          "datesLine": "1781 – 1853",
+          "shortPlace": "St Roch Des Aulnaies, Quebec",
+          "birth": "9 Jan 1781 · St Roch Des Aulnaies, Kamouraska, Quebec, Canada",
+          "death": "13 Oct 1853 · Saint Juste-du-Lac, Quebec, Canada",
+          "bio": [
+            "Pierre La Plante was born 9 Jan 1781 · St Roch Des Aulnaies, Kamouraska, Quebec, Canada and died 13 Oct 1853 · Saint Juste-du-Lac, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832706841) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-madeleine-landry"
+        },
+        "marie-madeleine-landry": {
+          "id": "marie-madeleine-landry",
+          "name": "Marie-Madeleine Landry",
+          "shortName": "Marie-Madeleine Landry",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1786 – 1850",
+          "datesLine": "1786 – 1850",
+          "shortPlace": "Kamouraska, QC & Frenchville, ME",
+          "birth": "3 Sep 1786 · Kamouraska, Bas-Saint-Laurent, Quebec, Canada",
+          "death": "30 Jan 1850 · Frenchville, Aroostook, Maine, USA",
+          "bio": [
+            "Born 3 September 1786 at Kamouraska, Quebec, and died in January 1850 at Frenchville, Maine. Granddaughter of Alexis Landry of Grand-Pré, Acadia (her father Pierre was born in Acadia c. 1748, just before the 1755 deportation).",
+            "With her husband Pierre Ferdinand Ouellet (La Plante, 1781–1853), she is a shared ancestor of both Charles Jean Ouellet and Marie Adelaide Ouellet on Bernadette Ouellette’s tree."
+          ],
+          "sources": [
+            "Drouin Collection · Kamouraska & Frenchville parish registers",
+            "Madawaska / Grand-Pré Acadian genealogies (NosOrigines)"
+          ],
+          "spouseId": "pierre-la-plante"
+        },
+        "francois-mouton": {
+          "id": "francois-mouton",
+          "name": "Francois Mouton",
+          "shortName": "Francois Mouton",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1775 – 1827",
+          "datesLine": "1775 – 1827",
+          "shortPlace": "Montréal P.Q., Quebec",
+          "birth": "c. 1775 · Montréal P.Q., Québec, Canada",
+          "death": "24 April 1827 · Kamouraska, Kamouraska, Bas-St-Laurent, QUÉBEC, Québec, Canada",
+          "bio": [
+            "Francois Mouton was born c. 1775 · Montréal P.Q., Québec, Canada and died 24 April 1827 · Kamouraska, Kamouraska, Bas-St-Laurent, QUÉBEC, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832706890) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-eulalie-la-londe-dite-st-louis"
+        },
+        "marie-eulalie-la-londe-dite-st-louis": {
+          "id": "marie-eulalie-la-londe-dite-st-louis",
+          "name": "Marie Eulalie La Londe dite St. Louis",
+          "shortName": "Marie Eulalie La",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1780 – 1811",
+          "datesLine": "1780 – 1811",
+          "shortPlace": "St Louis, Quebec",
+          "birth": "11 Nov 1780 · St Louis, Quebec, Canada",
+          "death": "4 December 1811 · St. Louis, Kamouraska, Quebec",
+          "bio": [
+            "Marie Eulalie La Londe dite St. Louis was born 11 Nov 1780 · St Louis, Quebec, Canada and died 4 December 1811 · St. Louis, Kamouraska, Quebec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708054) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "francois-mouton"
+        },
+        "francois-labbe": {
+          "id": "francois-labbe",
+          "name": "Francois Labbé",
+          "shortName": "Francois Labbé",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1799 – 1865",
+          "datesLine": "1799 – 1865",
+          "shortPlace": "Kamouraska, Quebec",
+          "birth": "1 Sep 1799 · Kamouraska, Quebec, Canada",
+          "death": "1865 · Wallagrass, Aroostook County, Maine, United States of America",
+          "bio": [
+            "Francois Labbé was born 1 Sep 1799 · Kamouraska, Quebec, Canada and died 1865 · Wallagrass, Aroostook County, Maine, United States of America."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832706963) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-judith-landry"
+        },
+        "marie-judith-landry": {
+          "id": "marie-judith-landry",
+          "name": "Marie Judith Landry",
+          "shortName": "Marie Judith Landry",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "b. 1803",
+          "datesLine": "b. 1803",
+          "shortPlace": "Kamouraska St Louis, Quebec",
+          "birth": "5 Mar 1803 · Kamouraska St Louis, Quebec, Canada",
+          "bio": [
+            "Marie Judith Landry was born 5 Mar 1803 · Kamouraska St Louis, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832706974) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "francois-labbe"
+        },
+        "pierre-paschal-berube": {
+          "id": "pierre-paschal-berube",
+          "name": "Pierre Paschal Bérubé",
+          "shortName": "Pierre Paschal Bérubé",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1786 – 1836",
+          "datesLine": "1786 – 1836",
+          "shortPlace": "Rivière-Ouelle, Quebec",
+          "birth": "3 Apr 1786 · Rivière-Ouelle, Québec, Canada",
+          "death": "7 Jan 1836 · St-André, Kamouraska, Québec, Canada",
+          "bio": [
+            "Pierre Paschal Bérubé was born 3 Apr 1786 · Rivière-Ouelle, Québec, Canada and died 7 Jan 1836 · St-André, Kamouraska, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832706994) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-euphrosine-kennedy"
+        },
+        "marie-euphrosine-kennedy": {
+          "id": "marie-euphrosine-kennedy",
+          "name": "Marie-Euphrosine Kennedy",
+          "shortName": "Marie-Euphrosine Kennedy",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1792 – 1843",
+          "datesLine": "1792 – 1843",
+          "shortPlace": "Kamouraska, Quebec",
+          "birth": "26 March 1792 · Kamouraska, St-Louis, Québec, Canada",
+          "death": "14 Nov 1843 · Frenchville, Maine, USA",
+          "bio": [
+            "Born 26 March 1792 at Kamouraska, Quebec, sister of Thomas Jacques Kennedy and daughter of Irish-born Kamouraska miller Thomas Kennedy (c. 1760–1801) and Euphrosine Bouchard."
+          ],
+          "sources": [
+            "Drouin Collection · St-Louis de Kamouraska parish registers (1792–1843)"
+          ],
+          "spouseId": "pierre-paschal-berube"
+        },
+        "jean-pierre-boutot": {
+          "id": "jean-pierre-boutot",
+          "name": "Jean Pierre Boutot",
+          "shortName": "Jean Pierre Boutot",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1777 – 1862",
+          "datesLine": "1777 – 1862",
+          "shortPlace": "Saint-Roch-des-Aulnaies, Quebec",
+          "birth": "5 Dec 1777 · Saint-Roch-des-Aulnaies, Chaudiere-Appalaches Region, Quebec, Canada",
+          "death": "28 Jan 1862 · Saint-François de Madawaska, Madawaska County, New Brunswick, Canada",
+          "bio": [
+            "Jean Pierre Boutot was born 5 Dec 1777 · Saint-Roch-des-Aulnaies, Chaudiere-Appalaches Region, Quebec, Canada and died 28 Jan 1862 · Saint-François de Madawaska, Madawaska County, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708067) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-charlotte-thibault"
+        },
+        "marie-charlotte-thibault": {
+          "id": "marie-charlotte-thibault",
+          "name": "Marie Charlotte Thibault",
+          "shortName": "Marie Charlotte Thibault",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1783 – 1845",
+          "datesLine": "1783 – 1845",
+          "shortPlace": "Ste-Anne-de-la-Pocatière, Quebec",
+          "birth": "27 Nov 1783 · Ste-Anne-de-la-Pocatière, Kamouraska, Québec, Canada",
+          "death": "21 Aug 1845 · Frenchville, Aroostook, Maine, USA",
+          "bio": [
+            "Marie Charlotte Thibault was born 27 Nov 1783 · Ste-Anne-de-la-Pocatière, Kamouraska, Québec, Canada and died 21 Aug 1845 · Frenchville, Aroostook, Maine, USA."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708068) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "jean-pierre-boutot"
+        },
+        "thomas-jacques-kennedy": {
+          "id": "thomas-jacques-kennedy",
+          "name": "Thomas Jacques Kennedy",
+          "shortName": "Thomas Kennedy",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1788 – 1856",
+          "datesLine": "1788 – 1856",
+          "shortPlace": "Kamouraska, Quebec",
+          "birth": "26 March 1788 · Saint-Louis-de-Kamouraska, Bas-Saint-Laurent Region, Quebec, Canada",
+          "death": "24 July 1856 · Frenchville, Aroostook County, Maine, United States of America",
+          "bio": [
+            "Born 26 March 1788 at Kamouraska, Quebec, son of Thomas Kennedy (c. 1760–1801), an Irish-born miller (recorded as Keinene, Kennedy, or Canada in parish registers) who settled in Kamouraska and married Euphrosine Bouchard in 1787."
+          ],
+          "sources": [
+            "Drouin Collection · St-Louis de Kamouraska parish registers (1787–1856)"
+          ],
+          "spouseId": "catherine-amiot"
+        },
+        "catherine-amiot": {
+          "id": "catherine-amiot",
+          "name": "Catherine Amiot",
+          "shortName": "Catherine Amiot",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1792 – 1851",
+          "datesLine": "1792 – 1851",
+          "shortPlace": "Quebec, Quebec",
+          "birth": "16 Feb 1792 · Québec, Quebec, Canada",
+          "death": "29 May 1851 · Madawaska, New Brunswick, Canada",
+          "bio": [
+            "Catherine Amiot was born 16 Feb 1792 · Québec, Quebec, Canada and died 29 May 1851 · Madawaska, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707023) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "thomas-jacques-kennedy"
+        },
+        "germain-saucier-1786": {
+          "id": "germain-saucier-1786",
+          "name": "Germain Saucier",
+          "shortName": "Germain Saucier",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1786 – 1884",
+          "datesLine": "1786 – 1884",
+          "shortPlace": "Frenchville, ME & Madawaska",
+          "birth": "31 August 1786 · Rivière-Ouelle, Bas-Saint-Laurent Region, Quebec, Canada",
+          "death": "1 Feb 1884 · Frenchville, Aroostook, Maine, United States",
+          "bio": [
+            "Born 31 August 1786 and lived to age 97 (d. 1 February 1884). Son of Henri Saucier, recorded as the first settler of Sainte-Luce parish (Frenchville, Maine) and one of the founding settlers of Madawaska."
+          ],
+          "sources": [
+            "Ste-Luce (Frenchville, ME) & Madawaska parish records",
+            "Leo G. Cyr, Madawaskan Heritage & Jean-Guy Poitras répertoires"
+          ],
+          "spouseId": "suzanne-martin"
+        },
+        "suzanne-martin": {
+          "id": "suzanne-martin",
+          "name": "Suzanne Martin",
+          "shortName": "Suzanne Martin",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1784 – 1823",
+          "datesLine": "1784 – 1823",
+          "shortPlace": "Madawaska, NB",
+          "birth": "c. 1784 · St Basile, Madawaska, New Brunswick, Canada",
+          "death": "19 Jul 1823 · St Basile, Madawaska, New Brunswick, Canada",
+          "bio": [
+            "Wife of Germain Saucier (1786–1884). Traces to Simon Martin (born at Port-Royal, Acadia in 1751) and the Port-Royal Barnabé Martin Acadian line."
+          ],
+          "sources": [
+            "Drouin Collection · Madawaska parish registers",
+            "Port-Royal / Acadian Martin family genealogies"
+          ],
+          "spouseId": "germain-saucier-1786"
+        },
+        "pierre-ferdinand-ouellet": {
+          "id": "pierre-ferdinand-ouellet",
+          "name": "Pierre Ferdinand Ouellet",
+          "shortName": "Pierre Ferdinand Ouellet",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1781 – 1853",
+          "datesLine": "1781 – 1853",
+          "shortPlace": "St Roch Des Aulnaies, Quebec",
+          "birth": "9 Jan 1781 · St Roch Des Aulnaies, Kamouraska, Quebec, Canada",
+          "death": "13 Oct 1853 · St Juste Du Lac, Québec, Canada",
+          "bio": [
+            "Pierre Ferdinand Ouellet was born 9 Jan 1781 · St Roch Des Aulnaies, Kamouraska, Quebec, Canada and died 13 Oct 1853 · St Juste Du Lac, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707062) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-madeleine-landry-ouellet"
+        },
+        "marie-madeleine-landry-ouellet": {
+          "id": "marie-madeleine-landry-ouellet",
+          "name": "Marie-Madeleine Landry",
+          "shortName": "Marie-Madeleine Landry",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1786 – 1850",
+          "datesLine": "1786 – 1850",
+          "shortPlace": "Kamouraska, QC & Frenchville, ME",
+          "birth": "3 September 1786 · Kamouraska, Bas-Saint-Laurent Region, Québec, Canada",
+          "death": "29 January 1850 · Dickeyville (Frenchville), Aroostook, Maine, USA",
+          "bio": [
+            "Born 3 September 1786 at Kamouraska, Quebec, and died in January 1850 at Frenchville, Maine. Granddaughter of Alexis Landry of Grand-Pré, Acadia (her father Pierre was born in Acadia c. 1748, just before the 1755 deportation).",
+            "With her husband Pierre Ferdinand Ouellet (1781–1853), she appears on both sides of Ferdinand Ouellet and Céline Boutot’s lineage."
+          ],
+          "sources": [
+            "Drouin Collection · Kamouraska & Frenchville parish registers",
+            "Madawaska / Grand-Pré Acadian genealogies (NosOrigines)"
+          ],
+          "spouseId": "pierre-ferdinand-ouellet"
+        },
+        "marie-rose-jouvin": {
+          "id": "marie-rose-jouvin",
+          "name": "Marie Rose Jouvin",
+          "shortName": "Marie Rose Jouvin",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1761 – 1816",
+          "datesLine": "1761 – 1816",
+          "shortPlace": "Quebec City, Quebec Canada",
+          "birth": "c. 1761 · Quebec City, Quebec Canada",
+          "death": "10 jan 1816 · Kamouraska, Québec, Canada",
+          "bio": [
+            "Marie Rose Jouvin was born c. 1761 · Quebec City, Quebec Canada and died 10 jan 1816 · Kamouraska, Québec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707121) — awaiting primary vital-record verification."
+          ]
+        },
+        "vincent-pelletier-m-albert": {
+          "id": "vincent-pelletier-m-albert",
+          "name": "Vincent Pelletier ( M Albert)",
+          "shortName": "Vincent Pelletier ( M Albert)",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1789 – 1831",
+          "datesLine": "1789 – 1831",
+          "shortPlace": "Riviere Ouelle de Kamouraska, Quebec",
+          "birth": "30 Jan 1789 · Riviere Ouelle de Kamouraska, Province, Quebec, Canada",
+          "death": "6 Oct 1831 · St Basile de Madawaska, New Brunswick, Canada",
+          "bio": [
+            "Vincent Pelletier ( M Albert) was born 30 Jan 1789 · Riviere Ouelle de Kamouraska, Province, Quebec, Canada and died 6 Oct 1831 · St Basile de Madawaska, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707138) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-luce-albert"
+        },
+        "marie-luce-albert": {
+          "id": "marie-luce-albert",
+          "name": "Marie Luce Albert",
+          "shortName": "Marie Luce Albert",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1781 – 1824",
+          "datesLine": "1781 – 1824",
+          "shortPlace": "Quebec, Quebec",
+          "birth": "22 Sep 1781 · Québec, Quebec, Canada",
+          "death": "1824 · St-Roch-Des-Aulnaies, Québec",
+          "bio": [
+            "Marie Luce Albert was born 22 Sep 1781 · Québec, Quebec, Canada and died 1824 · St-Roch-Des-Aulnaies, Québec."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707143) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "vincent-pelletier-m-albert"
+        },
+        "hermenegilde-pelletier": {
+          "id": "hermenegilde-pelletier",
+          "name": "Herménégilde Pelletier",
+          "shortName": "Herménégilde Pelletier",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1787 – 1855",
+          "datesLine": "1787 – 1855",
+          "shortPlace": "Saint-Roch-des-Aulnaies, Quebec",
+          "birth": "19 April 1787 · Saint-Roch-des-Aulnaies, Chaudiere-Appalaches Region, Quebec, Canada",
+          "death": "Oct 1855 · St Roch des Aulnaies, QC",
+          "bio": [
+            "Herménégilde Pelletier was born 19 April 1787 · Saint-Roch-des-Aulnaies, Chaudiere-Appalaches Region, Quebec, Canada and died Oct 1855 · St Roch des Aulnaies, QC."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707910) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-theotiste-levesque"
+        },
+        "marie-theotiste-levesque": {
+          "id": "marie-theotiste-levesque",
+          "name": "Marie Théotiste Levesque",
+          "shortName": "Marie Théotiste Levesque",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1786 – 1862",
+          "datesLine": "1786 – 1862",
+          "shortPlace": "St-Louis, Quebec",
+          "birth": "7 May 1786 · St-Louis, Kamouraska County, Quebec, Canada",
+          "death": "10 Dec 1862 · Frenchville, Maine, USA",
+          "bio": [
+            "Marie Théotiste Levesque was born 7 May 1786 · St-Louis, Kamouraska County, Quebec, Canada and died 10 Dec 1862 · Frenchville, Maine, USA."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707929) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "hermenegilde-pelletier"
+        },
+        "jean-charles-lamarre": {
+          "id": "jean-charles-lamarre",
+          "name": "Jean Charles Lamarre",
+          "shortName": "Jean Charles Lamarre",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1785 – 1851",
+          "datesLine": "1785 – 1851",
+          "shortPlace": "L'Assomption, Quebec",
+          "birth": "February 7, 1785 · L'Assomption, Rivière-Ouelle, Kamouraska, Québec, Canada",
+          "death": "17 Oct 1851 · Fort Kent, Aroostook, Maine, USA",
+          "bio": [
+            "Jean Charles Lamarre was born February 7, 1785 · L'Assomption, Rivière-Ouelle, Kamouraska, Québec, Canada and died 17 Oct 1851 · Fort Kent, Aroostook, Maine, USA."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707949) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "judith-michaud"
+        },
+        "judith-michaud": {
+          "id": "judith-michaud",
+          "name": "Judith Michaud",
+          "shortName": "Judith Michaud",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1802 – 1843",
+          "datesLine": "1802 – 1843",
+          "shortPlace": "St. Louis, Quebec",
+          "birth": "23 Oct 1802 · St. Louis, Kamouraska, Kamouraska, Quebec, Canada",
+          "death": "12 Jul 1843 · Kamouraska, Quebec Canada",
+          "bio": [
+            "Judith Michaud was born 23 Oct 1802 · St. Louis, Kamouraska, Kamouraska, Quebec, Canada and died 12 Jul 1843 · Kamouraska, Quebec Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707956) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "jean-charles-lamarre"
+        },
+        "joseph-colin": {
+          "id": "joseph-colin",
+          "name": "Joseph Colin",
+          "shortName": "Joseph Colin",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1761 – 1851",
+          "datesLine": "1761 – 1851",
+          "shortPlace": "Rivière-Ouelle, Quebec",
+          "birth": "31 October 1761 · Rivière-Ouelle, Québec, Canada",
+          "death": "December 25, 1851 · St Jean Port Joli, Lislet, Quebec, Canada",
+          "bio": [
+            "Joseph Colin was born 31 October 1761 · Rivière-Ouelle, Québec, Canada and died December 25, 1851 · St Jean Port Joli, Lislet, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707988) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-francoise-chouinard"
+        },
+        "marie-francoise-chouinard": {
+          "id": "marie-francoise-chouinard",
+          "name": "Marie Francoise Chouinard",
+          "shortName": "Marie Francoise Chouinard",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1786 – 1854",
+          "datesLine": "1786 – 1854",
+          "shortPlace": "Saint-Jean-Port-Joli, Quebec",
+          "birth": "15 February 1786 · Saint-Jean-Port-Joli, Chaudiere-Appalaches Region, Quebec, Canada",
+          "death": "11 Apr 1854 · Saint-Jean-Port-Joli, Chaudiere-Appalaches Region, Quebec, Canada",
+          "bio": [
+            "Marie Francoise Chouinard was born 15 February 1786 · Saint-Jean-Port-Joli, Chaudiere-Appalaches Region, Quebec, Canada and died 11 Apr 1854 · Saint-Jean-Port-Joli, Chaudiere-Appalaches Region, Quebec, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707990) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "joseph-colin"
+        },
+        "joseph-plourde": {
+          "id": "joseph-plourde",
+          "name": "Joseph Plourde",
+          "shortName": "Joseph Plourde",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1803 – 1861",
+          "datesLine": "1803 – 1861",
+          "shortPlace": "Kamouraska, Quebec",
+          "birth": "1 Sep 1803 · Kamouraska, Kamouraska, Bas-Saint-Laurent, Québec, Canada",
+          "death": "20 Jun 1861 · St-François-de-Madawaska, Madawaska, New Brunswick, Canada",
+          "bio": [
+            "Joseph Plourde was born 1 Sep 1803 · Kamouraska, Kamouraska, Bas-Saint-Laurent, Québec, Canada and died 20 Jun 1861 · St-François-de-Madawaska, Madawaska, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707995) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "rose-rosalie-delima-cote"
+        },
+        "rose-rosalie-delima-cote": {
+          "id": "rose-rosalie-delima-cote",
+          "name": "Rose \"Rosalie\" Delima Côté",
+          "shortName": "Rose \"Rosalie\" Delima Côté",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1804 – 1880",
+          "datesLine": "1804 – 1880",
+          "shortPlace": "L'Isle-Verte, Quebec",
+          "birth": "31 Aug 1804 · L'Isle-Verte, Rivière-du-Loup, Bas-St-Laurent, Québec, Canada",
+          "death": "7 Aug 1880 · St-Hilaire (Haut-Madawaska), Madawaska, New Brunswick, Canada",
+          "bio": [
+            "Rose \"Rosalie\" Delima Côté was born 31 Aug 1804 · L'Isle-Verte, Rivière-du-Loup, Bas-St-Laurent, Québec, Canada and died 7 Aug 1880 · St-Hilaire (Haut-Madawaska), Madawaska, New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832708000) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "joseph-plourde"
+        },
+        "chrysostome-thomas-martin": {
+          "id": "chrysostome-thomas-martin",
+          "name": "Chrysostome Thomas Martin",
+          "shortName": "Chrysostome Thomas Martin",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1794 – 1861",
+          "datesLine": "1794 – 1861",
+          "shortPlace": "Saint-Basile, NB",
+          "birth": "27 Jul 1794 · Saint-Basile, Madawaska, New Brunswick, Canada",
+          "death": "1 Apr 1861 · Frenchville, Aroostook, Maine, USA",
+          "bio": [
+            "Chrysostome Thomas Martin was born 27 Jul 1794 · Saint-Basile, Madawaska, New Brunswick, Canada and died 1 Apr 1861 · Frenchville, Aroostook, Maine, USA."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707157) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-luce-cyr"
+        },
+        "marie-luce-cyr": {
+          "id": "marie-luce-cyr",
+          "name": "Marie-Luce “Louise” Cyr",
+          "shortName": "Marie-Luce Cyr",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1798 – 1870",
+          "datesLine": "1798 – 1870",
+          "shortPlace": "St-Basile, Madawaska, NB",
+          "birth": "25 August 1798 · St-Basile de Madawaska, New Brunswick, Canada",
+          "death": "4 May 1870 · Frenchville, Aroostook, Maine, USA",
+          "bio": [
+            "Born 25 August 1798 at Saint-Basile, Madawaska, New Brunswick, daughter of Jean-Baptiste Cyr and Marguerite-Geneviève Violette. Married Chrysostome-Thomas Martin at Saint-Basile in November 1816.",
+            "Direct great-granddaughter of Jean-Baptiste “dit Croc” Cyr (1708–1785) and Marguerite Cormier (1718–1792) of Beaubassin, Acadia—making her a second cousin of Kelsey’s ancestor François Cyr (1802–1876)."
+          ],
+          "sources": [
+            "Saint-Basile parish register (baptism 29 Jun 1799, marriage Nov 1816; Drouin Collection)",
+            "NosOrigines & WikiTree Cyr-530 · Beaubassin Acadian lineage"
+          ],
+          "spouseId": "chrysostome-thomas-martin"
+        },
+        "joseph-albert": {
+          "id": "joseph-albert",
+          "name": "Joseph Albert",
+          "shortName": "Joseph Albert",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1788 – 1877",
+          "datesLine": "1788 – 1877",
+          "shortPlace": "Kamouraska, Quebec",
+          "birth": "8 Feb 1788 · Kamouraska, Région du Bas-Saint-Laurent, Québec, Canada",
+          "death": "28 Dec 1877 · Saint-Hilaire, comté de Madawaska, Nouveau-Brunswick, Canada",
+          "bio": [
+            "Joseph Albert was born 8 Feb 1788 · Kamouraska, Région du Bas-Saint-Laurent, Québec, Canada and died 28 Dec 1877 · Saint-Hilaire, comté de Madawaska, Nouveau-Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707181) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "marie-demerise-migner-dit-lagasse"
+        },
+        "marie-demerise-migner-dit-lagasse": {
+          "id": "marie-demerise-migner-dit-lagasse",
+          "name": "Marie Démerise Migner dit Lagassé",
+          "shortName": "Marie Démerise Migner",
+          "generationLabel": "4× Great-grandparents",
+          "relationLabel": "4× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "hint",
+          "years": "1799 – 1840",
+          "datesLine": "1799 – 1840",
+          "shortPlace": "St. Louis, Quebec",
+          "birth": "2 Jul 1799 · St. Louis, Kamouraska, Quebec, Canada",
+          "death": "30 Dec 1840 · St. Basile, Madawaska Cty. New Brunswick, Canada",
+          "bio": [
+            "Marie Démerise Migner dit Lagassé was born 2 Jul 1799 · St. Louis, Kamouraska, Quebec, Canada and died 30 Dec 1840 · St. Basile, Madawaska Cty. New Brunswick, Canada."
+          ],
+          "sources": [
+            "Ancestry family tree hint (Person ID 222832707901) — awaiting primary vital-record verification."
+          ],
+          "spouseId": "joseph-albert"
         }
       }
     }

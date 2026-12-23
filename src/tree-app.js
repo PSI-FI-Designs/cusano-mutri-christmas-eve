@@ -1,19 +1,220 @@
 /**
  * Shared interactive pedigree tree & detail panel controller.
+ * Supports collapsible deeper generations (+N pills), Expand All / Collapse to 4 Gen,
+ * zoom / Fit controls, and auto-expanding paths when jumping from History or Detail cards.
  */
 export function initFamilyTree(config) {
   const tabsEl = document.getElementById("branch-tabs");
   const treeTitleEl = document.getElementById("tree-branch-title");
+  const treeBarEl = document.querySelector(".tree-bar");
+  const treeScrollEl = document.querySelector(".tree-scroll");
   const treeCanvasEl = document.getElementById("tree-canvas");
   const detailEl = document.getElementById("detail-window");
   const historyEl = document.getElementById("history-section");
 
+  const DEFAULT_VISIBLE_DEPTH = 3; // 0: root, 1: parents, 2: grandparents, 3: great-grandparents (4 generations)
   const urlBranch = new URLSearchParams(window.location.search).get("branch");
   let activeBranchKey = urlBranch && config.branches[urlBranch] ? urlBranch : config.defaultBranch;
   let selectedId = null;
 
+  // Per-branch UI state
+  const expandedByBranch = {};
+  let zoom = 1;
+  let naturalWidth = 0;
+  let naturalHeight = 0;
+
+  // Inject toolbar controls into .tree-bar once
+  let expandAllBtn = null;
+  let zoomOutBtn = null;
+  let zoomFitBtn = null;
+  let zoomInBtn = null;
+  let zoomLabelEl = null;
+
+  function ensureToolbar() {
+    if (!treeBarEl || treeBarEl.querySelector(".tree-controls")) return;
+    const controls = document.createElement("div");
+    controls.className = "tree-controls";
+
+    expandAllBtn = document.createElement("button");
+    expandAllBtn.type = "button";
+    expandAllBtn.className = "t-btn t-btn-expand";
+    expandAllBtn.id = "btn-expand-toggle";
+    expandAllBtn.addEventListener("click", () => {
+      const branch = getBranch();
+      const exp = getExpandedSet();
+      const expandableIds = getAllExpandableIds(branch);
+      const allExpanded = expandableIds.length > 0 && expandableIds.every((id) => exp.has(id));
+      exp.clear();
+      if (!allExpanded) {
+        expandableIds.forEach((id) => exp.add(id));
+      }
+      renderTree();
+      applyZoom(zoom);
+    });
+
+    const zoomGroup = document.createElement("div");
+    zoomGroup.className = "zoom-group";
+    zoomGroup.setAttribute("role", "group");
+    zoomGroup.setAttribute("aria-label", "Tree zoom controls");
+
+    zoomOutBtn = document.createElement("button");
+    zoomOutBtn.type = "button";
+    zoomOutBtn.className = "t-btn t-btn-zoom";
+    zoomOutBtn.id = "btn-zoom-out";
+    zoomOutBtn.setAttribute("aria-label", "Zoom out");
+    zoomOutBtn.textContent = "−";
+    zoomOutBtn.addEventListener("click", () => applyZoom(clampZoom(zoom - 0.15)));
+
+    zoomFitBtn = document.createElement("button");
+    zoomFitBtn.type = "button";
+    zoomFitBtn.className = "t-btn t-btn-fit";
+    zoomFitBtn.id = "btn-zoom-fit";
+    zoomFitBtn.textContent = "Fit";
+    zoomFitBtn.addEventListener("click", () => fitTreeToViewport());
+
+    zoomInBtn = document.createElement("button");
+    zoomInBtn.type = "button";
+    zoomInBtn.className = "t-btn t-btn-zoom";
+    zoomInBtn.id = "btn-zoom-in";
+    zoomInBtn.setAttribute("aria-label", "Zoom in");
+    zoomInBtn.textContent = "+";
+    zoomInBtn.addEventListener("click", () => applyZoom(clampZoom(zoom + 0.15)));
+
+    zoomLabelEl = document.createElement("span");
+    zoomLabelEl.className = "zoom-readout";
+    zoomLabelEl.textContent = "100%";
+
+    zoomGroup.appendChild(zoomOutBtn);
+    zoomGroup.appendChild(zoomFitBtn);
+    zoomGroup.appendChild(zoomInBtn);
+    zoomGroup.appendChild(zoomLabelEl);
+
+    controls.appendChild(expandAllBtn);
+    controls.appendChild(zoomGroup);
+    treeBarEl.appendChild(controls);
+  }
+
   function getBranch() {
     return config.branches[activeBranchKey];
+  }
+
+  function getExpandedSet() {
+    if (!expandedByBranch[activeBranchKey]) {
+      expandedByBranch[activeBranchKey] = new Set();
+    }
+    return expandedByBranch[activeBranchKey];
+  }
+
+  function clampZoom(z) {
+    return Math.round(Math.max(0.45, Math.min(1.35, z)) * 100) / 100;
+  }
+
+  function countAncestors(personId, peopleMap, seen = new Set()) {
+    const person = peopleMap[personId];
+    if (!person) return 0;
+    let total = 0;
+    [person.fatherId, person.motherId].forEach((pid) => {
+      if (pid && peopleMap[pid] && !seen.has(pid)) {
+        seen.add(pid);
+        total += 1 + countAncestors(pid, peopleMap, seen);
+      }
+    });
+    return total;
+  }
+
+  function getAllExpandableIds(branch) {
+    const ids = [];
+    function walk(id, depth) {
+      const p = branch.people[id];
+      if (!p) return;
+      const pids = [p.fatherId, p.motherId].filter((x) => x && branch.people[x]);
+      if (depth >= DEFAULT_VISIBLE_DEPTH && pids.length > 0) {
+        ids.push(id);
+      }
+      pids.forEach((pid) => walk(pid, depth + 1));
+    }
+    walk(branch.rootId, 0);
+    return ids;
+  }
+
+  function findPathToPerson(branch, targetId) {
+    const path = [];
+    function dfs(id) {
+      const p = branch.people[id];
+      if (!p) return false;
+      path.push(id);
+      if (id === targetId) return true;
+      const pids = [p.fatherId, p.motherId].filter((x) => x && branch.people[x]);
+      for (const pid of pids) {
+        if (dfs(pid)) return true;
+      }
+      path.pop();
+      return false;
+    }
+    dfs(branch.rootId);
+    return path;
+  }
+
+  function ensurePersonVisible(id) {
+    const branch = getBranch();
+    const path = findPathToPerson(branch, id);
+    if (!path.length) return false;
+    const exp = getExpandedSet();
+    let changed = false;
+    // Any ancestor along the path at depth >= DEFAULT_VISIBLE_DEPTH before targetId must be expanded
+    for (let i = DEFAULT_VISIBLE_DEPTH; i < path.length - 1; i++) {
+      if (!exp.has(path[i])) {
+        exp.add(path[i]);
+        changed = true;
+      }
+    }
+    return changed;
+  }
+
+  function updateExpandAllButton() {
+    if (!expandAllBtn) return;
+    const branch = getBranch();
+    const expandableIds = getAllExpandableIds(branch);
+    if (!expandableIds.length) {
+      expandAllBtn.hidden = true;
+      return;
+    }
+    expandAllBtn.hidden = false;
+    const exp = getExpandedSet();
+    const allExpanded = expandableIds.every((id) => exp.has(id));
+    expandAllBtn.textContent = allExpanded ? "Collapse to 4 Gen" : "Expand All";
+    expandAllBtn.setAttribute("aria-pressed", allExpanded ? "true" : "false");
+  }
+
+  function measureNaturalSize() {
+    const rootWrap = treeCanvasEl.querySelector(".pedigree-root");
+    if (!rootWrap) return;
+    const prevTransform = rootWrap.style.transform;
+    rootWrap.style.transform = "scale(1)";
+    naturalWidth = rootWrap.scrollWidth || rootWrap.offsetWidth;
+    naturalHeight = rootWrap.scrollHeight || rootWrap.offsetHeight;
+    rootWrap.style.transform = prevTransform;
+  }
+
+  function applyZoom(nextZoom) {
+    zoom = clampZoom(nextZoom);
+    const stage = treeCanvasEl.querySelector(".tree-zoom-stage");
+    const rootWrap = treeCanvasEl.querySelector(".pedigree-root");
+    if (!stage || !rootWrap) return;
+    if (!naturalWidth || !naturalHeight) measureNaturalSize();
+    rootWrap.style.transform = "scale(" + zoom + ")";
+    stage.style.width = Math.ceil(naturalWidth * zoom) + "px";
+    stage.style.height = Math.ceil(naturalHeight * zoom) + "px";
+    if (zoomLabelEl) zoomLabelEl.textContent = Math.round(zoom * 100) + "%";
+  }
+
+  function fitTreeToViewport() {
+    measureNaturalSize();
+    if (!treeScrollEl || !naturalWidth) return;
+    const availW = Math.max(260, treeScrollEl.clientWidth - 40);
+    const fitZ = clampZoom(Math.min(1, availW / naturalWidth));
+    applyZoom(fitZ);
+    treeScrollEl.scrollLeft = 0;
   }
 
   function renderTabs() {
@@ -29,10 +230,17 @@ export function initFamilyTree(config) {
         if (key === activeBranchKey) return;
         activeBranchKey = key;
         selectedId = branch.defaultSelectedId;
+        zoom = 1;
         renderAll();
       });
       tabsEl.appendChild(btn);
     });
+  }
+
+  function dotClassFor(person) {
+    if (person.confidence === "verified") return { cls: "dot-verified", title: "Verified record" };
+    if (person.confidence === "hint") return { cls: "dot-hint", title: "Ancestry tree hint" };
+    return { cls: "dot-published", title: "Published / cemetery record" };
   }
 
   function createPersonCard(person, isRoot) {
@@ -60,9 +268,10 @@ export function initFamilyTree(config) {
       badges.appendChild(mil);
     }
     if (!person.living) {
+      const d = dotClassFor(person);
       const dot = document.createElement("span");
-      dot.className = "dot " + (person.confidence === "verified" ? "dot-verified" : "dot-published");
-      dot.title = person.confidence === "verified" ? "Verified record" : "Published / cemetery record";
+      dot.className = "dot " + d.cls;
+      dot.title = d.title;
       badges.appendChild(dot);
     }
     top.appendChild(badges);
@@ -104,26 +313,61 @@ export function initFamilyTree(config) {
     return btn;
   }
 
-  function buildBranchNode(personId, peopleMap, isRoot = false) {
+  function buildBranchNode(personId, peopleMap, depth = 0) {
     const person = peopleMap[personId];
     if (!person) return null;
 
     const parentIds = [person.fatherId, person.motherId].filter((id) => id && peopleMap[id]);
+    const hasParents = parentIds.length > 0;
+    const exp = getExpandedSet();
+    const isCollapsibleDepth = depth >= DEFAULT_VISIBLE_DEPTH && hasParents;
+    const isExpanded = !isCollapsibleDepth || exp.has(personId);
+    const showParents = hasParents && isExpanded;
+
     const wrapper = document.createElement("div");
-    wrapper.className = "pedigree-branch" + (parentIds.length ? " has-parents" : "");
+    wrapper.className = "pedigree-branch" + (showParents ? " has-parents" : "");
 
     const nodeCol = document.createElement("div");
     nodeCol.className = "pedigree-node-col";
-    nodeCol.appendChild(createPersonCard(person, isRoot));
+
+    const cardWrap = document.createElement("div");
+    cardWrap.className = "p-card-wrap";
+    cardWrap.appendChild(createPersonCard(person, depth === 0));
+
+    if (isCollapsibleDepth) {
+      const hiddenCount = countAncestors(personId, peopleMap);
+      const pill = document.createElement("button");
+      pill.type = "button";
+      pill.className = "expand-pill" + (isExpanded ? " is-open" : "");
+      pill.dataset.expandId = personId;
+      pill.setAttribute("aria-expanded", isExpanded ? "true" : "false");
+      pill.title = isExpanded
+        ? "Collapse earlier ancestors of " + person.name
+        : "Expand " + hiddenCount + " earlier ancestor" + (hiddenCount === 1 ? "" : "s") + " of " + person.name;
+      pill.textContent = isExpanded ? "−" : "+" + hiddenCount;
+      pill.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        if (exp.has(personId)) {
+          exp.delete(personId);
+        } else {
+          exp.add(personId);
+        }
+        renderTree();
+        applyZoom(zoom);
+      });
+      cardWrap.appendChild(pill);
+    }
+
+    nodeCol.appendChild(cardWrap);
     wrapper.appendChild(nodeCol);
 
-    if (parentIds.length) {
+    if (showParents) {
       const parentsCol = document.createElement("div");
       parentsCol.className = "pedigree-parents";
       parentIds.forEach((pid) => {
         const row = document.createElement("div");
         row.className = "pedigree-parent-row";
-        const sub = buildBranchNode(pid, peopleMap, false);
+        const sub = buildBranchNode(pid, peopleMap, depth + 1);
         if (sub) row.appendChild(sub);
         parentsCol.appendChild(row);
       });
@@ -142,21 +386,37 @@ export function initFamilyTree(config) {
   }
 
   function renderTree() {
+    ensureToolbar();
     const branch = getBranch();
     treeTitleEl.textContent = branch.treeTitle;
     treeCanvasEl.innerHTML = "";
+
+    const stage = document.createElement("div");
+    stage.className = "tree-zoom-stage";
+
     const rootWrap = document.createElement("div");
     rootWrap.className = "pedigree-root";
-    const built = buildBranchNode(branch.rootId, branch.people, true);
+    const built = buildBranchNode(branch.rootId, branch.people, 0);
     if (built) rootWrap.appendChild(built);
-    treeCanvasEl.appendChild(rootWrap);
+
+    stage.appendChild(rootWrap);
+    treeCanvasEl.appendChild(stage);
+
+    naturalWidth = 0;
+    naturalHeight = 0;
+    updateExpandAllButton();
+    applyZoom(zoom);
   }
 
   function selectPersonById(id) {
     const branch = getBranch();
     if (!branch.people[id]) return;
     selectedId = id;
-    updateSelectionUI();
+    if (ensurePersonVisible(id)) {
+      renderTree();
+    } else {
+      updateSelectionUI();
+    }
     renderDetail();
     const card = treeCanvasEl.querySelector('[data-person-id="' + id + '"]');
     if (card) {
@@ -174,6 +434,8 @@ export function initFamilyTree(config) {
       badgesHtml.push('<span class="badge badge-living">Living family · Names only</span>');
     } else if (person.confidence === "verified") {
       badgesHtml.push('<span class="badge badge-verified">Verified record</span>');
+    } else if (person.confidence === "hint") {
+      badgesHtml.push('<span class="badge badge-hint">Ancestry tree hint</span>');
     } else {
       badgesHtml.push('<span class="badge badge-published">Published / cemetery record</span>');
     }
@@ -200,52 +462,47 @@ export function initFamilyTree(config) {
     if (person.motherId && branch.people[person.motherId]) {
       relButtons.push({ label: "Mother: " + branch.people[person.motherId].name, id: person.motherId });
     }
-    // Find child in this branch
     Object.values(branch.people).forEach((cand) => {
       if (cand.fatherId === person.id || cand.motherId === person.id) {
         relButtons.push({ label: "Child: " + cand.name, id: cand.id });
       }
     });
 
-    const bioParas = (person.bio || []).map((p) => "<p>" + escapeHtml(p) + "</p>").join("");
+    const bioParas = (person.bio || [])
+      .map((p) => "<p>" + escapeHtml(p) + "</p>")
+      .join("");
 
-    const calloutHtml = person.highlight
-      ? '<div class="detail-callout"><p class="detail-callout-label">' +
-        escapeHtml(person.highlight.label) +
-        "</p><p>" +
-        escapeHtml(person.highlight.text) +
-        "</p>" +
-        (person.highlight.link
-          ? '<a class="detail-link-btn" href="' +
-            escapeHtml(person.highlight.link.href) +
-            '">' +
-            escapeHtml(person.highlight.link.label) +
-            "</a>"
-          : "") +
-        "</div>"
+    const calloutHtml = person.callout
+      ? '<div class="callout"><div class="callout-text">' +
+        escapeHtml(person.callout.text) +
+        '</div><a class="callout-link" href="' +
+        escapeHtml(person.callout.href) +
+        '">' +
+        escapeHtml(person.callout.label) +
+        "</a></div>"
       : "";
 
     const factsHtml = facts.length
-      ? '<div class="fact-box"><h3>Key details</h3><ul class="fact-list">' +
+      ? '<dl class="facts">' +
         facts
           .map(
             (f) =>
-              '<li><span class="fact-k">' +
+              '<div class="fact-row"><dt>' +
               escapeHtml(f.k) +
-              '</span><span class="fact-v">' +
+              "</dt><dd>" +
               escapeHtml(f.v) +
-              "</span></li>"
+              "</dd></div>"
           )
           .join("") +
-        "</ul></div>"
+        "</dl>"
       : "";
 
     const relHtml = relButtons.length
-      ? '<div class="fact-box"><h3>Family connections</h3><div class="rel-links">' +
+      ? '<div class="rel-box"><p class="rel-label">Connected on this tree</p><div class="rel-pills">' +
         relButtons
           .map(
             (r) =>
-              '<button type="button" class="rel-btn" data-jump-id="' +
+              '<button type="button" class="rel-pill" data-jump-id="' +
               escapeHtml(r.id) +
               '">' +
               escapeHtml(r.label) +
@@ -302,26 +559,27 @@ export function initFamilyTree(config) {
     verified: { label: "Verified record", cls: "hist-badge-verified" },
     county: { label: "County history", cls: "hist-badge-county" },
     published: { label: "Published history", cls: "hist-badge-county" },
-    tradition: { label: "Family tradition", cls: "hist-badge-tradition" }
+    tradition: { label: "Family tradition", cls: "hist-badge-tradition" },
+    hint: { label: "Ancestry tree hint", cls: "hist-badge-hint" }
   };
 
   function inspectPerson(id) {
     const branch = getBranch();
     if (!branch.people[id]) return;
     selectedId = id;
-    updateSelectionUI();
+    if (ensurePersonVisible(id)) {
+      renderTree();
+    } else {
+      updateSelectionUI();
+    }
     renderDetail();
     const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     detailEl.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
     const card = treeCanvasEl.querySelector('[data-person-id="' + id + '"]');
-    if (card && card.parentElement) {
-      // Bring the selected card into the horizontally scrolling tree without moving the page.
-      const scroller = card.closest(".tree-scroll");
-      if (scroller) {
-        const c = card.getBoundingClientRect();
-        const s = scroller.getBoundingClientRect();
-        scroller.scrollLeft += c.left - s.left - (s.width - c.width) / 2;
-      }
+    if (card && treeScrollEl) {
+      const c = card.getBoundingClientRect();
+      const s = treeScrollEl.getBoundingClientRect();
+      treeScrollEl.scrollLeft += c.left - s.left - (s.width - c.width) / 2;
     }
   }
 
