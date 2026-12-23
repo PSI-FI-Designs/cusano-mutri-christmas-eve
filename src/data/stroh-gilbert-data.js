@@ -896,7 +896,7 @@ export const strohGilbertConfig = {
           ],
           "highlight": {
             "label": "Family tradition (1906 county history)",
-            "text": "According to the 1906 Wyoming Valley family sketch, Christina was visiting a friend near Lancaster on the morning of the Battle of Brandywine and helped cook and serve breakfast for General George Washington."
+            "text": "According to the 1906 Wyoming Valley family sketch, Mrs. Henry Stroh (Christina Strauss) was visiting a friend, Mrs. Mauller, near Lancaster, Pennsylvania — at whose house the battle of Brandywine was planned — and helped cook and serve breakfast for General George Washington on the morning the Battle of Brandywine was fought (September 11, 1777)."
           },
           "sources": [
             "Hayden, Hand & Jordan, Wyoming & Lackawanna Valleys, vol. II (1906), p. 395",
