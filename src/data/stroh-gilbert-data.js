@@ -1380,7 +1380,7 @@ export const strohGilbertConfig = {
     },
     "gilbert": {
       "tabLabel": "Gilbert / Ouellette",
-      "treeTitle": "Gilbert & Ouellette Ancestry · 8 Generations",
+      "treeTitle": "Gilbert & Ouellette Ancestry · 11 Generations",
       "rootId": "gilbert-siblings",
       "defaultSelectedId": "donald-gilbert",
       "historyHighlights": [
@@ -1409,12 +1409,12 @@ export const strohGilbertConfig = {
           "personLabel": "Edmond Ouellette"
         },
         {
-          "era": "1741",
-          "confidence": "published",
-          "title": "Dupuis dit Gilbert: From Bourges, France to the Beauce",
-          "text": "The Beauce “Dupuis dit Gilbert” line traces back to an immigrant from the Bourges region of France who married Marie Brunet at Sainte-Foy, near Québec City, on 13 November 1741; when the family settled in Saint-Joseph-de-Beauce, it adopted the name Gilbert. NosOrigines traces Philemon Dupuis Gilbert (1863–1937) back through Vital, Olivier, Pierre, and Charles-Joseph to this founding couple.",
-          "personId": "philemon-gilbert",
-          "personLabel": "Philemon Dupuis Gilbert"
+          "era": "1737 – 1767",
+          "confidence": "verified",
+          "title": "Exiled Salt Smuggler to Beauce Founder: Gilbert-Charles Dupuis",
+          "text": "Exiled from Berry, France as a faux-saunier (salt smuggler), Gilbert-Charles Dupuis sailed from Rochefort on 13 May 1737 aboard the King's ship Le Jason with his brother Jean. After 23 days in the Hôtel-Dieu de Québec during a shipboard smallpox outbreak, he married Marie-Angélique Brunet at Sainte-Foy (1741) and received a 1748 land grant at Saint-Joseph-de-Beauce—where his dit name became the family's Gilbert surname.",
+          "personId": "gilbert-charles-dupuis",
+          "personLabel": "Gilbert-Charles Dupuis dit Gilbert"
         },
         {
           "era": "1842",
@@ -1455,6 +1455,30 @@ export const strohGilbertConfig = {
           "text": "François-Xavier Beaulieu and Séguille Collin married at Lac-Baker, New Brunswick, near the Quebec and Maine border, in 1901. Original New Brunswick Provincial Archives birth registrations confirm 15 living children by August 1922—with a 1905–1909 index gap fitting the family memory of 18 siblings.",
           "personId": "fx-beaulieu",
           "personLabel": "François-Xavier Beaulieu"
+        },
+        {
+          "era": "1637 – 1726",
+          "confidence": "verified",
+          "title": "Louis & Jean-Baptiste Sédilot: 1637 Québec City Pioneers",
+          "text": "Born in Québec City in January 1647, Jean-Baptiste Sédilot dit Montreuil was the son of Louis Sédilot (1600–1672), who came to New France in 1637 and worked for the Company of One Hundred Associates clearing and planting land in the infant colony before receiving a 1645 Québec land grant.",
+          "personId": "jean-baptiste-sedilot-dit-montreuil",
+          "personLabel": "Jean-Baptiste Sédilot dit Montreuil"
+        },
+        {
+          "era": "1634 – 1744",
+          "confidence": "verified",
+          "title": "Robert & Jean Drouin: Oldest Preserved Marriage Contract in New France",
+          "text": "Jean Drouin (1689–1744) of Château-Richer was the grandson of Perche brickmaker Robert Drouin (1607–1685), who arrived in New France in 1634. Robert's 27 July 1636 marriage contract with Anne Cloutier—drawn up at Seigneur Robert Giffard's house in Beauport—is the oldest marriage contract preserved in Quebec's archives.",
+          "personId": "jean-drouin",
+          "personLabel": "Jean Drouin"
+        },
+        {
+          "era": "1677 – 1800",
+          "confidence": "verified",
+          "title": "Paul Boulé & Montmagny’s Shared Côte-du-Sud Roots",
+          "text": "Born at Saint-Thomas-de-Montmagny in 1677 and married to Poitiers-born Marie-Françoise Paquet at Québec in 1695, Paul Boulé is a shared ancestor connecting two separate branches of the Gilbert & Ouellette tree through his sons François Boulet (1707–1763) and Alexis Boulet (1712–1800).",
+          "personId": "paul-boule",
+          "personLabel": "Paul Boulé"
         }
       ],
       "people": {
@@ -2772,7 +2796,9 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708654) — awaiting primary vital-record verification."
           ],
-          "spouseId": "theresa-jacques"
+          "spouseId": "theresa-jacques",
+          "fatherId": "charles-joseph-dupuis-dit-gilbert",
+          "motherId": "marie-charlotte-jobin"
         },
         "theresa-jacques": {
           "id": "theresa-jacques",
@@ -2793,7 +2819,8 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708664) — awaiting primary vital-record verification."
           ],
-          "spouseId": "pierre-dupuis-dit-gilbert"
+          "spouseId": "pierre-dupuis-dit-gilbert",
+          "fatherId": "jean-baptiste-jacques"
         },
         "genevieve-vachon": {
           "id": "genevieve-vachon",
@@ -2858,7 +2885,9 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708677) — awaiting primary vital-record verification."
           ],
-          "spouseId": "marie-josephte-huard"
+          "spouseId": "marie-josephte-huard",
+          "fatherId": "francois-boulet",
+          "motherId": "marie-genevieve-bleau"
         },
         "marie-josephte-huard": {
           "id": "marie-josephte-huard",
@@ -2879,7 +2908,9 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708692) — awaiting primary vital-record verification."
           ],
-          "spouseId": "pierre-boulet"
+          "spouseId": "pierre-boulet",
+          "fatherId": "joseph-augustin-huard",
+          "motherId": "marie-josephe-poulin"
         },
         "marcelline-drouin": {
           "id": "marcelline-drouin",
@@ -2923,7 +2954,9 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708696) — awaiting primary vital-record verification."
           ],
-          "spouseId": "marie-reine-boulet-dit-bouley-boule"
+          "spouseId": "marie-reine-boulet-dit-bouley-boule",
+          "fatherId": "michel-drouin",
+          "motherId": "angelique-prevost"
         },
         "marie-reine-boulet-dit-bouley-boule": {
           "id": "marie-reine-boulet-dit-bouley-boule",
@@ -2944,7 +2977,9 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832708702) — awaiting primary vital-record verification."
           ],
-          "spouseId": "joseph-drouin"
+          "spouseId": "joseph-drouin",
+          "fatherId": "alexis-boulet",
+          "motherId": "marie-francoise-ferland"
         },
         "michel-vachon-dit-pomerleau": {
           "id": "michel-vachon-dit-pomerleau",
@@ -4265,6 +4300,699 @@ export const strohGilbertConfig = {
             "Ancestry family tree hint (Person ID 222832707901) — awaiting primary vital-record verification."
           ],
           "spouseId": "joseph-albert"
+        },
+        "charles-joseph-dupuis-dit-gilbert": {
+          "id": "charles-joseph-dupuis-dit-gilbert",
+          "name": "Charles-Joseph Dupuis dit Gilbert",
+          "shortName": "Charles-Joseph Dupuis dit Gilbert",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1742 – 1820",
+          "datesLine": "1742 – 1820",
+          "shortPlace": "Sainte-Foy → St-Joseph-de-Beauce, QC",
+          "birth": "21 September 1742 · Notre-Dame-de-Foy, Sainte-Foy, Québec, Canada",
+          "death": "3 March 1820 · Saint-Joseph-de-Beauce, Québec, Canada",
+          "bio": [
+            "Eldest son of French immigrant Gilbert-Charles Dupuis dit Gilbert and Marie-Angélique Brunet, Charles-Joseph was baptized at Sainte-Foy and grew up as his family helped pioneer Saint-Joseph-de-Beauce.",
+            "He married Marie-Charlotte Jobin and raised his family in the Beauce, passing the Dupuis dit Gilbert name to his son Pierre."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Drouin Collection) — Sainte-Foy & Saint-Joseph-de-Beauce.",
+            "WikiTree (Dupuis-188) & Ancestry Family Tree (Person ID 222832716666)."
+          ],
+          "spouseId": "marie-charlotte-jobin",
+          "fatherId": "gilbert-charles-dupuis",
+          "motherId": "marie-angelique-brunet"
+        },
+        "marie-charlotte-jobin": {
+          "id": "marie-charlotte-jobin",
+          "name": "Marie-Charlotte Jobin",
+          "shortName": "Marie-Charlotte Jobin",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1738 – 1812",
+          "datesLine": "1738 – 1812",
+          "shortPlace": "Charlesbourg → St-Joseph-de-Beauce, QC",
+          "birth": "16 November 1738 · Charlesbourg, Québec, Canada",
+          "death": "23 January 1812 · Saint-Joseph-de-Beauce, Québec, Canada",
+          "bio": [
+            "Born in Charlesbourg to Jacques-Charles Jobin and Marie-Geneviève Poulin, Marie-Charlotte Jobin married Charles-Joseph Dupuis dit Gilbert and lived out her life in Saint-Joseph-de-Beauce."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832716691) & Quebec parish records."
+          ],
+          "spouseId": "charles-joseph-dupuis-dit-gilbert",
+          "fatherId": "jacques-charles-jobin",
+          "motherId": "marie-genevieve-poulin"
+        },
+        "jean-baptiste-jacques": {
+          "id": "jean-baptiste-jacques",
+          "name": "Jean-Baptiste Jacques (Pierre-Jacques)",
+          "shortName": "Jean-Baptiste Jacques",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1738 – 1784",
+          "datesLine": "1738 – 1784",
+          "shortPlace": "Charlesbourg → St-Joseph-de-Beauce, QC",
+          "birth": "1738 · Charlesbourg, Capitale-Nationale, Québec, Canada",
+          "death": "15 July 1784 · Saint-Joseph-de-Beauce, Québec, Canada",
+          "bio": [
+            "Born in Charlesbourg as the son of Pierre Jacques and Marie-Ambroise Chalifour, Jean-Baptiste Jacques (also recorded as Pierre-Jacques) settled in Saint-Joseph-de-Beauce, where he died in 1784."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Charlesbourg & Saint-Joseph-de-Beauce).",
+            "WikiTree (Chalifoux-189) & Ancestry Family Tree (Person IDs 222832716704 / 222832716711, deduplicated)."
+          ],
+          "motherId": "marie-ambroise-chalifour"
+        },
+        "francois-boulet": {
+          "id": "francois-boulet",
+          "name": "François Boulet",
+          "shortName": "François Boulet",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1707 – 1763",
+          "datesLine": "1707 – 1763",
+          "shortPlace": "Montmagny, QC",
+          "birth": "26 July 1707 · Montmagny, Québec, Canada",
+          "death": "20 January 1763 · Montmagny, Québec, Canada",
+          "bio": [
+            "Son of Paul Boulé and Marie-Françoise Paquet, François Boulet was born and lived in Montmagny on the south shore of the St. Lawrence. He married Marie-Geneviève Bleau and was the father of Pierre Boulet."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832716749) & Quebec parish records."
+          ],
+          "spouseId": "marie-genevieve-bleau",
+          "fatherId": "paul-boule",
+          "motherId": "marie-francoise-paquet"
+        },
+        "marie-genevieve-bleau": {
+          "id": "marie-genevieve-bleau",
+          "name": "Marie-Geneviève Bleau",
+          "shortName": "Marie-Geneviève Bleau",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1722 – 1802",
+          "datesLine": "1722 – 1802",
+          "shortPlace": "Lévis → Montmagny, QC",
+          "birth": "1722 · Lévis, Québec, Canada",
+          "death": "1802 · Saint-Thomas, Montmagny, Québec, Canada",
+          "bio": [
+            "Born in Lévis in 1722, Marie-Geneviève Bleau married François Boulet and lived in Saint-Thomas-de-Montmagny until her death in 1802."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832716763) & Quebec parish records."
+          ],
+          "spouseId": "francois-boulet"
+        },
+        "joseph-augustin-huard": {
+          "id": "joseph-augustin-huard",
+          "name": "Joseph-Augustin Huard",
+          "shortName": "Joseph-Augustin Huard",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1739 – 1798",
+          "datesLine": "1739 – 1798",
+          "shortPlace": "Lauzon → St-Joseph-de-Beauce, QC",
+          "birth": "28 February 1739 · Lauzon, Lévis, Québec, Canada",
+          "death": "9 May 1798 · Saint-Joseph-de-Beauce, Québec, Canada",
+          "bio": [
+            "Born at Lauzon across the river from Québec City, Joseph-Augustin Huard moved south into the Beauce, marrying Marie-Josephe Poulin and raising his family in Saint-Joseph-de-Beauce."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person IDs 222832716778 / 222832716790, deduplicated) & Quebec parish records."
+          ],
+          "spouseId": "marie-josephe-poulin"
+        },
+        "marie-josephe-poulin": {
+          "id": "marie-josephe-poulin",
+          "name": "Marie-Josephe Poulin",
+          "shortName": "Marie-Josephe Poulin",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1756 – 1827",
+          "datesLine": "1756 – 1827",
+          "shortPlace": "St-Joseph-de-Beauce, QC",
+          "birth": "22 March 1756 · Saint-Joseph-de-Beauce, Chaudière-Appalaches, Québec, Canada",
+          "death": "22 June 1827 · Saint-Joseph-de-Beauce, Chaudière-Appalaches, Québec, Canada",
+          "bio": [
+            "Born in Saint-Joseph-de-Beauce to Marie-Marguerite Huot and her husband, Marie-Josephe Poulin married Joseph-Augustin Huard and spent her entire life in the parish."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832716805) & Quebec parish records."
+          ],
+          "spouseId": "joseph-augustin-huard",
+          "motherId": "marie-marguerite-huot"
+        },
+        "michel-drouin": {
+          "id": "michel-drouin",
+          "name": "Michel Drouin",
+          "shortName": "Michel Drouin",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1744 – 1806",
+          "datesLine": "1744 – 1806",
+          "shortPlace": "Château-Richer → St-Joseph-de-Beauce, QC",
+          "birth": "1 October 1744 · Château-Richer, Québec, Canada",
+          "death": "9 March 1806 · Saint-Joseph-de-Beauce, Québec, Canada",
+          "marriage": "4 May 1764 · Saint-Joseph-de-Beauce, Québec (Angélique Prévost)",
+          "bio": [
+            "Born in Château-Richer to Jean Drouin and Marie-Françoise Poulin, Michel Drouin was a great-grandson of 1634 New France pioneer Robert Drouin.",
+            "He married Angélique Prévost on 4 May 1764 at Saint-Joseph-de-Beauce and became the father of Joseph Drouin."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Château-Richer & Saint-Joseph-de-Beauce); Généalogie Québec (#3705, #6640).",
+            "Ancestry Family Tree (Person ID 222832716817)."
+          ],
+          "spouseId": "angelique-prevost",
+          "fatherId": "jean-drouin",
+          "motherId": "marie-francoise-poulin"
+        },
+        "angelique-prevost": {
+          "id": "angelique-prevost",
+          "name": "Angélique Prévost",
+          "shortName": "Angélique Prévost",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1746 – 1774",
+          "datesLine": "1746 – 1774",
+          "shortPlace": "St-Joseph-de-Beauce, QC",
+          "birth": "5 January 1746 (baptized 6 Jan 1746) · Saint-Joseph-de-Beauce, Québec, Canada",
+          "death": "18 June 1774 · Saint-Joseph-de-Beauce, Québec, Canada",
+          "marriage": "4 May 1764 · Saint-Joseph-de-Beauce, Québec (Michel Drouin)",
+          "bio": [
+            "Daughter of Ange-François Prévost and Marie-Françoise Maheu, Angélique Prévost was baptized 6 January 1746 at Saint-Joseph-de-Beauce—one of the parish's early native-born children.",
+            "She married Michel Drouin on 4 May 1764 and died young at age 28."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Saint-Joseph-de-Beauce); Généalogie Québec (#6640) & NosOrigines (#73014).",
+            "Ancestry Family Tree (Person ID 222832716824)."
+          ],
+          "spouseId": "michel-drouin",
+          "fatherId": "ange-francois-provost",
+          "motherId": "marie-francoise-maheu"
+        },
+        "alexis-boulet": {
+          "id": "alexis-boulet",
+          "name": "Alexis Boulet (Boulay)",
+          "shortName": "Alexis Boulet",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1712 – 1800",
+          "datesLine": "1712 – 1800",
+          "shortPlace": "Cap-St-Ignace → St-Gervais, QC",
+          "birth": "9 April 1712 · Cap-Saint-Ignace, Montmagny, Québec, Canada",
+          "death": "17 June 1800 · Saint-Gervais, Bellechasse, Québec, Canada",
+          "bio": [
+            "Born at Cap-Saint-Ignace as a son of Paul Boulé (making him a younger brother of François Boulet on another branch of this tree), Alexis Boulet married Marie-Françoise Ferland and lived to age 88 in Saint-Gervais-de-Bellechasse."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832716840) & Quebec parish records."
+          ],
+          "spouseId": "marie-francoise-ferland",
+          "fatherId": "paul-boule"
+        },
+        "marie-francoise-ferland": {
+          "id": "marie-francoise-ferland",
+          "name": "Marie-Françoise Ferland",
+          "shortName": "Marie-Françoise Ferland",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1736 – 1773",
+          "datesLine": "1736 – 1773",
+          "shortPlace": "Île d'Orléans → Lauzon, QC",
+          "birth": "13 October 1736 · Saint-Pierre, Île d'Orléans, Québec, Canada",
+          "death": "13 October 1773 · Pointe-de-Lévy, Lauzon, Québec, Canada",
+          "bio": [
+            "Daughter of François Ferland and Marie-Françoise Fortier of Île d'Orléans, Marie-Françoise Ferland married Alexis Boulet and died on her 37th birthday at Pointe-de-Lévy (Lauzon)."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832716845) & Quebec parish records."
+          ],
+          "spouseId": "alexis-boulet",
+          "fatherId": "francois-ferland",
+          "motherId": "marie-francoise-fortier"
+        },
+        "gilbert-charles-dupuis": {
+          "id": "gilbert-charles-dupuis",
+          "name": "Gilbert-Charles Dupuis dit Gilbert",
+          "shortName": "Gilbert-Charles Dupuis",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "c. 1707/1710 – 1767",
+          "datesLine": "1710 – 1767",
+          "shortPlace": "Berry, France → St-Joseph-de-Beauce, QC",
+          "birth": "7 February 1710 (or c. 1707) · Rosnay / Berry, France",
+          "death": "28 November 1767 (buried 1 Dec 1767) · Saint-Joseph-de-Beauce, Québec, Canada",
+          "marriage": "13 November 1741 · Sainte-Foy, Québec (Marie-Angélique Brunet)",
+          "bio": [
+            "Born in the Berry region of central France (recorded variously as Rosnay or Bourges, Berry), Gilbert-Charles Dupuis—also recorded as Charles Dupuis dit Gilbert or dit Bramans—was the immigrant ancestor whose dit name gave William's mother's family the Gilbert surname.",
+            "Along with his brother Jean, he was exiled from France as a faux-saunier (salt smuggler) and sailed from Rochefort on 13 May 1737 aboard the King's ship Le Jason. Struck by illness during the crossing, he was admitted to the Hôtel-Dieu de Québec on 8 August 1737 for 23 days.",
+            "After recovering, he married Marie-Angélique Brunet at Sainte-Foy on 13 November 1741 and became an early settler of Saint-Joseph-de-Beauce, receiving a formal land concession from Joseph d'Eschambault on 11 January 1748."
+          ],
+          "highlight": {
+            "label": "1737 Le Jason · Origin of the Gilbert surname",
+            "text": "Exiled from France as a faux-saunier aboard the King's ship Le Jason (1737), treated at the Hôtel-Dieu de Québec, and granted land at Saint-Joseph-de-Beauce in 1748. His dit name became the family's Gilbert surname."
+          },
+          "timeline": [
+            {
+              "year": "1737",
+              "label": "Voyage",
+              "detail": "13 May 1737 · Departed Rochefort, France aboard the King's ship Le Jason with his brother Jean Dupuy as exiled faux-sauniers (salt smugglers)."
+            },
+            {
+              "year": "1737",
+              "label": "Hospital",
+              "detail": "8 August 1737 · Admitted to the Hôtel-Dieu de Québec for 23 days during a shipboard smallpox outbreak (Registre journalier des malades, p. 1343)."
+            },
+            {
+              "year": "1741",
+              "label": "Marriage",
+              "detail": "13 November 1741 · Married Marie-Angélique Brunet at Sainte-Foy, New France."
+            },
+            {
+              "year": "1748",
+              "label": "Land Grant",
+              "detail": "11 January 1748 · Received a land concession at Saint-Joseph-de-Beauce from Joseph d'Eschambault before notary Claude Barolet."
+            }
+          ],
+          "sources": [
+            "Registre journalier des malades de l'Hôtel-Dieu de Québec (8 Aug 1737, p. 1343); Navires du Roy 1737 (Le Jason).",
+            "Quebec Catholic Parish Registers (Sainte-Foy marriage 13 Nov 1741; Saint-Joseph-de-Beauce burial 1 Dec 1767).",
+            "WikiTree (Dupuis-188), NosOrigines (#52556) & Ancestry Family Tree (Person ID 222832716977)."
+          ],
+          "spouseId": "marie-angelique-brunet"
+        },
+        "marie-angelique-brunet": {
+          "id": "marie-angelique-brunet",
+          "name": "Marie-Angélique Brunet",
+          "shortName": "Marie-Angélique Brunet",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1718 – 1775",
+          "datesLine": "1718 – 1775",
+          "shortPlace": "Sainte-Foy → St-Joseph-de-Beauce, QC",
+          "birth": "7 February 1718 · Sainte-Foy, Québec, Canada",
+          "death": "1775 · Saint-Joseph-de-Beauce, Beauce, Québec, Canada",
+          "marriage": "13 November 1741 · Sainte-Foy, Québec (Gilbert-Charles Dupuis dit Gilbert)",
+          "bio": [
+            "Daughter of Angers-born immigrant Jean-Baptiste Brunet and Marie-Angélique Sédilot dit Montreuil, Marie-Angélique Brunet married Gilbert-Charles Dupuis dit Gilbert at Sainte-Foy in 1741 and bore twelve children as the family established itself in Saint-Joseph-de-Beauce."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Sainte-Foy & Saint-Joseph-de-Beauce).",
+            "WikiTree (Dupuis-188) & Ancestry Family Tree (Person ID 222832717010)."
+          ],
+          "spouseId": "gilbert-charles-dupuis",
+          "fatherId": "jean-baptiste-brunet",
+          "motherId": "marie-angelique-sedilot-dit-montreuil"
+        },
+        "jacques-charles-jobin": {
+          "id": "jacques-charles-jobin",
+          "name": "Jacques-Charles Jobin",
+          "shortName": "Jacques-Charles Jobin",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1711 – 1805",
+          "datesLine": "1711 – 1805",
+          "shortPlace": "Charlesbourg, QC",
+          "birth": "20 September 1711 · Québec, Canada",
+          "death": "3 February 1805 · Charlesbourg, Québec, Canada",
+          "bio": [
+            "Jacques-Charles Jobin married Marie-Geneviève Poulin and lived to age 93, dying in Charlesbourg in 1805."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832717069) & Quebec parish records."
+          ],
+          "spouseId": "marie-genevieve-poulin"
+        },
+        "marie-genevieve-poulin": {
+          "id": "marie-genevieve-poulin",
+          "name": "Marie-Geneviève Poulin",
+          "shortName": "Marie-Geneviève Poulin",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1720 – 1758",
+          "datesLine": "1720 – 1758",
+          "shortPlace": "Ste-Anne-de-Beaupré → Charlesbourg, QC",
+          "birth": "11 February 1720 · Sainte-Anne-de-Beaupré, La Côte-de-Beaupré, Québec, Canada",
+          "death": "9 March 1758 · Charlesbourg, Québec, Canada",
+          "bio": [
+            "Born at Sainte-Anne-de-Beaupré on the Côte-de-Beaupré, Marie-Geneviève Poulin married Jacques-Charles Jobin and lived in Charlesbourg."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832717092) & Quebec parish records."
+          ],
+          "spouseId": "jacques-charles-jobin"
+        },
+        "marie-ambroise-chalifour": {
+          "id": "marie-ambroise-chalifour",
+          "name": "Marie-Ambroise Chalifour",
+          "shortName": "Marie-Ambroise Chalifour",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1699 – 1772",
+          "datesLine": "1699 – 1772",
+          "shortPlace": "Charlesbourg → St-Joseph-de-Beauce, QC",
+          "birth": "9 September 1699 · Bourg-Royal, Charlesbourg, Québec, Canada",
+          "death": "25 January 1772 · Saint-Joseph-de-Beauce, Québec, Canada",
+          "marriage": "12 February 1720 · Charlesbourg, Québec (Pierre Jacques)",
+          "bio": [
+            "Daughter of Pierre Chalifour and Anne Magnan, Marie-Ambroise Chalifour was baptized at Charlesbourg on 9 September 1699. She married Pierre Jacques on 12 February 1720 at Charlesbourg and was the mother of Jean-Baptiste Jacques (Pierre-Jacques), later moving to Saint-Joseph-de-Beauce."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Charlesbourg & Saint-Joseph-de-Beauce); Généalogie Québec (#7627) & WikiTree (Chalifoux-189).",
+            "Ancestry Family Tree (Person ID 222832717096)."
+          ]
+        },
+        "paul-boule": {
+          "id": "paul-boule",
+          "name": "Paul Boulé",
+          "shortName": "Paul Boulé",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1677 – abt. 1736",
+          "datesLine": "1677 – c. 1736",
+          "shortPlace": "Montmagny, QC",
+          "birth": "21 August 1677 · Saint-Thomas-de-Montmagny, Montmagny, Québec, Canada",
+          "death": "About 1736 · Québec, Canada",
+          "marriage": "25 April 1695 · Québec, Canada (Marie-Françoise Paquet)",
+          "bio": [
+            "Born in Saint-Thomas-de-Montmagny in 1677, Paul Boulé married Poitiers-born Marie-Françoise Paquet at Québec on 25 April 1695 and lived in the Seigneurie de Bellechasse / Montmagny region.",
+            "Paul Boulé is a shared ancestor appearing on two separate branches of this tree—as the father of both François Boulet (1707–1763) and Alexis Boulet (1712–1800)."
+          ],
+          "highlight": {
+            "label": "Shared Côte-du-Sud ancestor",
+            "text": "Father of both François Boulet (1707–1763) and Alexis Boulet (1712–1800), linking two branches of the Gilbert & Ouellette tree back to early Montmagny."
+          },
+          "sources": [
+            "Quebec Catholic Parish Registers (Québec marriage 25 Apr 1695; Montmagny); Généalogie Québec (#65599) & NosOrigines (#10227).",
+            "Ancestry Family Tree (Person IDs 222832717149 / 222832717291, deduplicated)."
+          ],
+          "spouseId": "marie-francoise-paquet"
+        },
+        "marie-francoise-paquet": {
+          "id": "marie-francoise-paquet",
+          "name": "Marie-Françoise Paquet",
+          "shortName": "Marie-Françoise Paquet",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1678 – 1765",
+          "datesLine": "1678 – 1765",
+          "shortPlace": "Poitiers, France → St-Henri-de-Lauzon, QC",
+          "birth": "7 February 1678 · Poitiers, Vienne, Poitou, France",
+          "death": "18 March 1765 · Saint-Henri-de-Lauzon, Lévis, Québec, Canada",
+          "marriage": "25 April 1695 · Québec, Canada (Paul Boulé)",
+          "bio": [
+            "Born in Poitiers in the Poitou region of France, Marie-Françoise Paquet immigrated to New France and married Paul Boulé at Québec on 25 April 1695. She lived to age 87, dying at Saint-Henri-de-Lauzon in 1765."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Québec & Saint-Henri-de-Lauzon); NosOrigines (#10227).",
+            "Ancestry Family Tree (Person ID 222832717199)."
+          ],
+          "spouseId": "paul-boule"
+        },
+        "marie-marguerite-huot": {
+          "id": "marie-marguerite-huot",
+          "name": "Marie-Marguerite Huot",
+          "shortName": "Marie-Marguerite Huot",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1723 – 1777",
+          "datesLine": "1723 – 1777",
+          "shortPlace": "L'Ange-Gardien → St-Joseph-de-Beauce, QC",
+          "birth": "27 February 1723 · L'Ange-Gardien, Montmorency, Québec, Canada",
+          "death": "7 February 1777 · Saint-Joseph-de-Beauce, Beauce, Québec, Canada",
+          "bio": [
+            "Born at L'Ange-Gardien on the Côte-de-Beaupré, Marie-Marguerite Huot moved south to Saint-Joseph-de-Beauce, where her daughter Marie-Josephe Poulin was born in 1756."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832717226) & Quebec parish records."
+          ]
+        },
+        "jean-drouin": {
+          "id": "jean-drouin",
+          "name": "Jean Drouin",
+          "shortName": "Jean Drouin",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1689 – 1744",
+          "datesLine": "1689 – 1744",
+          "shortPlace": "Château-Richer, QC",
+          "birth": "8 June 1689 (baptized 9 Jun 1689) · La-Visitation-de-Notre-Dame, Château-Richer, Québec, Canada",
+          "death": "Buried 9 March 1744 · Château-Richer, Montmorency, Québec, Canada",
+          "marriage": "3 February 1723 · Château-Richer, Québec (Marie-Françoise Poulin)",
+          "bio": [
+            "Son of Étienne Drouin and Catherine Loignon, Jean Drouin was baptized at Château-Richer in 1689 and married Marie-Françoise Poulin there on 3 February 1723.",
+            "He was a grandson of Robert Drouin (1607–1685), the brickmaker from Le Pin-la-Garenne in Perche who came to New France in 1634 and whose 27 July 1636 marriage contract is the oldest preserved marriage contract in Quebec's archives."
+          ],
+          "highlight": {
+            "label": "Grandson of 1634 pioneer Robert Drouin",
+            "text": "Direct grandson of Perche brickmaker Robert Drouin (1607–1685), whose 27 July 1636 marriage contract is the oldest preserved in New France's archives."
+          },
+          "sources": [
+            "Quebec Catholic Parish Registers (La-Visitation-de-Notre-Dame, Château-Richer); Généalogie Québec (#3705).",
+            "Perche-Québec (Robert Drouin 1607–1685) & Ancestry Family Tree (Person ID 222832717250)."
+          ],
+          "spouseId": "marie-francoise-poulin"
+        },
+        "marie-francoise-poulin": {
+          "id": "marie-francoise-poulin",
+          "name": "Marie-Françoise Poulin",
+          "shortName": "Marie-Françoise Poulin",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1707 – 1793",
+          "datesLine": "1707 – 1793",
+          "shortPlace": "Sainte-Anne-de-Beaupré, QC",
+          "birth": "11 May 1707 · Sainte-Anne-de-Beaupré, La Côte-de-Beaupré, Québec, Canada",
+          "death": "1793 · Québec, Canada",
+          "marriage": "3 February 1723 · Château-Richer, Québec (Jean Drouin)",
+          "bio": [
+            "Daughter of Martin Poulin and Jeanne Baret, Marie-Françoise Poulin was born at Sainte-Anne-de-Beaupré and married Jean Drouin at Château-Richer on 3 February 1723, raising eleven children including Michel Drouin."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Château-Richer); Généalogie Québec (#3705).",
+            "Ancestry Family Tree (Person ID 222832717272)."
+          ],
+          "spouseId": "jean-drouin"
+        },
+        "ange-francois-provost": {
+          "id": "ange-francois-provost",
+          "name": "Ange-François Prévost (Provost)",
+          "shortName": "Ange-François Prévost",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1718 – 1760",
+          "datesLine": "1718 – 1760",
+          "shortPlace": "Beauport → St-Joseph-de-Beauce, QC",
+          "birth": "30 April 1718 · Beauport, Québec, Canada",
+          "death": "23 April 1760 · Saint-Joseph-de-Beauce, Québec, Canada",
+          "bio": [
+            "Son of Marie-Geneviève Sédilot dit Montreuil, Ange-François Prévost was born in Beauport in 1718, married Marie-Françoise Maheu, and settled in Saint-Joseph-de-Beauce, where their daughter Angélique was baptized in January 1746."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Beauport & Saint-Joseph-de-Beauce); Généalogie Québec (#6640).",
+            "Ancestry Family Tree (Person ID 222832717304)."
+          ],
+          "spouseId": "marie-francoise-maheu",
+          "motherId": "marie-genevieve-sedilot-dit-montreuil"
+        },
+        "marie-francoise-maheu": {
+          "id": "marie-francoise-maheu",
+          "name": "Marie-Françoise Maheu",
+          "shortName": "Marie-Françoise Maheu",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1723 – 1770",
+          "datesLine": "1723 – 1770",
+          "shortPlace": "Beauport → St-Joseph-de-Beauce, QC",
+          "birth": "7 April 1723 · Beauport, Québec, Canada",
+          "death": "28 January 1770 · Saint-Joseph-de-Beauce, Québec, Canada",
+          "bio": [
+            "Born in Beauport in 1723, Marie-Françoise Maheu married Ange-François Prévost and settled with him in Saint-Joseph-de-Beauce, where she died in 1770."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Beauport & Saint-Joseph-de-Beauce); Généalogie Québec (#6640).",
+            "Ancestry Family Tree (Person ID 222832717425)."
+          ],
+          "spouseId": "ange-francois-provost"
+        },
+        "francois-ferland": {
+          "id": "francois-ferland",
+          "name": "François Ferland",
+          "shortName": "François Ferland",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1712 – 1793",
+          "datesLine": "1712 – 1793",
+          "shortPlace": "Île d'Orléans → St-Henri-de-Lauzon, QC",
+          "birth": "21 May 1712 · Île d'Orléans, Québec, Canada",
+          "death": "18 April 1793 · Saint-Henri-de-Lauzon, Lévis, Québec, Canada",
+          "bio": [
+            "Born on Île d'Orléans in 1712, François Ferland married Marie-Françoise Fortier and later lived on the south shore at Saint-Henri-de-Lauzon, dying at age 80."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832717325) & Quebec parish records."
+          ],
+          "spouseId": "marie-francoise-fortier"
+        },
+        "marie-francoise-fortier": {
+          "id": "marie-francoise-fortier",
+          "name": "Marie-Françoise Fortier",
+          "shortName": "Marie-Françoise Fortier",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1719 – 1746",
+          "datesLine": "1719 – 1746",
+          "shortPlace": "St-Laurent, Île d'Orléans, QC",
+          "birth": "3 May 1719 · Saint-Laurent, Île d'Orléans, Montmorency, Québec, Canada",
+          "death": "14 May 1746 · Saint-Laurent, Île d'Orléans, Montmorency, Québec, Canada",
+          "bio": [
+            "Born at Saint-Laurent on Île d'Orléans, Marie-Françoise Fortier married François Ferland and died young at age 27 on the island."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832717365) & Quebec parish records."
+          ],
+          "spouseId": "francois-ferland"
+        },
+        "jean-baptiste-brunet": {
+          "id": "jean-baptiste-brunet",
+          "name": "Jean-Baptiste Brunet",
+          "shortName": "Jean-Baptiste Brunet",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1682 – 1747",
+          "datesLine": "1682 – 1747",
+          "shortPlace": "Angers, France → Sainte-Foy, QC",
+          "birth": "9 July 1682 · Angers, Maine-et-Loire, Anjou, France",
+          "death": "9 November 1747 · Sainte-Foy, Québec, Canada",
+          "bio": [
+            "Born in Angers in the Anjou region of western France, Jean-Baptiste Brunet immigrated to New France, married Québec-born Marie-Angélique Sédilot dit Montreuil, and settled at Sainte-Foy."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Sainte-Foy) & Ancestry Family Tree (Person ID 222832717041)."
+          ],
+          "spouseId": "marie-angelique-sedilot-dit-montreuil"
+        },
+        "marie-angelique-sedilot-dit-montreuil": {
+          "id": "marie-angelique-sedilot-dit-montreuil",
+          "name": "Marie-Angélique Sédilot dit Montreuil",
+          "shortName": "Marie-Angélique Sédilot",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1697 – 1779",
+          "datesLine": "1697 – 1779",
+          "shortPlace": "Québec City, QC",
+          "birth": "23 July 1697 · Québec City, New France (Québec, Canada)",
+          "death": "19 August 1779 · Québec, Québec, Canada",
+          "bio": [
+            "Born in Québec City in 1697, Marie-Angélique Sédilot dit Montreuil married Angers-born Jean-Baptiste Brunet and lived to age 82 in the Québec region."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Québec & Sainte-Foy) & Ancestry Family Tree (Person ID 222832717060)."
+          ],
+          "spouseId": "jean-baptiste-brunet"
+        },
+        "marie-genevieve-sedilot-dit-montreuil": {
+          "id": "marie-genevieve-sedilot-dit-montreuil",
+          "name": "Marie-Geneviève Sédilot dit Montreuil",
+          "shortName": "Marie-Geneviève Sédilot",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1685 – 1749",
+          "datesLine": "1685 – 1749",
+          "shortPlace": "Québec → Sainte-Foy, QC",
+          "birth": "25 August 1685 · Québec, Capitale-Nationale, Québec, Canada",
+          "death": "16 December 1749 · Sainte-Foy, Québec, Canada",
+          "bio": [
+            "Daughter of Québec-born pioneer Jean-Baptiste Sédilot dit Montreuil, Marie-Geneviève Sédilot was born in Québec in 1685, married into the Prévost family, and died at Sainte-Foy in 1749."
+          ],
+          "sources": [
+            "Quebec Catholic Parish Registers (Québec & Sainte-Foy) & Ancestry Family Tree (Person ID 222832717341)."
+          ],
+          "fatherId": "jean-baptiste-sedilot-dit-montreuil"
+        },
+        "jean-baptiste-sedilot-dit-montreuil": {
+          "id": "jean-baptiste-sedilot-dit-montreuil",
+          "name": "Jean-Baptiste Sédilot dit Montreuil",
+          "shortName": "Jean-Baptiste Sédilot",
+          "generationLabel": "8× Great-grandparents",
+          "relationLabel": "8× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "verified",
+          "years": "1647 – 1726",
+          "datesLine": "1647 – 1726",
+          "shortPlace": "Québec City, New France",
+          "birth": "27 January 1647 · Québec, New France (Québec, Canada)",
+          "death": "8 January 1726 · Québec, Québec, Canada",
+          "bio": [
+            "Born in Québec City in January 1647, Jean-Baptiste Sédilot dit Montreuil was one of the earliest native-born generation of New France.",
+            "He was the son of Louis Sédilot (1600–1672), who arrived in Québec in 1637 and worked for the Company of One Hundred Associates clearing and planting land in the infant colony before receiving his own 1645 Québec land grant."
+          ],
+          "highlight": {
+            "label": "1637 Québec City pioneer family",
+            "text": "Born in Québec in 1647 as the son of Louis Sédilot (1600–1672), a 1637 colonist employed by the Company of One Hundred Associates to clear and plant land at Québec."
+          },
+          "sources": [
+            "Quebec Catholic Parish Registers (Québec, 1647–1726); NosOrigines (#20326) & Généalogie Québec (#13038).",
+            "Ancestry Family Tree (Person ID 222832717391)."
+          ]
         }
       }
     }
