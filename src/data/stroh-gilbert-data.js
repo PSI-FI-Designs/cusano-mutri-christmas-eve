@@ -273,12 +273,14 @@ export const strohGilbertConfig = {
           "fatherId": "william-g-stroh",
           "motherId": "ellen-mcnamara",
           "bio": [
-            "Born in Pittston, Pennsylvania, Louis Stroh lived in Queens as a boy in 1900 and worked as a coal-mine car runner in Olyphant, Pennsylvania, in 1910. During World War I he served in the U.S. Navy as a Fireman 2nd Class.",
+            "Born in Pittston, Pennsylvania, Louis Stroh lived in Queens as a boy in 1900 and worked as a coal-mine car runner in Olyphant, Pennsylvania, in 1910. During World War I he enlisted in the U.S. Naval Reserve Force (U.S.N.R.F.) on 19 July 1918 at the Recruiting Station in Brooklyn, New York, as a Fireman 3rd Class, service number 194-57-19. After training at the Naval Training Station, Newport, Rhode Island, and service at the Naval Operating Base, Norfolk, Virginia, where he was advanced to Fireman 2nd Class, he served aboard USS Anniston (C-9) from September 1918 to January 1919. He was honorably discharged as a Fireman 2nd Class on 4 February 1919 at the Receiving Ship, New York.",
             "By September 1922 he was working as an electrician when he married Mae McDonnell at St. Francis de Chantal Church in Brooklyn. His 1942 WWII draft registration places him in Kingston, New York; he is buried at Long Island National Cemetery."
           ],
           "sources": [
             "NYC Marriage Certificate #10497 (3 Sep 1922, Brooklyn)",
             "1900 Queens NY & 1910 Olyphant PA U.S. Censuses",
+            "New York State Archives, Abstracts of World War I Military Service (Series B0808), Box 110: Louis Stroh, service no. 194-57-19",
+            "U.S. National Cemetery Interment Control Forms (Long Island National Cemetery, Sec. L, Site 21588)",
             "U.S. Veterans' Gravesites (Long Island National Cemetery)",
             "1942 U.S. WWII Draft Registration",
             "U.S., Social Security Applications and Claims Index, 1936-2007"
