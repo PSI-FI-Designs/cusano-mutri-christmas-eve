@@ -254,6 +254,11 @@ export const strohGilbertConfig = {
         },
         "louis-stroh": {
           "id": "louis-stroh",
+          "photo": {
+            "src": "../images/louis-stroh-family-beach.jpg",
+            "alt": "Black-and-white family photograph of Louis Stroh and his family gathered on a beach, with May (Mae) McDonnell Stroh seated in the center.",
+            "caption": "Louis Stroh and his family at the beach. Center: May (Mae) McDonnell Stroh. Behind May: William Francis Stroh I (“Billy”). Standing next to Billy (white shirt and suspenders): Louis Stroh. Seated right of May: Uncle Jackie, Billy’s brother. Seated left of May: Uncle Francis McDonnell, May’s brother, holding Aunt Marilyn in his lap. Far left (sunglasses): Aunt Blanch, Uncle Francis’s wife. Behind Aunt Blanch: Aunt Lilly. Not pictured, and possibly the one taking the photograph: Uncle Joe."
+          },
           "name": "Louis Stroh",
           "shortName": "Louis Stroh",
           "generationLabel": "Grandparents",
@@ -308,6 +313,11 @@ export const strohGilbertConfig = {
         },
         "may-mcdonnell": {
           "id": "may-mcdonnell",
+          "photo": {
+            "src": "../images/louis-stroh-family-beach.jpg",
+            "alt": "Black-and-white family photograph of Louis Stroh and his family gathered on a beach, with May (Mae) McDonnell Stroh seated in the center.",
+            "caption": "Louis Stroh and his family at the beach. Center: May (Mae) McDonnell Stroh. Behind May: William Francis Stroh I (“Billy”). Standing next to Billy (white shirt and suspenders): Louis Stroh. Seated right of May: Uncle Jackie, Billy’s brother. Seated left of May: Uncle Francis McDonnell, May’s brother, holding Aunt Marilyn in his lap. Far left (sunglasses): Aunt Blanch, Uncle Francis’s wife. Behind Aunt Blanch: Aunt Lilly. Not pictured, and possibly the one taking the photograph: Uncle Joe."
+          },
           "name": "May (Mae) McDonnell",
           "shortName": "May (Mae) McDonnell",
           "generationLabel": "Grandparents",
