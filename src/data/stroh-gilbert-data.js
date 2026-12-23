@@ -617,27 +617,40 @@ export const strohGilbertConfig = {
         },
         "frank-mcdonnell": {
           "id": "frank-mcdonnell",
-          "name": "Frank A. McDonnell",
-          "shortName": "Frank A. McDonnell",
+          "photo": {
+            "src": "../images/mcdonnell-gravestone.jpg",
+            "alt": "Gray granite McDonnell family monument. The base reads FATHER FRANK 1875–1913 and MOTHER LORETTA 1879–1933; the upper stone reads McDONNELL, with FRANCIS 1904–1957 and LORETTA.",
+            "caption": "The McDonnell family monument. Base: FATHER FRANK 1875–1913 and MOTHER LORETTA 1879–1933. Above: FRANCIS 1904–1957, their son, and their daughter Loretta. Frank and Loretta are buried at St. John the Evangelist Cemetery, Pittston."
+          },
+          "name": "Frank McDonnell",
+          "shortName": "Frank McDonnell",
           "generationLabel": "Great-grandparents",
           "relationLabel": "2× Great-grandfather",
-          "years": "c. 1875 – 1913",
-          "datesLine": "1875/1877 – 2 July 1913",
+          "years": "1875 – 1913",
+          "datesLine": "1875 – 2 July 1913",
           "shortPlace": "Pittston, PA",
-          "birth": "December 1877 · Pennsylvania",
+          "birth": "December 1877 · Pennsylvania (family monument gives 1875)",
           "death": "2 July 1913 · Pittston, Luzerne County, Pennsylvania",
           "burial": "St. John the Evangelist Cemetery, Pittston, PA",
           "occupation": "Engineer",
           "confidence": "verified",
+          "military": true,
+          "militaryBadge": "Spanish–American War · 9th PA Inf., Co. H",
           "spouseId": "loretta-callahan",
           "bio": [
-            "An engineer in Pittston, Pennsylvania, Frank A. McDonnell was the father of May (Mae) McDonnell and the namesake behind the middle name 'Francis' carried down through the Stroh line.",
-            "He appears with his wife Loretta and daughter May in the 1910 Pittston census and is buried at St. John the Evangelist Cemetery in Pittston."
+            "An engineer in Pittston, Pennsylvania, Frank McDonnell was the father of May (Mae) McDonnell and the namesake behind the middle name 'Francis' carried down through the Stroh line. The family monument gives his years as 1875–1913.",
+            "In the Spanish–American War he served as a Private in Company H, 9th Regiment Pennsylvania Volunteer Infantry. The official state roster lists him as a Pittston man already in the Pennsylvania National Guard, enrolled 27 April 1898, mustered in 11 May 1898, and mustered out with his company 29 October 1898. The regiment trained at Mt. Gretna, served in camp at Chickamauga Park, Georgia, and near Lexington, Kentucky, and did not go overseas.",
+            "His Pennsylvania Veterans Burial Card, recorded as Frank J. McDonnell, places his burial at St. John's, Pittston, with a county veteran headstone. The family tree has recorded his middle initial as A. On 5 November 1918 his widow, Loretta J. McDonnell, filed a Spanish–American War widow's pension claim (Application No. 1130906).",
+            "He appears with his wife Loretta and daughter May in the 1910 Pittston census and is buried at St. John the Evangelist Cemetery in Pittston. He died on 2 July 1913."
           ],
           "sources": [
             "1910 U.S. Census (Pittston, PA)",
             "Pennsylvania Death & Burial Records (St. John the Evangelist, 1913)",
-            "U.S., Find a Grave® Index, 1600s-Current"
+            "U.S., Find a Grave® Index, 1600s-Current",
+            "McDonnell family monument (family photograph): FATHER FRANK 1875–1913",
+            "Record of Pennsylvania Volunteers in the Spanish-American War, 1898 (PA Adjutant General, 1901), 9th Regiment, Co. H: McDONNELL, Frank, Priv.",
+            "Pennsylvania Veterans Burial Cards: McDonnell, Frank J., Pvt., Co. H, 9th Regt. P. V. I., Spanish-American War, St. Johns, Pittston, county headstone (Ancestry collection 1967, record 996892)",
+            "U.S. Veterans Administration Pension Payment Cards (NARA T288): soldier McDonnell, Frank, H. 9 Pa. Inf.; widow McDonnell, Loretta J., filed 5 Nov 1918, Application No. 1130906 (Ancestry collection 4654, record 536315)"
           ],
           "fatherId": "patrick-mcdonnell",
           "motherId": "winifred-nina-kearns",
@@ -652,26 +665,34 @@ export const strohGilbertConfig = {
         },
         "loretta-callahan": {
           "id": "loretta-callahan",
+          "photo": {
+            "src": "../images/mcdonnell-gravestone.jpg",
+            "alt": "Gray granite McDonnell family monument. The base reads FATHER FRANK 1875–1913 and MOTHER LORETTA 1879–1933; the upper stone reads McDONNELL, with FRANCIS 1904–1957 and LORETTA.",
+            "caption": "The McDonnell family monument. Base: FATHER FRANK 1875–1913 and MOTHER LORETTA 1879–1933. Above: FRANCIS 1904–1957, their son, and their daughter Loretta. Frank and Loretta are buried at St. John the Evangelist Cemetery, Pittston."
+          },
           "name": "Loretta Callahan",
           "shortName": "Loretta Callahan",
           "generationLabel": "Great-grandparents",
           "relationLabel": "2× Great-grandmother",
-          "years": "1878 – 1933",
-          "datesLine": "1878 – 16 January 1933",
+          "years": "1879 – 1933",
+          "datesLine": "1879 – 16 January 1933",
           "shortPlace": "Pittston, PA → Brooklyn, NY",
-          "birth": "21 April 1878 · Pennsylvania",
+          "birth": "21 April 1878 · Pennsylvania (family monument gives 1879)",
           "death": "16 January 1933 · Brooklyn, New York",
           "burial": "Pittston, Pennsylvania",
           "confidence": "verified",
           "spouseId": "frank-mcdonnell",
           "bio": [
             "Mother of May (Mae) McDonnell. After Frank McDonnell's death in 1913, Loretta later moved to Brooklyn, New York, where she remarried William Coyne in 1922.",
+            "Frank had served as a Private in Company H, 9th Pennsylvania Volunteer Infantry, in the Spanish–American War. On 5 November 1918 Loretta J. McDonnell filed a Spanish–American War widow's pension claim from Pennsylvania (Application No. 1130906). The family monument gives her years as 1879–1933.",
             "She passed away in Brooklyn on 16 January 1933 and was brought back to Pittston, Pennsylvania, for burial."
           ],
           "sources": [
             "1910 U.S. Census (Pittston, PA)",
             "NYC Death Record (16 Jan 1933, Brooklyn)",
-            "New York, New York, U.S., Index to Death Certificates, 1862-1948"
+            "New York, New York, U.S., Index to Death Certificates, 1862-1948",
+            "McDonnell family monument (family photograph): MOTHER LORETTA 1879–1933",
+            "U.S. Veterans Administration Pension Payment Cards (NARA T288): widow McDonnell, Loretta J., of soldier McDonnell, Frank, H. 9 Pa. Inf., filed 5 Nov 1918, Application No. 1130906 (Ancestry collection 4654, record 536315)"
           ],
           "fatherId": "frank-callahan",
           "motherId": "mary-mcnamara",
