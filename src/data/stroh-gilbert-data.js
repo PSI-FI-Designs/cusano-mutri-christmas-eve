@@ -889,6 +889,11 @@ export const strohGilbertConfig = {
           "birth": "18 November 1761 · Germany (brought to America c. 1765)",
           "death": "1850 · Luzerne County, Pennsylvania",
           "burial": "Forty Fort Cemetery, Luzerne County, PA",
+          "photo": {
+            "src": "../images/christina-strouse-gravestone.jpg",
+            "alt": "Granite monument at Forty Fort Cemetery inscribed: Christina Strouse, Wife of Henry D. Stroh, 1762-1850, Born in Germany, Came to America 1765, Erected by Stroh Family 1916.",
+            "caption": "1916 Stroh Family Monument at Forty Fort Cemetery — 'Christina Strouse, Wife of Henry D. Stroh, 1762–1850, Born in Germany, Came to America 1765.'"
+          },
           "confidence": "published",
           "spouseId": "henry-stroh",
           "bio": [

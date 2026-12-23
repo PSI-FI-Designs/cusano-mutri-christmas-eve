@@ -10,6 +10,7 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, "index.html"),
         b1: resolve(import.meta.dirname, "b1/index.html"),
+        military: resolve(import.meta.dirname, "military/index.html"),
         tree: resolve(import.meta.dirname, "tree/index.html"),
       },
     },

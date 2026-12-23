@@ -582,3 +582,9 @@ button:focus-visible {
 @media (max-width: 919px) and (min-height: 521px) {
   .top { max-width: calc(100% - 24px); }
 }
+
+.top .b1-link.current {
+  background: rgba(224, 177, 92, 0.16);
+  border-color: rgba(224, 177, 92, 0.7);
+  color: var(--ivory);
+}

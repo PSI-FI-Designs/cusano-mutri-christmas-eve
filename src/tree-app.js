@@ -872,6 +872,16 @@ export function initFamilyTree(config) {
         "</a></div>"
       : "";
 
+    const photoHtml =
+      !person.living && person.photo && person.photo.src
+        ? '<figure class="detail-photo">' +
+          '<a href="' + escapeHtml(person.photo.src) + '" target="_blank" rel="noopener">' +
+          '<img src="' + escapeHtml(person.photo.src) + '" alt="' + escapeHtml(person.photo.alt || person.name) + '" width="480" height="640" loading="lazy" decoding="async" />' +
+          "</a>" +
+          (person.photo.caption ? "<figcaption>" + escapeHtml(person.photo.caption) + "</figcaption>" : "") +
+          "</figure>"
+        : "";
+
     const factsHtml = facts.length
       ? '<dl class="facts">' +
         facts
@@ -981,6 +991,7 @@ export function initFamilyTree(config) {
       notesHtml +
       "</div>" +
       '<div class="detail-side">' +
+      photoHtml +
       factsHtml +
       relHtml +
       "</div>" +
