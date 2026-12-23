@@ -549,9 +549,20 @@ button:focus-visible {
   .card { transition: none; }
 }
 
+/* Family page pills: WWII report + Family Tree, side by side, wrapping on very narrow screens */
+.top .page-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 5px;
+}
+
 .top .b1-link {
   display: inline-block;
-  margin-top: 4px;
+  margin-top: 0;
+  white-space: nowrap;
   padding: 4px 10px;
   border-radius: 999px;
   border: 1px solid rgba(224, 177, 92, 0.4);
@@ -565,4 +576,9 @@ button:focus-visible {
 .top .b1-link:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 2px;
+}
+
+/* Let the header card grow wide enough for both pills on portrait phones and tablets */
+@media (max-width: 919px) and (min-height: 521px) {
+  .top { max-width: calc(100% - 24px); }
 }
