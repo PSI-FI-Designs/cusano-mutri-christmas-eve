@@ -1527,6 +1527,14 @@ export const strohGilbertConfig = {
           "text": "Born at Saint-Thomas-de-Montmagny in 1677 and married to Poitiers-born Marie-Françoise Paquet at Québec in 1695, Paul Boulé is a shared ancestor connecting two separate branches of the Gilbert & Ouellette tree through his sons François Boulet (1707–1763) and Alexis Boulet (1712–1800).",
           "personId": "paul-boule",
           "personLabel": "Paul Boulé"
+        },
+        {
+          "era": "1665 – 1675",
+          "confidence": "published",
+          "title": "Anne Rivet’s journey to New France",
+          "text": "Anne was already a widow when she came. Her first husband, Grégoire His, had died, and their twin daughters had died young. In 1665 she sailed to Québec on the ship Saint-Jean-Baptiste with her sister Catherine, who was also a fille du roi, and she brought goods worth about 300 livres. On 8 March 1666 she married René Ouellet at Notre-Dame de Québec. He was 22 and she was about 31. Anne could not sign her marriage contract, but René could. They farmed on Île d’Orléans and then on the Côte de Beaupré, and had three sons: Abraham, Mathurin, and Grégoire, the ancestor in this line. Anne died at Château-Richer in 1675, at about 40. By 1729 she already had 74 descendants.",
+          "personId": "anne-rivet",
+          "personLabel": "Anne Rivet"
         }
       ],
       "people": {
@@ -1649,7 +1657,8 @@ export const strohGilbertConfig = {
             "U.S., Find a Grave® Index, 1600s-Current",
             "U.S., Social Security Applications and Claims Index, 1936-2007",
             "U.S., Index to Public Records, 1994-2019",
-            "Connecticut, U.S., Marriage Index, 1959-2012"
+            "Connecticut, U.S., Marriage Index, 1959-2012",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
           ],
           "burial": "Wolcott, New Haven County, Connecticut",
           "timeline": [
@@ -1883,7 +1892,8 @@ export const strohGilbertConfig = {
             "Maine, U.S., Arriving and Departing Passenger and Crew Lists, 1818-1962",
             "Canada, Find a Grave® Index, 1600s-Current",
             "U.S., Social Security Applications and Claims Index, 1936-2007",
-            "U.S., Newspapers.com™ Obituary Index, 1800s-current"
+            "U.S., Newspapers.com™ Obituary Index, 1800s-current",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
           ],
           "burial": "Lac-Baker, Madawaska County, New Brunswick",
           "timeline": [
@@ -1893,6 +1903,10 @@ export const strohGilbertConfig = {
               "place": "Madawaska, Maine",
               "detail": "16 October 1940"
             }
+          ],
+          "recordNotes": [
+            "Birth year: Lee & Roger Ouellette’s 1998 chart gives 6 April 1900. This tree, Find a Grave and his obituary give 1901.",
+            "Wedding date: Lee & Roger Ouellette’s 1998 chart and the typed Ouellette family sheet give 17 June 1922. This tree cites the New Brunswick marriage record as 7 June 1922."
           ]
         },
         "emilie-beaulieu": {
@@ -1927,7 +1941,8 @@ export const strohGilbertConfig = {
             "Maine, U.S., Arriving and Departing Passenger and Crew Lists, 1818-1962",
             "Canada, Find a Grave® Index, 1600s-Current",
             "U.S., Social Security Applications and Claims Index, 1936-2007",
-            "U.S., Newspapers.com™ Obituary Index, 1800s-current"
+            "U.S., Newspapers.com™ Obituary Index, 1800s-current",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
           ],
           "burial": "Lac-Baker, Madawaska County, New Brunswick",
           "timeline": [
@@ -1937,6 +1952,9 @@ export const strohGilbertConfig = {
               "place": "Fort Kent, Maine",
               "detail": "12 October 1943"
             }
+          ],
+          "recordNotes": [
+            "Wedding date: Lee & Roger Ouellette’s 1998 chart and the typed Ouellette family sheet give 17 June 1922. This tree cites the New Brunswick marriage record as 7 June 1922."
           ]
         },
         "ferdinand-ouellet": {
@@ -1962,9 +1980,14 @@ export const strohGilbertConfig = {
           "sources": [
             "PANB Marriage Record (12 Jun 1899, Clair, NB)",
             "PANB Death Record (5 Aug 1937, Lac Baker, NB)",
-            "Canada, Find a Grave® Index, 1600s-Current"
+            "Canada, Find a Grave® Index, 1600s-Current",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
           ],
-          "burial": "Lac-Baker, Madawaska County, New Brunswick"
+          "burial": "Lac-Baker, Madawaska County, New Brunswick",
+          "recordNotes": [
+            "Birth: Lee & Roger Ouellette’s 1998 chart gives born 22 December 1875 at St-François, and FamilySearch gives 1875–1937. This tree gives born 20 December 1873 at Sainte-Luce, Maine. Find a Grave gives 1876–1937.",
+            "Marriage place: Lee & Roger Ouellette’s 1998 chart gives Lac Baker. This tree, citing the New Brunswick marriage record, gives Clair."
+          ]
         },
         "celine-boutot": {
           "id": "celine-boutot",
@@ -1989,9 +2012,13 @@ export const strohGilbertConfig = {
           "sources": [
             "PANB Marriage Record (12 Jun 1899, Clair, NB)",
             "PANB Death Record (8 Mar 1967, Edmundston, NB)",
-            "Canada, Find a Grave® Index, 1600s-Current"
+            "Canada, Find a Grave® Index, 1600s-Current",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
           ],
-          "burial": "Lac-Baker, Madawaska County, New Brunswick"
+          "burial": "Lac-Baker, Madawaska County, New Brunswick",
+          "recordNotes": [
+            "Maiden name: chart 1 of Lee & Roger Ouellette’s 1998 charts gives “Céline ‘Zeline’ Thibodeau”. The typed Ouellette family sheet and Find a Grave give Boutot, as this tree does."
+          ]
         },
         "ferdinand-ouellet-sr": {
           "id": "ferdinand-ouellet-sr",
@@ -2007,13 +2034,17 @@ export const strohGilbertConfig = {
             "Confirmed as the father of Ferdinand Ouellet (1873–1937) on both his son's 1899 Clair marriage record and 1937 Lac Baker death certificate."
           ],
           "sources": [
-            "PANB Marriage Record (1899) & Death Record (1937) of son Ferdinand"
+            "PANB Marriage Record (1899) & Death Record (1937) of son Ferdinand",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
           ],
           "fatherId": "charles-jean-ouellet-ouellette-sr",
           "motherId": "marie-flavie-mouton",
           "birth": "1 July 1839 · Lac Baker, Madawaska, New Brunswick",
           "death": "18 March 1922 · Lac Baker, Madawaska, New Brunswick",
-          "burial": "Lac-Baker, Madawaska County, New Brunswick"
+          "burial": "Lac-Baker, Madawaska County, New Brunswick",
+          "recordNotes": [
+            "Birth year: chart 1 of Lee & Roger Ouellette’s 1998 charts appears to read 1859, while chart 2 reads 1839. 1839 matches this tree (1 July 1839) and FamilySearch."
+          ]
         },
         "amedee-labbe": {
           "id": "amedee-labbe",
@@ -2452,11 +2483,15 @@ export const strohGilbertConfig = {
             "Charles Jean Ouellet / Ouellette Sr was born 1 May 1811 · Kamouraska, Bas-Saint-Laurent Region, Quebec, Canada and died 15 January 1876 · Saint-François, Madawaska County, New Brunswick, Canada."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832681797) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832681797) — awaiting primary vital-record verification.",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
           ],
           "spouseId": "marie-flavie-mouton",
           "fatherId": "pierre-la-plante",
-          "motherId": "marie-madeleine-landry"
+          "motherId": "marie-madeleine-landry",
+          "recordNotes": [
+            "Birth date: Lee & Roger Ouellette’s 1998 chart gives born 14 February 1831 at St-Louis-de-Kamouraska. NosOrigines gives born 1 May 1811, and married Marie-Flavie Mouton on 14 February 1831 at Kamouraska. Lee likely recorded the marriage date as the birth date. This tree keeps 1811."
+          ]
         },
         "marie-flavie-mouton": {
           "id": "marie-flavie-mouton",
@@ -3702,9 +3737,15 @@ export const strohGilbertConfig = {
             "Pierre La Plante was born 9 Jan 1781 · St Roch Des Aulnaies, Kamouraska, Quebec, Canada and died 13 Oct 1853 · Saint Juste-du-Lac, Quebec, Canada."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832706841) — awaiting primary vital-record verification."
+            "Ancestry family tree hint (Person ID 222832706841) — awaiting primary vital-record verification.",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
           ],
-          "spouseId": "marie-madeleine-landry"
+          "spouseId": "marie-madeleine-landry",
+          "fatherId": "pierre-ferdinand-ouellet-1747",
+          "motherId": "reine-morneau",
+          "recordNotes": [
+            "Pierre La Plante is Pierre-Ferdinand Ouellet (1781–1853), who married Marie-Madeleine Landry on 29 July 1805 at Kamouraska. The same couple also appears on Céline Boutot’s side of the tree as “Pierre Ferdinand Ouellet” and “Marie-Madeleine Landry” (cards pierre-ferdinand-ouellet and marie-madeleine-landry-ouellet), as parents of Marie Adelaide Ouellet. The two sets of cards are kept so each descendant line keeps its own links."
+          ]
         },
         "marie-madeleine-landry": {
           "id": "marie-madeleine-landry",
@@ -3727,7 +3768,10 @@ export const strohGilbertConfig = {
             "Drouin Collection · Kamouraska & Frenchville parish registers",
             "Madawaska / Grand-Pré Acadian genealogies (NosOrigines)"
           ],
-          "spouseId": "pierre-la-plante"
+          "spouseId": "pierre-la-plante",
+          "recordNotes": [
+            "The same couple also appears on Céline Boutot’s side as cards pierre-ferdinand-ouellet and marie-madeleine-landry-ouellet."
+          ]
         },
         "francois-mouton": {
           "id": "francois-mouton",
@@ -4008,7 +4052,10 @@ export const strohGilbertConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832707062) — awaiting primary vital-record verification."
           ],
-          "spouseId": "marie-madeleine-landry-ouellet"
+          "spouseId": "marie-madeleine-landry-ouellet",
+          "recordNotes": [
+            "Same person as “Pierre La Plante” (card pierre-la-plante), the father of Charles Jean Ouellet on Bernadette Ouellette’s direct Ouellette line. This card shows him again as the father of Marie Adelaide Ouellet on Céline Boutot’s side. The older Ouellet generations, back to René Ouellet and Anne Rivet, are linked from the Pierre La Plante card."
+          ]
         },
         "marie-madeleine-landry-ouellet": {
           "id": "marie-madeleine-landry-ouellet",
@@ -4031,7 +4078,10 @@ export const strohGilbertConfig = {
             "Drouin Collection · Kamouraska & Frenchville parish registers",
             "Madawaska / Grand-Pré Acadian genealogies (NosOrigines)"
           ],
-          "spouseId": "pierre-ferdinand-ouellet"
+          "spouseId": "pierre-ferdinand-ouellet",
+          "recordNotes": [
+            "Same person as the “Marie-Madeleine Landry” card marie-madeleine-landry, wife of Pierre-Ferdinand Ouellet (Pierre La Plante). This card shows her again on Céline Boutot’s side, as the mother of Marie Adelaide Ouellet."
+          ]
         },
         "marie-rose-jouvin": {
           "id": "marie-rose-jouvin",
@@ -5040,6 +5090,229 @@ export const strohGilbertConfig = {
           "sources": [
             "Quebec Catholic Parish Registers (Québec, 1647–1726); NosOrigines (#20326) & Généalogie Québec (#13038).",
             "Ancestry Family Tree (Person ID 222832717391)."
+          ]
+        },
+        "pierre-ferdinand-ouellet-1747": {
+          "id": "pierre-ferdinand-ouellet-1747",
+          "name": "Pierre-Ferdinand Ouellet",
+          "shortName": "Pierre-Ferdinand Ouellet",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1747 – 1806",
+          "datesLine": "11 July 1747 – 2 December 1806",
+          "shortPlace": "Ste-Anne-de-la-Pocatière & St-Roch-des-Aulnaies, QC",
+          "birth": "11 July 1747",
+          "death": "2 December 1806 · St-Roch-des-Aulnaies, Québec",
+          "marriage": "9 November 1772 · Ste-Anne-de-la-Pocatière, Québec",
+          "spouseId": "reine-morneau",
+          "fatherId": "jacques-ouellet",
+          "motherId": "marie-josephte-st-pierre",
+          "bio": [
+            "Pierre-Ferdinand Ouellet was born on 11 July 1747 and married Reine Morneau on 9 November 1772 at Ste-Anne-de-la-Pocatière, Québec.",
+            "He died on 2 December 1806 at St-Roch-des-Aulnaies. He was the father of Pierre-Ferdinand Ouellet (1781–1853), shown on this tree as Pierre La Plante."
+          ],
+          "sources": [
+            "NosOrigines (pid 13984)",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
+          ]
+        },
+        "reine-morneau": {
+          "id": "reine-morneau",
+          "name": "Reine Morneau",
+          "shortName": "Reine Morneau",
+          "generationLabel": "5× Great-grandparents",
+          "relationLabel": "5× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1751 – 1819",
+          "datesLine": "1751 – 1819",
+          "shortPlace": "Ste-Anne-de-la-Pocatière, QC",
+          "birth": "1751",
+          "death": "1819",
+          "marriage": "9 November 1772 · Ste-Anne-de-la-Pocatière, Québec",
+          "spouseId": "pierre-ferdinand-ouellet-1747",
+          "bio": [
+            "Reine Morneau married Pierre-Ferdinand Ouellet on 9 November 1772 at Ste-Anne-de-la-Pocatière, Québec.",
+            "She was the mother of Pierre-Ferdinand Ouellet (1781–1853), shown on this tree as Pierre La Plante."
+          ],
+          "sources": [
+            "NosOrigines (pid 13984)"
+          ]
+        },
+        "jacques-ouellet": {
+          "id": "jacques-ouellet",
+          "name": "Jacques Ouellet",
+          "shortName": "Jacques Ouellet",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1709 – 1797",
+          "datesLine": "1709 – 1797",
+          "shortPlace": "St-Roch-des-Aulnaies, QC",
+          "birth": "1709",
+          "death": "1797",
+          "marriage": "19 January 1739 · St-Roch-des-Aulnaies, Québec",
+          "spouseId": "marie-josephte-st-pierre",
+          "fatherId": "gregoire-ouellet",
+          "motherId": "anne-lizotte",
+          "bio": [
+            "Jacques Ouellet married Marie-Josephte St-Pierre on 19 January 1739 at St-Roch-des-Aulnaies, Québec."
+          ],
+          "sources": [
+            "NosOrigines (pid 8962)",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
+          ]
+        },
+        "marie-josephte-st-pierre": {
+          "id": "marie-josephte-st-pierre",
+          "name": "Marie-Josephte St-Pierre",
+          "shortName": "Marie-Josephte St-Pierre",
+          "generationLabel": "6× Great-grandparents",
+          "relationLabel": "6× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1718 – 1749",
+          "datesLine": "1718 – 1749",
+          "shortPlace": "St-Roch-des-Aulnaies, QC",
+          "birth": "1718",
+          "death": "1749",
+          "marriage": "19 January 1739 · St-Roch-des-Aulnaies, Québec",
+          "spouseId": "jacques-ouellet",
+          "bio": [
+            "Marie-Josephte St-Pierre married Jacques Ouellet on 19 January 1739 at St-Roch-des-Aulnaies, Québec."
+          ],
+          "sources": [
+            "NosOrigines (pid 8962)",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
+          ]
+        },
+        "gregoire-ouellet": {
+          "id": "gregoire-ouellet",
+          "name": "Grégoire Ouellet",
+          "shortName": "Grégoire Ouellet",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1672 – before 1720",
+          "datesLine": "7 October 1672 – before 1720",
+          "shortPlace": "Île d’Orléans & Rivière-Ouelle, QC",
+          "birth": "7 October 1672, born and baptized · Ste-Famille, Île d’Orléans, Québec",
+          "death": "Before 1720",
+          "marriage": "5 March 1696 · Rivière-Ouelle, Québec",
+          "spouseId": "anne-lizotte",
+          "fatherId": "rene-ouellet",
+          "motherId": "anne-rivet",
+          "bio": [
+            "Grégoire Ouellet was born and baptized on 7 October 1672 at Ste-Famille on Île d’Orléans, the son of René Ouellet and Anne Rivet.",
+            "He married Anne (Marie Anne) Lizotte on 5 March 1696 at Rivière-Ouelle, and died before 1720."
+          ],
+          "recordNotes": [
+            "Death date: Lee’s 1998 chart gives “d. 24 Aug 1716”, but that date is actually the contract for his second marriage, to Marie-Madeleine Dubé. The records used here say he died before 1720."
+          ],
+          "sources": [
+            "Généalogie Québec",
+            "WikiTree",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
+          ]
+        },
+        "anne-lizotte": {
+          "id": "anne-lizotte",
+          "name": "Anne (Marie Anne) Lizotte",
+          "shortName": "Anne Lizotte",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "Rivière-Ouelle, QC",
+          "datesLine": "Married 5 March 1696",
+          "shortPlace": "Rivière-Ouelle, QC",
+          "marriage": "5 March 1696 · Rivière-Ouelle, Québec",
+          "spouseId": "gregoire-ouellet",
+          "bio": [
+            "Anne (Marie Anne) Lizotte, also written Lizot, married Grégoire Ouellet on 5 March 1696 at Rivière-Ouelle, Québec."
+          ],
+          "sources": [
+            "Généalogie Québec",
+            "WikiTree",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
+          ]
+        },
+        "rene-ouellet": {
+          "id": "rene-ouellet",
+          "name": "René Ouellet",
+          "shortName": "René Ouellet",
+          "generationLabel": "8× Great-grandparents",
+          "relationLabel": "8× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "1644 – 1722",
+          "datesLine": "Baptized 26 January 1644 – 15 January 1722",
+          "shortPlace": "Vierzon, France → Québec & Ste-Anne-de-la-Pocatière",
+          "birth": "Baptized 26 January 1644 · Notre-Dame, Vierzon, Berry, France",
+          "death": "15 January 1722 · Ste-Anne-de-la-Pocatière, Québec",
+          "marriage": "8 March 1666 · Notre-Dame de Québec",
+          "spouseId": "anne-rivet",
+          "bio": [
+            "René Ouellet was the son of François Ouellet and Élisabeth (Isabelle) Barré, and was baptized on 26 January 1644 at Notre-Dame in Vierzon, Berry, France.",
+            "He married Anne Rivet, a fille du roi, on 8 March 1666 at Notre-Dame de Québec, and died on 15 January 1722 at Ste-Anne-de-la-Pocatière.",
+            "René Ouellet was the first of the family in New France, and every Ouellet and Ouellette family in North America descends from René and Anne."
+          ],
+          "highlight": {
+            "label": "First Ouellet in New France",
+            "text": "René Ouellet married Anne Rivet, a fille du roi, at Québec in 1666. Every Ouellet and Ouellette family in North America descends from this couple."
+          },
+          "recordNotes": [
+            "Origin: Lee & Roger Ouellette’s 1998 chart gives born about 1642 in the parish of St-Jacques-du-Haut-Pas, Paris. The baptism record gives 26 January 1644 at Notre-Dame, Vierzon, in Berry, central France."
+          ],
+          "sources": [
+            "TFCG (tfcg.ca), René Ouellet and Anne Rivet",
+            "NosOrigines",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
+          ]
+        },
+        "anne-rivet": {
+          "id": "anne-rivet",
+          "name": "Anne Rivet",
+          "shortName": "Anne Rivet",
+          "generationLabel": "8× Great-grandparents",
+          "relationLabel": "8× Great-grandparents · Gilbert / Ouellette",
+          "living": false,
+          "confidence": "published",
+          "years": "c. 1635 – 1675",
+          "datesLine": "c. 1635 – 5 April 1675",
+          "shortPlace": "Normandy, France → Québec & Château-Richer",
+          "birth": "About 1635 · Normandy, France (birthplace differs by source)",
+          "death": "5 April 1675 · Château-Richer, Québec; buried 7 April 1675",
+          "marriage": "8 March 1666 · Notre-Dame de Québec",
+          "spouseId": "rene-ouellet",
+          "bio": [
+            "Anne Rivet was a fille du roi, one of the young women King Louis XIV sponsored to settle New France. She came to Québec in 1665 and married René Ouellet on 8 March 1666.",
+            "She died at Château-Richer on 5 April 1675, at about 40, and was buried on 7 April."
+          ],
+          "highlight": {
+            "label": "A fille du roi, a “King’s Daughter”",
+            "text": "The filles du roi, or “King’s Daughters,” were about 800 young women whom King Louis XIV of France sponsored between 1663 and 1673 to settle New France, the French colony along the St. Lawrence River in today’s Québec. “King’s Daughter” did not mean royal blood. It meant the king acted as their sponsor, much as a father would provide for his daughters. About two-thirds of French Canadians today descend from at least one of them."
+          },
+          "photo": {
+            "src": "../images/arrival-of-the-brides.jpg",
+            "alt": "Painting of young women in 17th-century dress stepping ashore at a stone quay, greeted by colonial officials and clergy, with a man in a canoe below.",
+            "caption": "“The Arrival of the Brides” by Eleanor Fortescue-Brickdale, showing young women arriving in New France. Public domain, via Library and Archives Canada and Wikimedia Commons."
+          },
+          "recordNotes": [
+            "Birthplace: TFCG (tfcg.ca) and NosOrigines give Couterne; perche-quebec gives Briouze; La Mémoire du Québec gives the Saint-Gervais parish of Sées, which matches the “St-Gervais” on Lee’s 1998 chart. All place her in Normandy, born about 1635.",
+            "Death: Lee & Roger Ouellette’s 1998 chart gives 6 April 1675. The parish record gives died 5 April 1675 and buried 7 April 1675.",
+            "Arrival in New France: TFCG (tfcg.ca) gives 2 October 1665; La Mémoire du Québec gives 18 June 1665."
+          ],
+          "sources": [
+            "TFCG (tfcg.ca), René Ouellet and Anne Rivet",
+            "NosOrigines",
+            "perche-quebec.com, Anne Rivet, fille du roi",
+            "La Mémoire du Québec",
+            "Lee & Roger Ouellette, 1998 pedigree charts (family papers)"
           ]
         }
       }
