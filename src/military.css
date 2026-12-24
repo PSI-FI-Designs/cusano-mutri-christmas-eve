@@ -270,3 +270,21 @@ body.military {
   .facts > div { grid-template-columns: 1fr; gap: 2px; }
   .chapters { grid-template-columns: 1fr; }
 }
+
+/* Libby Feldt memoir cover in Chapter 6 "Through a nurse's eyes" */
+.callout figure.feldt-cover {
+  margin: 18px auto 0;
+  max-width: 260px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(244, 236, 223, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+}
+.callout figure.feldt-cover img { display: block; width: 100%; height: auto; }
+.callout figure.feldt-cover figcaption {
+  padding: 10px 12px 12px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ivory);
+}
+.callout figure.feldt-cover .credit { display: block; margin-top: 6px; font-size: 12.5px; }

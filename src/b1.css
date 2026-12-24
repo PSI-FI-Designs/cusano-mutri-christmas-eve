@@ -313,3 +313,6 @@ figcaption {
 
 /* Nurse memoir section source line */
 .nurse-src { font-size: 13.5px; color: var(--ivory-dim); margin-top: 14px !important; }
+
+/* Libby Feldt memoir cover in "Through a nurse's eyes" */
+figure.feldt-cover { max-width: 280px; margin-inline: auto; }
