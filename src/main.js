@@ -40,6 +40,12 @@ function buildFigure(fig) {
   link.appendChild(img);
   const caption = document.createElement("figcaption");
   caption.textContent = fig.caption;
+  if (fig.credit) {
+    const creditEl = document.createElement("span");
+    creditEl.className = "place-map-credit";
+    creditEl.textContent = fig.credit;
+    caption.appendChild(creditEl);
+  }
   if (fig.hint) {
     const hintEl = document.createElement("span");
     hintEl.className = "place-map-hint";
@@ -62,6 +68,10 @@ function renderStop(i) {
     body.appendChild(p);
     // The location map follows the paragraph that introduces where the village is.
     if (stop.figure && i === 1) body.appendChild(buildFigure(stop.figure));
+    // Optional place photographs follow the last paragraph of the stop.
+    if (stop.photos && i === stop.paragraphs.length - 1) {
+      stop.photos.forEach((photo) => body.appendChild(buildFigure(photo)));
+    }
   });
   body.scrollTop = 0;
   const markScroll = () => {

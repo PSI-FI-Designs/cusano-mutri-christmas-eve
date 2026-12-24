@@ -761,7 +761,12 @@ export const strohGilbertConfig = {
               "place": "Pittston, Luzerne, Pennsylvania",
               "detail": "Wagonmaker · Head of household · Married"
             }
-          ]
+          ],
+          "photo": {
+            "src": "../images/pittston-1892-fowler.jpg",
+            "alt": "Sepia 1892 bird’s-eye view of Pittston and West Pittston, Pennsylvania, with the Susquehanna River running between the two boroughs.",
+            "caption": "Pittston and West Pittston, Pennsylvania, 1892 bird’s-eye view by T. M. Fowler. Amos Stroh was a wagonmaker in Pittston and West Pittston. Library of Congress. Public domain."
+          }
         },
         "elizabeth-drum": {
           "id": "elizabeth-drum",
@@ -833,7 +838,12 @@ export const strohGilbertConfig = {
             "U.S., Find a Grave® Index, 1600s-Current",
             "U.S., Evangelical Lutheran Church in America, Region 7 (Northeastern) Church Records, 1623-1970"
           ],
-          "burial": "Forty Fort, Luzerne County, Pennsylvania"
+          "burial": "Forty Fort, Luzerne County, Pennsylvania",
+          "photo": {
+            "src": "../images/forty-fort-meetinghouse-1934.jpg",
+            "alt": "Black-and-white 1934 photograph of the Forty Fort Meetinghouse, a large two-story white clapboard building with dark shutters and a tall arched window, standing behind a churchyard filled with gravestones.",
+            "caption": "The historic Forty Fort Meetinghouse (built 1807), Forty Fort, Luzerne County, photographed in 1934. A landmark of the Forty Fort community; it is not the Forty Fort Tavern that Henry Stroh (1792–1851) bought in 1839. Photo: John Jennings, Historic American Buildings Survey, Library of Congress. Public domain."
+          }
         },
         "julianna-neuhart": {
           "id": "julianna-neuhart",

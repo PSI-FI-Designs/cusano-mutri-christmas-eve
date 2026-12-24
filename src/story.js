@@ -20,6 +20,26 @@ export const STOPS = [
       caption: "Where Cusano Mutri is: the DiBiase family roots sit in the Matese mountains of inland Campania, in the Province of Benevento (the hill country known as the Sannio), about an hour northeast of Naples and about 11 miles (a 25-minute drive) west of Pontelandolfo.",
       hint: "Tap the map to see it full size.",
     },
+    photos: [
+      {
+        src: "images/cusano-mutri-hillside.jpg",
+        width: 1600,
+        height: 1045,
+        alt: "Photograph of Cusano Mutri climbing its hillside in the Matese mountains: tightly packed stone and stucco houses with tiled roofs rise toward a tall pink bell tower with a clock and a church with a dark dome, with forested mountain slopes behind the village.",
+        caption: "Cusano Mutri on its hillside in the Matese mountains, Province of Benevento. The village’s stone houses climb the slope beneath the bell tower and the domed church.",
+        credit: "Photo: Gianfranco Vitolo, 2016, via Wikimedia Commons. Licensed CC BY 2.0 (creativecommons.org/licenses/by/2.0).",
+        hint: "Tap the photo to see it full size.",
+      },
+      {
+        src: "images/pontelandolfo-1853.jpg",
+        width: 1600,
+        height: 1123,
+        alt: "Sepia lithograph titled Veduta di Pontelandolfo (Contado di Molise), showing the hill town of Pontelandolfo from the south: clustered buildings, a round tower and churches with bell towers on the hilltop, with wooded slopes and a winding road below.",
+        caption: "Pontelandolfo, about 11 miles east of Cusano Mutri, seen from the south in an 1853 lithograph (“Veduta di Pontelandolfo”) from Il Regno delle Due Sicilie descritto e illustrato. It is a view of the town, not a portrait of any particular family.",
+        credit: "Drawn by G. Gentile, lithographed by Filippo Cirelli, 1853. Public domain, via Wikimedia Commons.",
+        hint: "Tap the lithograph to see it full size.",
+      },
+    ],
     facts: ["41.339° N", "14.509° E", "about 450 m"],
     place: {
       lat: 41.3389,
