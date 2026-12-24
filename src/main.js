@@ -56,6 +56,31 @@ function buildFigure(fig) {
   return figure;
 }
 
+function buildTonight(item) {
+  const box = document.createElement("aside");
+  box.className = "tonight-bottle";
+  box.setAttribute("aria-label", item.title);
+  const h = document.createElement("h3");
+  h.textContent = item.title;
+  const k = document.createElement("p");
+  k.className = "tonight-kicker";
+  k.textContent = item.kicker;
+  const img = document.createElement("img");
+  img.src = import.meta.env.BASE_URL + item.src;
+  img.width = item.width;
+  img.height = item.height;
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.alt = item.alt;
+  const p = document.createElement("p");
+  p.textContent = item.text;
+  const c = document.createElement("p");
+  c.className = "tonight-credit";
+  c.textContent = item.credit;
+  box.append(h, k, img, p, c);
+  return box;
+}
+
 function renderStop(i) {
   const stop = STOPS[i];
   eyebrow.textContent = stop.eyebrow;
@@ -73,6 +98,8 @@ function renderStop(i) {
       stop.photos.forEach((photo) => body.appendChild(buildFigure(photo)));
     }
   });
+  // Tonight's bottle card follows the story text of the stop that carries it.
+  if (stop.tonight) body.appendChild(buildTonight(stop.tonight));
   body.scrollTop = 0;
   const markScroll = () => {
     body.classList.toggle("can-scroll", body.scrollHeight > body.clientHeight + 2);

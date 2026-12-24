@@ -634,3 +634,48 @@ button:focus-visible {
   line-height: 1.4;
   color: var(--ivory-dim);
 }
+
+/* Tonight's bottle card (Full Map stop) */
+.card-body .tonight-bottle {
+  margin: 14px 0 4px;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(224, 177, 92, 0.4);
+  text-align: center;
+}
+
+.card-body .tonight-bottle h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.1;
+  color: var(--gold);
+}
+
+.card-body .tonight-bottle .tonight-kicker {
+  margin-top: 4px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--ivory-dim);
+}
+
+.card-body .tonight-bottle img {
+  display: block;
+  width: auto;
+  max-width: 60%;
+  height: auto;
+  max-height: 300px;
+  margin: 10px auto;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.card-body .tonight-bottle p { text-align: left; }
+
+.card-body .tonight-bottle .tonight-credit {
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: var(--ivory-dim);
+}
